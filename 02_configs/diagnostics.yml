@@ -1,0 +1,59 @@
+# 计算设定
+aggregate: "mean"               # daily e1RM 聚合: mean 或 best
+winsorize_rel_pct: 0.07         # 对 rel 的±截尾比例（抗偶发异常）
+day_weight:
+  compound: 1.0
+  isolation: 0.5
+var_metric: "MAD"               # MAD 或 SD
+baseline_days: 28
+
+# 循环分割（Mon..Sat 分成两循环）
+cycles:
+  - days: [Mon, Tue, Wed]
+  - days: [Thu, Fri, Sat]
+
+# 历史参考窗口
+ref:
+  cycles_median_window: 6
+  weeks_median_window: 6
+
+# 颜色阈值（动作级/日级用）
+color:
+  green_floor: 0.985
+  yellow_floor: 0.95
+
+# 循环级阈值
+cycle_thresholds:
+  L1:
+    s_cycle_floor: 0.995
+    v_cycle_mult: 1.25
+    reds_cycle_min: 1
+  L2:
+    s_cycle_floor: 0.98
+    floor_cycle_floor: 0.96
+    v_cycle_mult: 1.5
+    reds_cycle_min: 2
+
+# 周级阈值
+week_thresholds:
+  L2:
+    s_week_floor: 0.98
+    v_week_mult: 1.5
+    reds_week_min: 3
+  L3:
+    red_days_min: 2   # 连续或累计均可触发
+
+# 处方（文案可在这里改）
+prescriptions:
+  L1:
+    sets: "-10% ~ -15%"
+    rir: "RIR +1"
+    notes: "删辅助尾组；不换主复合"
+  L2:
+    sets: "-30% ~ -40%"
+    rir: "RIR 2–3"
+    notes: "主复合保留1–2组技术巩固；改低中枢变式"
+  L3:
+    sets: "-50%"
+    rir: "RIR 2–3"
+    notes: "仅 1 循环；下循环回 BASE（80–90%，RIR 3–4）"

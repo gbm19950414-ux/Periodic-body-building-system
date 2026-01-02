@@ -1,0 +1,184 @@
+version: "1.0.0"
+updated_at: "2025-11-11"
+description: >
+  运动表现评估的统计口径与命名。包含动作级、训练课（日）级、周级聚合与颜色标记的定义。
+  本文件仅定义“怎么计算与聚合”，不含“何时减载/处方”等决策规则。
+
+# =========================
+# 动作级（Movement level）
+# =========================
+movement:
+  # 当天最佳组 e1RM（能力峰值跟踪）
+  e1RM_best:
+    name: "e1RM_best"
+    definition: "当天该动作最佳表现组的 e1RM（去失败/硬抬可在脚本中另行过滤）"
+
+  # 当天代表值 e1RM：建议用 P80；当有效组数 < min_groups 时退化为 max（最佳组）
+  e1RM_representative:
+    name: "e1RM_p80"
+    method: "quantile"        # quantile | topk_mean | best | mean
+    quantile: 0.80
+    min_groups_for_quantile: 3
+    fallback_if_insufficient: "best"  # <3 组时用最佳组
+    notes: "代表当日整体表现，稳健用于下游日/周聚合"
+
+  # 历史最佳（长期进步基线）
+  e1RM_PR:
+    name: "e1RM_PR"
+    definition: "该动作历史最佳 e1RM（全时期峰值，单调不降）"
+
+  # 短期能力基线（近 28 天稳健峰值，建议用分位而非单一最大）
+  baseline28:
+    name: "baseline28"
+    window_days: 28
+    method: "robust_peak"     # robust_peak = 用分位数代替 max
+    peak_percentile: 0.90     # 0.90~0.95 之间可调
+    cold_start: "max_to_date_or_today"   # 无历史时用至今最大/当日值
+    # 可选：防抖护栏（若不用可删除以下三项）
+    decay_cap_per_week: 0.01  # 基线每周最多下调 1%
+    upper_guard:
+      window_days: 90
+      percentile: 0.95
+    lower_guard:
+      window_days: 90
+      median_floor_pct: 0.98
+
+  # 相对指标
+  relative_indices:
+    rel_state:
+      name: "rel_state"
+      formula: "e1RM / baseline28"
+      meaning: "状态指标：相对短期能力基线（近28天稳健峰值）的比值"
+    rel_progress:
+      name: "rel_progress"
+      formula: "e1RM / e1RM_PR"
+      meaning: "长期进步指标：相对历史最佳的比值"
+
+  # 动作级颜色标记（用于上游诊断与下游计数）
+  color_action:
+    column: "action_color"
+    thresholds:
+      red:    "< 0.97"
+      yellow: "[0.97, 1.00)"
+      green:  ">= 1.00"
+    based_on: "rel_state"
+
+# =========================
+# 日级（Training session / Day）
+# =========================
+day:
+  aggregates:
+    S_day:
+      name: "S_day"
+      on: "rel_state"
+      method: "mean"             # mean | median | weighted_mean
+      weighted_mean:
+        enabled: true
+        weight_compound: 1.0
+        weight_isolation: 0.6
+      meaning: "日级相对表现平均（可对复合动作加权）"
+
+    V_day:
+      name: "V_day"
+      on: "rel_state"
+      dispersion: "MAD"          # MAD | SD
+      meaning: "日级波动/离散度"
+
+    Floor_day:
+      name: "Floor_day"
+      on: "rel_state"
+      method: "min"
+      meaning: "当天最差的一项（防均值掩盖崩溃）"
+
+  counts_and_ratios:
+    num_moves:        { name: "num_moves",        meaning: "训练动作数量" }
+    num_red_moves:    { name: "num_red_moves",    meaning: "红动作数量" }
+    num_yellow_moves: { name: "num_yellow_moves", meaning: "黄动作数量" }
+    reds_ratio:
+      name: "reds_ratio"
+      formula: "num_red_moves / num_moves"
+    yellows_ratio:
+      name: "yellows_ratio"
+      formula: "num_yellow_moves / num_moves"
+
+  color_day:
+    column: "day_color"
+    rule:
+      red:    "S_day < 0.97 OR reds_ratio > 0.5"
+      yellow: "0.97 <= S_day < 1.00"
+      green:  "S_day >= 1.00"
+    notes: "必要时可加入 Floor_day / V_day 的附加条件作为兜底"
+
+# =========================
+# 周级（Week）
+# =========================
+week:
+  aggregates:
+    S_week:
+      name: "S_week"
+      on: "S_day"
+      method: "mean"
+      window_days: 6
+      meaning: "一周6天的 S_day 平均"
+    V_week:
+      name: "V_week"
+      on: "S_day"
+      dispersion: "MAD"
+      window_days: 6
+    num_red_days:
+      name: "num_red_days"
+      formula: "全周红天数（day_color == red 的计数）"
+
+  references:
+    S_week_ref:
+      name: "S_week_ref"
+      from: "S_week"
+      lookback_weeks: 4
+      agg: "median"
+    V_week_ref:
+      name: "V_week_ref"
+      from: "V_week"
+      lookback_weeks: 4
+      agg: "median"
+
+  # 周级颜色（如暂不使用，可留空或删除）
+  color_week:
+    column: "week_color"
+    rule: null
+    notes: "周级颜色可另在 rules.yaml（减载判定）中定义，以免与策略耦合"
+
+# =========================
+# 输出列命名（I/O 契约，便于脚本一致）
+# =========================
+columns:
+  movement_level:
+    - date
+    - name
+    - muscle
+    - e1RM_best
+    - e1RM_p80
+    - e1RM_PR
+    - baseline28
+    - rel_state
+    - rel_progress
+    - action_color
+  day_level:
+    - date
+    - S_day
+    - V_day
+    - Floor_day
+    - num_moves
+    - num_red_moves
+    - num_yellow_moves
+    - reds_ratio
+    - yellows_ratio
+    - day_color
+  week_level:
+    - year
+    - week_id
+    - S_week
+    - V_week
+    - num_red_days
+    - S_week_ref
+    - V_week_ref
+    - week_color

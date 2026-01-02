@@ -1,0 +1,120 @@
+- '- id': 1
+  name: 坐姿器械宽握划船
+  plan_rep: 12
+  plan_rir: 2
+  plan_rest: 1
+  actual_weight_actual_kg: 40
+  rep: 12
+  actual_rir: 2.0
+  actual_rest: 2.0
+  date: '2025-09-18'
+- '- id': 2
+  name: 坐姿器械宽握划船
+  plan_rep: 12
+  plan_rir: 2
+  plan_rest: 1
+  actual_weight_actual_kg: 50
+  rep: 10
+  actual_rir: 1.5
+  actual_rest: 2.0
+  date: '2025-09-18'
+- '- id': 3
+  name: 90度俯身杠铃宽握划船
+  plan_rep: 12
+  plan_rir: 2
+  plan_rest: 1
+  actual_weight_actual_kg: 40
+  rep: 10
+  actual_rir: 2.0
+  actual_rest: 1.5
+  date: '2025-09-18'
+- '- id': 4
+  name: 90度俯身杠铃宽握划船
+  plan_rep: 12
+  plan_rir: 2
+  plan_rest: 1
+  actual_weight_actual_kg: 40
+  rep: 9
+  actual_rir: 1.5
+  actual_rest: 1.5
+  date: '2025-09-18'
+- '- id': 5
+  name: 挺身双杠臂屈伸
+  plan_rep: 12
+  plan_rir: 2
+  plan_rest: 1
+  actual_weight_actual_kg: 10
+  rep: 1
+  actual_rir: 8.0
+  actual_rest: 2.0
+  date: '2025-09-18'
+- '- id': 6
+  name: 挺身双杠臂屈伸
+  plan_rep: 12
+  plan_rir: 2
+  plan_rest: 1
+  actual_weight_actual_kg: 10
+  rep: 7
+  actual_rir: 1.0
+  actual_rest: 2.0
+  date: '2025-09-18'
+- '- id': 7
+  name: 挺身双杠臂屈伸
+  plan_rep: 12
+  plan_rir: 2
+  plan_rest: 1
+  actual_weight_actual_kg: 10
+  rep: 7
+  actual_rir: 1.5
+  actual_rest: 2.0
+  date: '2025-09-18'
+- '- id': 8
+  name: 挺身双杠臂屈伸
+  plan_rep: 12
+  plan_rir: 2
+  plan_rest: 1
+  actual_weight_actual_kg: 10
+  rep: 8
+  actual_rir: 2.0
+  actual_rest: 1.0
+  date: '2025-09-18'
+- '- id': 9
+  name: 仰卧杠铃推举
+  plan_rep: 12
+  plan_rir: 2
+  plan_rest: 1
+  actual_weight_actual_kg: 60
+  rep: 6
+  actual_rir: 0.0
+  actual_rest: 2.0
+  date: '2025-09-18'
+- '- id': 10
+  name: 仰卧杠铃推举
+  plan_rep: 12
+  plan_rir: 2
+  plan_rest: 1
+  actual_weight_actual_kg: 60
+  rep: 9
+  actual_rir: 1.0
+  actual_rest: 3.0
+  date: '2025-09-18'
+- '- id': 11
+  name: 仰卧杠铃推举
+  plan_rep: 12
+  plan_rir: 2
+  plan_rest: 1
+  actual_weight_actual_kg: 60
+  rep: 11
+  actual_rir: 1.5
+  actual_rest: 3.0
+  date: '2025-09-18'
+- '- id': 12
+  name: 仰卧杠铃推举
+  plan_rep: 12
+  plan_rir: 2
+  plan_rest: 1
+  actual_weight_actual_kg: 70
+  rep: 8
+  actual_rir: 2.0
+  actual_rest: 3.0
+  date: '2025-09-18'

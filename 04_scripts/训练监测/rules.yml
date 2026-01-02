@@ -1,0 +1,300 @@
+version: 0.1
+timezone: "America/Los_Angeles"
+
+paths:
+  logs_xlsx: "01_data/logs/logs.xlsx"
+  exercises_yml: "02_configs/exercises.yml"
+  muscles_yml: "02_configs/muscles.yml"
+  output_dir: "03_report/训练监测/_outputs"
+
+# --- Compatibility for modular run.py (MVP keys) ---
+# run.py expects: windows/performance.filters/performance.baseline_window_days/fatigue/constraints/adjust
+windows:
+  session: 1
+  week: 7
+  meso_4w: 28
+
+time_windows:
+  # 与你的设计文档一致：单次/1周/4周/16周
+  single_session:
+    unit: "session"
+    size: 1
+    allowed_adjust:
+      - "rir"
+  micro_week:
+    unit: "day"
+    size: 7
+    allowed_adjust:
+      - "volume_effective_sets"
+  meso_4w:
+    unit: "day"
+    size: 28
+    allowed_adjust:
+      - "frequency"
+      - "exercise_selection"
+      - "rep_range"
+  macro_16w:
+    unit: "day"
+    size: 112
+    allowed_adjust:
+      - "muscle_priority"
+
+performance:
+  # 你选择“标准化表现（更通用）”
+  method: "standardized_performance"
+  baseline_window_days: 28
+  # 统一比较口径：避免把计划变化当成趋势
+  compare_filters:
+    rir_range: [0, 2]          # 只比较接近力竭的组（可改）
+    rep_range: [5, 15]         # 通用增肌段（可改）
+  aggregation:
+    per_exercise_per_session: "best_set"  # 同动作当次取最佳一组
+    baseline: "rolling_median"            # 基线：滚动中位数更抗噪
+    baseline_window_days: 28              # 用 4 周当基线（与中周期一致）
+
+    scope:
+      # 固化“趋势口径”
+      # 1) global_trend：用于判断系统疲劳/全局稳定
+      # 2) muscle_trend：用于判断局部疲劳/刺激不足（按肌群）
+      global_trend:
+        exercises_pool: "all_with_valid_perf"   # 可选：top_by_exposure / all_with_valid_perf
+        min_exercises_required: 6               # 全局趋势至少纳入的动作数，低于则返回 NA
+        aggregation: "median"                   # median 更抗噪
+      muscle_trend:
+        mapping_source: "exercises_yml"         # 通过动作->肌群映射聚合
+        include_secondary_muscles: true
+        secondary_weight: 0.5
+        min_exercises_required: 1               # 肌群趋势至少 1 个代表动作
+        aggregation: "weighted_median"          # 用动作权重做加权中位数（若实现复杂可先退化为 median）
+        ignore_if_global_na: true               # 全局趋势 NA 时，肌群趋势也标记为 NA
+  filters:
+    rir_range: [0, 2]
+    rep_range: [5, 15]
+
+  trend:
+    # 判定阈值（相对基线的变化比例）
+    up_pct: 0.02
+    down_pct: -0.03
+    stable_band: [-0.02, 0.02]
+    # 至少连续2个"周"窗口同方向才确认趋势（防止噪声）
+    confirm_weeks: 2
+
+fatigue_signals:
+  # 你目前只用“表现下滑模式 + 体重快速下降”
+  bodyweight_drop:
+    enabled: false
+    window_days: 7
+    drop_pct: 0.01        # 7天体重下降≥1% 触发（减脂期可提高容忍）
+  system_fatigue:
+    enabled: true
+    # 系统疲劳：多个动作同时表现下滑
+    multi_exercise_decline:
+      window: "micro_week"
+      scope: "global_trend"          # 固化：系统疲劳基于 global_trend 的动作池
+      min_exercises: 3                # ≥3个动作同窗下滑才算系统（可改）
+      decline_threshold_pct: -0.03    # 与 performance.down_pct 对齐
+  local_fatigue:
+    enabled: true
+    # 局部疲劳：某肌群相关动作下滑，但“整体未下滑”
+    muscle_decline_vs_global_stable:
+      window: "micro_week"
+      muscle_scope: "muscle_trend"          # 固化：局部疲劳基于 muscle_trend
+      muscle_decline_min_exercises: 1        # 该肌群至少1个代表动作下滑
+      muscle_decline_threshold_pct: -0.03    # 与 performance.down_pct 对齐
+      global_scope: "global_trend"          # 固化：全局稳定判定基于 global_trend
+      global_stable_band: [-0.02, 0.02]      # 全局（多数动作）仍稳定
+
+constraint_identification:
+  # 当系统与局部难区分时，默认按“系统约束”处理（保守性偏置）
+  ambiguity_default: "system"
+
+  # 决策输出类别（最小集）
+  labels:
+    - "system"               # 系统恢复能力限制
+    - "local"                # 局部恢复能力限制（按肌群）
+    - "stimulus_insufficient" # 刺激不足（可加量/加频/更接近力竭）
+    - "ok"                   # 无需调整
+
+  rules:
+    # 优先级：先识别系统崩，再看局部，再看刺激不足
+    - if:
+        system_fatigue: true
+        any_of:
+          - multi_exercise_decline: true
+          - bodyweight_drop: true
+      then: "system"
+
+    - if:
+        local_fatigue: true
+        muscle_decline_vs_global_stable: true
+      then: "local"
+
+    - if:
+        # 全局稳定或上升，但目标肌群长期不升：视为刺激不足（先给一个简单版本）
+        global_trend: "stable_or_up"
+        require_global_min_exercises: true
+        muscle_trend: "stable_or_down"
+      then: "stimulus_insufficient"
+
+    - else: "ok"
+
+adjustments:
+  # 调参幅度：给“默认动作”，后续你再按数据回标定
+  guardrails:
+    rir_bounds: [0, 4]
+    weekly_volume_change_max_pct: 0.25  # 每周最多改±25%，防震荡
+    frequency_bounds_per_week: [1, 3]   # 单肌群周频率边界（可改）
+
+    # 固化“有效组（effective sets）”的定义与作用范围
+    effective_sets_definition:
+      # 目前以 RIR 为唯一门槛（你暂不记录技术稳定性）
+      include_if_rir_range: [0, 3]     # 计入有效组的 RIR 范围（含边界）
+      exclude_if_missing_rir: true
+      per_set_weight:
+        primary_muscle: 1.0
+        secondary_muscle: 0.5
+
+    volume_application:
+      # volume_multiplier / muscle_volume_multiplier 的作用范围固化
+      unit: "weekly_effective_sets"   # 以“周有效组”为单位调整
+      scope_default: "all_muscles"    # system / stimulus_insufficient 默认作用于全肌群
+      scope_local: "affected_muscles" # local 仅作用于被判定局部疲劳的肌群
+      apply_to:
+        # 对动作层面的落地方式：按肌群在该周的动作集合中等比例缩放
+        redistribute_within_muscle: true
+        preserve_exercise_proportions: true
+      rounding:
+        method: "nearest_int"         # 组数必须是整数
+        min_sets_per_muscle_per_week: 0
+
+  by_constraint:
+    system:
+      single_session:
+        rir_delta: +1            # 当次更保守一点（避免硬顶）
+      micro_week:
+        volume_multiplier: 0.85
+        volume_scope: "all_muscles"      # 固化：系统约束调全局周有效组
+      meso_4w:
+        frequency_delta: 0       # 默认不动频率，优先换“系统成本更低”的动作
+        exercise_policy: "reduce_system_cost"  # 例如：复合→器械/更稳定版本
+      macro_16w:
+        muscle_priority_policy: "shift_to_maintenance_or_deload"
+
+    local:
+      single_session:
+        # 只对“受影响肌群”的动作更保守
+        muscle_specific_rir_delta: +1
+      micro_week:
+        muscle_volume_multiplier: 0.80
+        volume_scope: "affected_muscles" # 固化：局部约束只调受影响肌群的周有效组
+        apply_to_muscle_sets_only: true
+      meso_4w:
+        frequency_delta: -0.5          # 允许做“3周2练”这种折中（实现时可离散化）
+        exercise_policy: "reduce_joint_irritation_or_eccentric_load"
+      macro_16w:
+        muscle_priority_policy: "deprioritize_if_persistent"
+
+    stimulus_insufficient:
+      single_session:
+        rir_delta: -1                  # 更接近力竭（受 guardrails 限制）
+      micro_week:
+        volume_multiplier: 1.10
+        volume_scope: "all_muscles"      # 固化：刺激不足默认全局加量（后续可按肌群优先级细化）
+      meso_4w:
+        frequency_delta: +1            # 周频+1（或在动作库中补一个代表动作）
+        exercise_policy: "add_lengthened_bias_variant"
+      macro_16w:
+        muscle_priority_policy: "increase_priority"
+
+muscle_targets:
+  # 默认从 muscles.yml 读取（里面每个肌群 target=8，weekly_sets_target=120）
+  source: "muscles_yml"
+  key_total: "weekly_sets_target"
+  key_per_muscle: "target"
+
+# --- Compatibility blocks for modular run.py (MVP keys) ---
+# The following blocks mirror the current detailed config using the simplified keys.
+
+fatigue:
+  system:
+    # system fatigue: multiple exercises decline in the latest week
+    min_declining_exercises: 3
+    decline_threshold_pct: -0.03
+    # bodyweight drop as an additional system-fatigue trigger
+    bodyweight_drop:
+      enabled: false
+      window_days: 7
+      drop_pct: 0.01
+  local:
+    # local fatigue: a muscle/bodypart declines while global stays stable
+    muscle_decline_threshold_pct: -0.03
+    global_stable_band: [-0.02, 0.02]
+
+constraints:
+  ambiguity_default: "system"
+  labels: ["system", "local", "stimulus_insufficient", "ok"]
+  rules:
+    - if:
+        system_fatigue: true
+      then: "system"
+
+    - if:
+        local_fatigue: true
+      then: "local"
+
+    - if:
+        global_trend: "stable_or_up"
+        muscle_trend: "stable_or_down"
+      then: "stimulus_insufficient"
+
+    - else: "ok"
+
+adjust:
+  guardrails:
+    rir_bounds: [0, 4]
+    weekly_volume_change_max_pct: 0.25
+
+  # Effective sets definition for MVP
+  effective_sets:
+    include_if_rir_range: [0, 3]
+    exclude_if_missing_rir: true
+    secondary_weight: 0.5
+
+  by_state:
+    maintain:
+      # default: do nothing; adjust.py will early-return when constraint==ok and no muscle_states
+      session: {}
+      week: {}
+
+    advance:
+      # allow progress (prefer stimulus_insufficient style)
+      session:
+        rir_delta: -1
+      week:
+        volume_multiplier: 1.10
+
+    retreat:
+      # reduce stimulus / increase recovery margin (prefer system style)
+      session:
+        rir_delta: +1
+      week:
+        volume_multiplier: 0.85
+
+  by_constraint:
+    system:
+      session:
+        rir_delta: +1
+      week:
+        volume_multiplier: 0.85
+
+    local:
+      session:
+        muscle_rir_delta: +1
+      week:
+        muscle_volume_multiplier: 0.80
+
+    stimulus_insufficient:
+      session:
+        rir_delta: -1
+      week:
+        volume_multiplier: 1.10

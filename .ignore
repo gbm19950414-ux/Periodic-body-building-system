@@ -1,0 +1,10 @@
+01_data/logs/
+.venv/
+venv/
+# macOS system files
+.DS_Store
+# 忽略 YAML 文件
+*.yaml
+*.yml
+*.xlsx
+*.png

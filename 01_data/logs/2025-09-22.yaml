@@ -1,0 +1,132 @@
+- '- id': 1
+  name: 引体向上
+  plan_weight_kg: 1.0
+  plan_rep: 9.0
+  plan_rir: 2.0
+  plan_rest: 0.0
+  actual_weight_actual_kg: 1
+  rep: 11
+  actual_rir: 1
+  actual_rest: 1.5
+  date: '2025-09-22'
+- '- id': 2
+  name: 引体向上
+  actual_weight_actual_kg: 1
+  rep: 7
+  actual_rir: 1
+  actual_rest: 2.0
+  date: '2025-09-22'
+- '- id': 3
+  name: 引体向上
+  actual_weight_actual_kg: 1
+  rep: 6
+  actual_rir: 1
+  actual_rest: 2.0
+  date: '2025-09-22'
+- '- id': 4
+  name: 引体向上
+  actual_weight_actual_kg: 1
+  rep: 8
+  actual_rir: 1
+  actual_rest: 2.0
+  date: '2025-09-22'
+- '- id': 5
+  name: 站姿绳索低位高拉飞鸟
+  plan_weight_kg: 15.0
+  plan_rep: 12.0
+  plan_rir: 1.0
+  plan_rest: 1.0
+  actual_weight_actual_kg: 20
+  rep: 9
+  actual_rir: 3
+  actual_rest: 2.0
+  date: '2025-09-22'
+- '- id': 6
+  name: 站姿绳索低位高拉飞鸟
+  actual_weight_actual_kg: 30
+  rep: 7
+  actual_rir: 1
+  actual_rest: 1.0
+  date: '2025-09-22'
+- '- id': 7
+  name: 站姿绳索低位高拉飞鸟
+  actual_weight_actual_kg: 30
+  rep: 8
+  actual_rir: 1
+  actual_rest: 1.0
+  date: '2025-09-22'
+- '- id': 8
+  name: 站姿绳索低位高拉飞鸟
+  actual_weight_actual_kg: 20
+  rep: 12
+  actual_rir: 1
+  actual_rest: 1.0
+  date: '2025-09-22'
+- '- id': 9
+  name: 上斜哑铃飞鸟
+  actual_weight_actual_kg: 15
+  rep: 12
+  actual_rir: 1
+  actual_rest: 1.0
+  date: '2025-09-22'
+- '- id': 10
+  name: 上斜哑铃飞鸟
+  actual_weight_actual_kg: 20
+  rep: 12
+  actual_rir: 1
+  actual_rest: 1.0
+  date: '2025-09-22'
+- '- id': 11
+  name: 上斜哑铃飞鸟
+  actual_weight_actual_kg: 25
+  rep: 8
+  actual_rir: 1
+  actual_rest: 2.0
+  date: '2025-09-22'
+- '- id': 12
+  name: 上斜哑铃飞鸟
+  actual_weight_actual_kg: 25
+  rep: 7
+  actual_rir: 1
+  actual_rest: 1.0
+  date: '2025-09-22'
+- '- id': 13
+  name: 上斜杠铃推举
+  plan_weight_kg: 65.0
+  plan_rep: 10.0
+  plan_rir: 1.0
+  plan_rest: 1.0
+  actual_weight_actual_kg: 65
+  rep: 9
+  actual_rir: 1
+  actual_rest: 2.0
+  date: '2025-09-22'
+- '- id': 14
+  name: 上斜杠铃推举
+  plan_weight_kg: 65.0
+  plan_rep: 9.0
+  plan_rir: 1.0
+  plan_rest: 2.0
+  actual_weight_actual_kg: 65
+  rep: 5
+  actual_rir: 1
+  actual_rest: 2.0
+  date: '2025-09-22'
+- '- id': 15
+  name: 上斜杠铃推举
+  plan_weight_kg: 60.0
+  plan_rep: 10.0
+  plan_rir: 1.0
+  plan_rest: 2.0
+  actual_weight_actual_kg: 60
+  rep: 4
+  actual_rir: 1
+  actual_rest: 2.0
+  date: '2025-09-22'
+- '- id': 16
+  name: 上斜杠铃推举
+  actual_weight_actual_kg: 60
+  rep: 4
+  actual_rir: 1
+  actual_rest: 2.0
+  date: '2025-09-22'

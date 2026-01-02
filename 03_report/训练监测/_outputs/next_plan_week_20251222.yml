@@ -1,0 +1,13 @@
+constraint: local
+state: maintain
+state_reason: local_fatigue
+week_start: '2025-12-22'
+session: {}
+week:
+  affected_muscles:
+  - chest_lower
+  - hamstrings
+  - quads
+notes:
+- RIR bounds are [0, 4] (apply during plan generation).
+- 'Adjustment branch: by_state:maintain.'

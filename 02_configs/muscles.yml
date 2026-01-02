@@ -1,0 +1,550 @@
+schema_version: 3
+
+# 训练设计中的“肌肉最小单位”
+# - leaf: 最小训练单位（频率/训练量/恢复约束的真实主体）
+# - group: 聚合单位（可递归展开为 leaf 列表，用于统计/计划口径）
+#
+# 设计约定：
+# 1) 本文件仅描述解剖学肌肉/肌群的名称与层级（不使用功能性命名如 vertical_pull / horizontal_pull）
+# 2) 系统其它地方引用 muscles.<id>；未来细分/改名通过 redirects 兼容旧数据
+
+muscles:
+  # ====================
+  # Root groups（解剖学分区口径）
+  # ====================
+  upper_body:
+    type: group
+    label: 上肢
+    children:
+      - thorax_muscles
+      - shoulder_muscles
+      - back_muscles
+      - arm_muscles
+      - forearm_muscles
+      - abdominal_wall
+
+  lower_body:
+    type: group
+    label: 下肢
+    children:
+      - hip_muscles
+      - thigh_muscles
+      - leg_muscles
+
+  # ====================
+  # Upper body groups
+  # ====================
+  thorax_muscles:
+    type: group
+    label: 胸廓肌群
+    children:
+      - pectoralis_major
+      - pectoralis_minor
+      - serratus_anterior
+
+  pectoralis_major:
+    type: group
+    label: 胸大肌
+    children:
+      - pectoralis_major_clavicular_head
+      - pectoralis_major_sternocostal_head
+      - pectoralis_major_abdominal_part
+
+  shoulder_muscles:
+    type: group
+    label: 肩部肌群
+    children:
+      - deltoid
+      - rotator_cuff
+
+  deltoid:
+    type: group
+    label: 三角肌
+    children:
+      - deltoid_anterior
+      - deltoid_middle
+      - deltoid_posterior
+
+  rotator_cuff:
+    type: group
+    label: 旋转袖肌群
+    children:
+      - supraspinatus
+      - infraspinatus
+      - teres_minor
+      - subscapularis
+
+  back_muscles:
+    type: group
+    label: 背部肌群
+    children:
+      - latissimus_dorsi
+      - teres_major
+      - trapezius
+      - rhomboids
+      - erector_spinae
+
+  trapezius:
+    type: group
+    label: 斜方肌
+    children:
+      - trapezius_upper
+      - trapezius_middle
+      - trapezius_lower
+
+  rhomboids:
+    type: group
+    label: 菱形肌
+    children:
+      - rhomboid_major
+      - rhomboid_minor
+
+  arm_muscles:
+    type: group
+    label: 上臂肌群
+    children:
+      - biceps_brachii
+      - triceps_brachii
+
+  biceps_brachii:
+    type: group
+    label: 肱二头肌
+    children:
+      - biceps_brachii_long_head
+      - biceps_brachii_short_head
+
+  triceps_brachii:
+    type: group
+    label: 肱三头肌
+    children:
+      - triceps_brachii_long_head
+      - triceps_brachii_lateral_head
+      - triceps_brachii_medial_head
+
+  forearm_muscles:
+    type: group
+    label: 前臂肌群（统称）
+    children:
+      - forearm_flexors
+      - forearm_extensors
+
+  forearm_flexors:
+    type: leaf
+    label: 前臂屈肌群
+    description: 前臂屈肌群（总称）
+    notes: 若你后续对腕屈/握力做专项，可再细分到具体肌肉
+
+  forearm_extensors:
+    type: leaf
+    label: 前臂伸肌群
+    description: 前臂伸肌群（总称）
+    notes: 若你后续对腕伸/肘外侧做专项，可再细分到具体肌肉
+
+  abdominal_wall:
+    type: group
+    label: 腹壁肌群
+    children:
+      - rectus_abdominis
+      - external_oblique
+      - internal_oblique
+      - transversus_abdominis
+
+  # ====================
+  # Lower body groups
+  # ====================
+  hip_muscles:
+    type: group
+    label: 髋部肌群
+    children:
+      - gluteal_muscles
+      - hip_abductors
+      - hip_adductors
+      - iliopsoas
+
+  gluteal_muscles:
+    type: group
+    label: 臀肌群
+    children:
+      - gluteus_maximus
+      - gluteus_medius
+      - gluteus_minimus
+
+  hip_abductors:
+    type: leaf
+    label: 髋外展肌群
+    description: 髋外展肌群（臀中肌、臀小肌为主）
+    notes: 坐姿/器械腿外展主力；若已单独管理臀中/臀小，可改为 group 并重定向
+
+  hip_adductors:
+    type: group
+    label: 髋内收肌群
+    children:
+      - adductor_longus
+      - adductor_brevis
+      - adductor_magnus
+      - gracilis
+      - pectineus
+
+  thigh_muscles:
+    type: group
+    label: 大腿肌群
+    children:
+      - quadriceps_femoris
+      - hamstrings
+
+  quadriceps_femoris:
+    type: group
+    label: 股四头肌
+    children:
+      - rectus_femoris
+      - vastus_lateralis
+      - vastus_medialis
+      - vastus_intermedius
+
+  hamstrings:
+    type: group
+    label: 腘绳肌群
+    children:
+      - biceps_femoris
+      - semitendinosus
+      - semimembranosus
+
+  leg_muscles:
+    type: group
+    label: 小腿肌群
+    children:
+      - triceps_surae
+      - tibialis_anterior
+
+  triceps_surae:
+    type: group
+    label: 小腿三头肌
+    children:
+      - gastrocnemius
+      - soleus
+
+  # ====================
+  # Leaves（解剖学肌肉：最小训练单位）
+  # ====================
+  pectoralis_major_clavicular_head:
+    type: leaf
+    label: 胸大肌锁骨头
+    description: Pectoralis major (clavicular head)
+
+  pectoralis_major_sternocostal_head:
+    type: leaf
+    label: 胸大肌胸骨肋软骨头
+    description: Pectoralis major (sternocostal head)
+
+  pectoralis_major_abdominal_part:
+    type: leaf
+    label: 胸大肌腹部（腹肌部）
+    description: Pectoralis major (abdominal part)
+
+  pectoralis_minor:
+    type: leaf
+    label: 胸小肌
+    description: Pectoralis minor
+
+  serratus_anterior:
+    type: leaf
+    label: 前锯肌
+    description: Serratus anterior
+
+  deltoid_anterior:
+    type: leaf
+    label: 三角肌前束
+    description: Deltoid (anterior)
+
+  deltoid_middle:
+    type: leaf
+    label: 三角肌中束
+    description: Deltoid (middle)
+
+  deltoid_posterior:
+    type: leaf
+    label: 三角肌后束
+    description: Deltoid (posterior)
+
+  supraspinatus:
+    type: leaf
+    label: 冈上肌
+    description: Supraspinatus
+
+  infraspinatus:
+    type: leaf
+    label: 冈下肌
+    description: Infraspinatus
+
+  teres_minor:
+    type: leaf
+    label: 小圆肌
+    description: Teres minor
+
+  subscapularis:
+    type: leaf
+    label: 肩胛下肌
+    description: Subscapularis
+
+  latissimus_dorsi:
+    type: leaf
+    label: 背阔肌
+    description: Latissimus dorsi
+
+  teres_major:
+    type: leaf
+    label: 大圆肌
+    description: Teres major
+
+  trapezius_upper:
+    type: leaf
+    label: 斜方肌上束
+    description: Trapezius (upper)
+
+  trapezius_middle:
+    type: leaf
+    label: 斜方肌中束
+    description: Trapezius (middle)
+
+  trapezius_lower:
+    type: leaf
+    label: 斜方肌下束
+    description: Trapezius (lower)
+
+  rhomboid_major:
+    type: leaf
+    label: 大菱形肌
+    description: Rhomboid major
+
+  rhomboid_minor:
+    type: leaf
+    label: 小菱形肌
+    description: Rhomboid minor
+
+  erector_spinae:
+    type: leaf
+    label: 竖脊肌群
+    description: Erector spinae (iliocostalis/longissimus/spinalis)
+    notes: 更偏系统性疲劳约束项；如需细分可按部位（胸/腰）或按肌群（髂肋/最长/棘）拆分
+
+  biceps_brachii_long_head:
+    type: leaf
+    label: 肱二头肌长头
+    description: Biceps brachii (long head)
+
+  biceps_brachii_short_head:
+    type: leaf
+    label: 肱二头肌短头
+    description: Biceps brachii (short head)
+
+  triceps_brachii_long_head:
+    type: leaf
+    label: 肱三头肌长头
+    description: Triceps brachii (long head)
+
+  triceps_brachii_lateral_head:
+    type: leaf
+    label: 肱三头肌外侧头
+    description: Triceps brachii (lateral head)
+
+  triceps_brachii_medial_head:
+    type: leaf
+    label: 肱三头肌内侧头
+    description: Triceps brachii (medial head)
+
+  gluteus_maximus:
+    type: leaf
+    label: 臀大肌
+    description: Gluteus maximus
+
+  gluteus_medius:
+    type: leaf
+    label: 臀中肌
+    description: Gluteus medius
+
+  gluteus_minimus:
+    type: leaf
+    label: 臀小肌
+    description: Gluteus minimus
+
+  iliopsoas:
+    type: leaf
+    label: 髂腰肌
+    description: Iliopsoas
+
+  adductor_longus:
+    type: leaf
+    label: 内收长肌
+    description: Adductor longus
+
+  adductor_brevis:
+    type: leaf
+    label: 内收短肌
+    description: Adductor brevis
+
+  adductor_magnus:
+    type: leaf
+    label: 内收大肌
+    description: Adductor magnus
+
+  gracilis:
+    type: leaf
+    label: 股薄肌
+    description: Gracilis
+
+  pectineus:
+    type: leaf
+    label: 耻骨肌
+    description: Pectineus
+
+  rectus_femoris:
+    type: leaf
+    label: 股直肌
+    description: Rectus femoris
+
+  vastus_lateralis:
+    type: leaf
+    label: 股外侧肌
+    description: Vastus lateralis
+
+  vastus_medialis:
+    type: leaf
+    label: 股内侧肌
+    description: Vastus medialis
+
+  vastus_intermedius:
+    type: leaf
+    label: 股中间肌
+    description: Vastus intermedius
+
+  biceps_femoris:
+    type: leaf
+    label: 股二头肌
+    description: Biceps femoris
+
+  semitendinosus:
+    type: leaf
+    label: 半腱肌
+    description: Semitendinosus
+
+  semimembranosus:
+    type: leaf
+    label: 半膜肌
+    description: Semimembranosus
+
+  tibialis_anterior:
+    type: leaf
+    label: 胫骨前肌
+    description: Tibialis anterior
+
+  gastrocnemius:
+    type: leaf
+    label: 腓肠肌
+    description: Gastrocnemius
+
+  soleus:
+    type: leaf
+    label: 比目鱼肌
+    description: Soleus
+
+  rectus_abdominis:
+    type: leaf
+    label: 腹直肌
+    description: Rectus abdominis
+
+  external_oblique:
+    type: leaf
+    label: 腹外斜肌
+    description: External oblique
+
+  internal_oblique:
+    type: leaf
+    label: 腹内斜肌
+    description: Internal oblique
+
+  transversus_abdominis:
+    type: leaf
+    label: 腹横肌
+    description: Transversus abdominis
+
+# 向后兼容：从 schema_version=2 的旧 ID 映射到新的解剖学 ID
+redirects:
+  # schema v2 -> v3 (one-to-one where possible)
+  abs:
+    to: { rectus_abdominis: 1.0 }
+    reason: v3 细分为腹壁肌群；默认映射到腹直肌
+  lats:
+    to: { latissimus_dorsi: 1.0 }
+    reason: 规范命名
+  teres_upper_back:
+    to:
+      teres_major: 0.4
+      trapezius_middle: 0.2
+      trapezius_lower: 0.2
+      rhomboid_major: 0.1
+      rhomboid_minor: 0.1
+    reason: v2 为协同区概念；v3 拆分为具体肌肉（按经验权重投影）
+  chest_upper:
+    to: { pectoralis_major_clavicular_head: 1.0 }
+    reason: v2 上胸 -> v3 胸大肌锁骨头
+  chest_middle:
+    to: { pectoralis_major_sternocostal_head: 1.0 }
+    reason: v2 中胸 -> v3 胸大肌胸骨肋软骨头
+  chest_lower:
+    to: { pectoralis_major_abdominal_part: 1.0 }
+    reason: v2 下胸 -> v3 胸大肌腹部（腹肌部）
+  delts_front:
+    to: { deltoid_anterior: 1.0 }
+    reason: 规范命名
+  delts_side:
+    to: { deltoid_middle: 1.0 }
+    reason: 规范命名
+  delts_rear:
+    to: { deltoid_posterior: 1.0 }
+    reason: 规范命名
+  biceps_long:
+    to: { biceps_brachii_long_head: 1.0 }
+    reason: 规范命名
+  biceps_short:
+    to: { biceps_brachii_short_head: 1.0 }
+    reason: 规范命名
+  triceps_long:
+    to: { triceps_brachii_long_head: 1.0 }
+    reason: 规范命名
+  triceps_lateral_medial:
+    to:
+      triceps_brachii_lateral_head: 0.5
+      triceps_brachii_medial_head: 0.5
+    reason: v2 合并头 -> v3 拆分外侧/内侧
+  glutes:
+    to: { gluteus_maximus: 1.0 }
+    reason: v3 臀肌群细分；默认映射到臀大肌
+  hamstrings:
+    to:
+      biceps_femoris: 0.34
+      semitendinosus: 0.33
+      semimembranosus: 0.33
+    reason: v2 腘绳群 -> v3 具体肌肉
+  quads:
+    to:
+      rectus_femoris: 0.25
+      vastus_lateralis: 0.25
+      vastus_medialis: 0.25
+      vastus_intermedius: 0.25
+    reason: v2 股四头 -> v3 具体肌肉
+  hip_abductors:
+    to: { hip_abductors: 1.0 }
+    reason: v3 保留该叶子作为髋外展肌群统称
+  hip_adductors:
+    to:
+      adductor_longus: 0.2
+      adductor_brevis: 0.2
+      adductor_magnus: 0.3
+      gracilis: 0.15
+      pectineus: 0.15
+    reason: v2 髋内收群 -> v3 具体肌肉
+  calves:
+    to:
+      gastrocnemius: 0.5
+      soleus: 0.5
+    reason: v2 小腿统称 -> v3 腓肠/比目鱼

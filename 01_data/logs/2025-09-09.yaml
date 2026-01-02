@@ -1,0 +1,53 @@
+date: '2025-09-09'
+bodyweight_kg: 69.55
+abdominal_skinfold_mm: 15.7
+logs: 需要为每个rir增加客观生理指标
+training:
+- id: 1
+  name: 10度俯身杠铃划船
+  plan_weight_kg: 97.5
+  plan_rep: 12
+  plan_rir: 3
+  plan_rest: 3
+  actual_weight_kg: 50
+  rep: 10
+  actual_rir: 3
+  actual_rest: 2
+- id: 2
+  name: 10度俯身杠铃划船
+  plan_weight_kg: 97.5
+  plan_rep: 12
+  plan_rir: 3
+  plan_rest: 3
+  actual_weight_kg: 50
+  rep: 12
+  actual_rir: 3
+  actual_rest: 2
+- id: 3
+  name: 站姿杠铃划船
+  plan_weight_kg: 37.44
+  plan_rep: 12
+  plan_rir: 3
+  plan_rest: 3
+  actual_weight_kg: 30
+  rep: 12
+  actual_rir: 2
+  actual_rest: 2
+- id: 4
+  name: 站姿杠铃划船
+  plan_weight_kg: 37.44
+  plan_rep: 12
+  plan_rir: 3
+  plan_rest: 3
+  actual_weight_kg: 30
+  rep: 8
+  actual_rir: 2
+  actual_rest: 1
+- id: 5
+  name: 户外步行
+  plan_heart_rate: 105
+  plan_duration_min: 18
+start_time: '2025-09-09 13:00:54'
+end_time: '2025-09-09 14:20:01'
+objective_behavior: 4
+subjective_state: 4

@@ -1,0 +1,117 @@
+- '- id': 1
+  name: ' 仰卧史密斯推举'
+  plan_rep: 15
+  plan_rir: 3
+  actual_weight_actual_kg: 50
+  rep: 10
+  actual_rir: 2
+  actual_rest: 1
+  date: '2025-09-11'
+- '- id': 2
+  name: ' 仰卧史密斯推举'
+  plan_rep: 15
+  plan_rir: 3
+  actual_weight_actual_kg: 50
+  rep: 7
+  actual_rir: 2
+  actual_rest: 1
+  date: '2025-09-11'
+- '- id': 3
+  name: ' 引体向上'
+  plan_rep: 15
+  plan_rir: 3
+  actual_weight_actual_kg: 69
+  rep: 8
+  actual_rir: 2
+  actual_rest: 2
+  date: '2025-09-11'
+- '- id': 4
+  name: ' 上斜杠铃推举'
+  plan_rep: 15
+  plan_rir: 3
+  actual_weight_actual_kg: 40
+  rep: 12
+  actual_rir: 4
+  actual_rest: 1
+  date: '2025-09-11'
+- '- id': 5
+  name: ' 上斜杠铃推举'
+  plan_rep: 15
+  plan_rir: 3
+  actual_weight_actual_kg: 40
+  rep: 13
+  actual_rir: 2
+  actual_rest: 1
+  date: '2025-09-11'
+- '- id': 6
+  name: ' 90度俯身杠铃宽握划船'
+  plan_rep: 15
+  plan_rir: 3
+  actual_weight_actual_kg: 40
+  rep: 10
+  actual_rir: 3
+  actual_rest: 1
+  date: '2025-09-11'
+- '- id': 7
+  name: ' 90度俯身杠铃宽握划船'
+  plan_rep: 15
+  plan_rir: 3
+  actual_weight_actual_kg: 40
+  rep: 12
+  actual_rir: 3
+  actual_rest: 1
+  date: '2025-09-11'
+- '- id': 8
+  name: ' 挺身双杠臂屈伸'
+  plan_rep: 15
+  plan_rir: 3
+  actual_weight_actual_kg: 69
+  rep: 5
+  actual_rir: 3
+  actual_rest: 1
+  date: '2025-09-11'
+- '- id': 9
+  name: ' 挺身双杠臂屈伸'
+  plan_rep: 15
+  plan_rir: 3
+  actual_weight_actual_kg: 69
+  rep: 12
+  actual_rir: 3
+  actual_rest: 1
+  date: '2025-09-11'
+- '- id': 10
+  name: ' 坐姿器械宽握划船'
+  plan_rep: 15
+  plan_rir: 3
+  actual_weight_actual_kg: 40
+  rep: 10
+  actual_rir: 3
+  actual_rest: 1
+  date: '2025-09-11'
+- '- id': 11
+  name: ' 坐姿器械宽握划船'
+  plan_rep: 15
+  plan_rir: 3
+  actual_weight_actual_kg: 40
+  rep: 9
+  actual_rir: 3
+  actual_rest: 1
+  date: '2025-09-11'
+- '- id': 12
+  name: ' 俯卧杠铃片挺身'
+  plan_rep: 15
+  plan_rir: 3
+  actual_weight_actual_kg: 10
+  rep: 8
+  actual_rir: 2
+  actual_rest: 1
+  date: '2025-09-11'
+- '- id': 13
+  name: ' 俯卧杠铃片挺身'
+  plan_rep: 15
+  plan_rir: 3
+  actual_weight_actual_kg: 10
+  rep: 10
+  actual_rir: 2
+  actual_rest: 1
+  date: '2025-09-11'

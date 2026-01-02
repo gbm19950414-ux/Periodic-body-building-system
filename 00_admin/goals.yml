@@ -1,0 +1,12 @@
+goal: hypertrophy
+notes: 年度增肌为主；每4周卸载一次；若出现连续两次同动作下滑→提前卸载或降重。
+priority_muscles:
+- back
+- glutes
+- chest
+sessions_per_week: 6
+split: PPLx2
+start_date: '2025-09-29'
+time_per_session_max: 90
+time_per_session_min: 60
+year: 2025

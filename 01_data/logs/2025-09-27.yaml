@@ -1,0 +1,194 @@
+- '- id': 1
+  name: 杠铃硬拉
+  plan_weight_kg: 100.0
+  plan_rep: 9.0
+  plan_rir: 1.5
+  plan_rest: 2.0
+  历史最高e1rm_weight_kg: 100.0
+  历史最高e1rm_rep: 9.0
+  历史最高e1rm_rir: 1.5
+  历史最高e1rm_rest: 2.0
+  date: '2025-09-27'
+- '- id': 2
+  name: 杠铃硬拉
+  plan_weight_kg: 100.0
+  plan_rep: 9.0
+  plan_rir: 1.5
+  plan_rest: 2.0
+  历史最高e1rm_weight_kg: 100.0
+  历史最高e1rm_rep: 9.0
+  历史最高e1rm_rir: 1.5
+  历史最高e1rm_rest: 2.0
+  date: '2025-09-27'
+- '- id': 3
+  name: 杠铃硬拉
+  plan_weight_kg: 100.0
+  plan_rep: 9.0
+  plan_rir: 1.5
+  plan_rest: 2.0
+  历史最高e1rm_weight_kg: 100.0
+  历史最高e1rm_rep: 9.0
+  历史最高e1rm_rir: 1.5
+  历史最高e1rm_rest: 2.0
+  date: '2025-09-27'
+- '- id': 4
+  name: 坐姿器械内旋腿弯举
+  plan_weight_kg: 40.0
+  plan_rep: 15.0
+  plan_rir: 3.0
+  plan_rest: 2.0
+  历史最高e1rm_weight_kg: 40.0
+  历史最高e1rm_rep: 15.0
+  历史最高e1rm_rir: 3.0
+  历史最高e1rm_rest: 2.0
+  date: '2025-09-27'
+- '- id': 5
+  name: 坐姿器械内旋腿弯举
+  plan_weight_kg: 40.0
+  plan_rep: 15.0
+  plan_rir: 3.0
+  plan_rest: 2.0
+  历史最高e1rm_weight_kg: 40.0
+  历史最高e1rm_rep: 15.0
+  历史最高e1rm_rir: 3.0
+  历史最高e1rm_rest: 2.0
+  date: '2025-09-27'
+- '- id': 6
+  name: 坐姿器械内旋腿弯举
+  plan_weight_kg: 40.0
+  plan_rep: 15.0
+  plan_rir: 3.0
+  plan_rest: 2.0
+  历史最高e1rm_weight_kg: 40.0
+  历史最高e1rm_rep: 15.0
+  历史最高e1rm_rir: 3.0
+  历史最高e1rm_rest: 2.0
+  date: '2025-09-27'
+- '- id': 7
+  name: 坐姿器械内旋腿弯举
+  plan_weight_kg: 40.0
+  plan_rep: 15.0
+  plan_rir: 3.0
+  plan_rest: 2.0
+  历史最高e1rm_weight_kg: 40.0
+  历史最高e1rm_rep: 15.0
+  历史最高e1rm_rir: 3.0
+  历史最高e1rm_rest: 2.0
+  date: '2025-09-27'
+- '- id': 8
+  name: 俯卧器械外旋腿弯举
+  date: '2025-09-27'
+- '- id': 9
+  name: 俯卧器械外旋腿弯举
+  date: '2025-09-27'
+- '- id': 10
+  name: 俯卧器械外旋腿弯举
+  date: '2025-09-27'
+- '- id': 11
+  name: 坐姿史密斯提踵
+  date: '2025-09-27'
+- '- id': 12
+  name: 坐姿史密斯提踵
+  date: '2025-09-27'
+- '- id': 13
+  name: 坐姿史密斯提踵
+  date: '2025-09-27'
+- '- id': 14
+  name: 站姿器械提踵
+  plan_weight_kg: 80.0
+  plan_rep: 20.0
+  plan_rir: 1.0
+  plan_rest: 2.0
+  历史最高e1rm_weight_kg: 80.0
+  历史最高e1rm_rep: 20.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 2.0
+  date: '2025-09-27'
+- '- id': 15
+  name: 站姿器械提踵
+  plan_weight_kg: 80.0
+  plan_rep: 20.0
+  plan_rir: 1.0
+  plan_rest: 2.0
+  历史最高e1rm_weight_kg: 80.0
+  历史最高e1rm_rep: 20.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 2.0
+  date: '2025-09-27'
+- '- id': 16
+  name: 站姿器械提踵
+  plan_weight_kg: 80.0
+  plan_rep: 20.0
+  plan_rir: 1.0
+  plan_rest: 2.0
+  历史最高e1rm_weight_kg: 80.0
+  历史最高e1rm_rep: 20.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 2.0
+  date: '2025-09-27'
+- '- id': 17
+  name: 坐姿器械腿内收
+  plan_weight_kg: 40.0
+  plan_rep: 11.0
+  plan_rir: 1.0
+  plan_rest: 0.0
+  历史最高e1rm_weight_kg: 40.0
+  历史最高e1rm_rep: 11.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 0.0
+  date: '2025-09-27'
+- '- id': 18
+  name: 坐姿器械腿内收
+  plan_weight_kg: 40.0
+  plan_rep: 11.0
+  plan_rir: 1.0
+  plan_rest: 0.0
+  历史最高e1rm_weight_kg: 40.0
+  历史最高e1rm_rep: 11.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 0.0
+  date: '2025-09-27'
+- '- id': 19
+  name: 坐姿器械腿内收
+  plan_weight_kg: 40.0
+  plan_rep: 11.0
+  plan_rir: 1.0
+  plan_rest: 0.0
+  历史最高e1rm_weight_kg: 40.0
+  历史最高e1rm_rep: 11.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 0.0
+  date: '2025-09-27'
+- '- id': 20
+  name: 坐姿器械腿外展
+  plan_weight_kg: 50.0
+  plan_rep: 10.0
+  plan_rir: 0.0
+  plan_rest: 1.0
+  历史最高e1rm_weight_kg: 50.0
+  历史最高e1rm_rep: 10.0
+  历史最高e1rm_rir: 0.0
+  历史最高e1rm_rest: 1.0
+  date: '2025-09-27'
+- '- id': 21
+  name: 坐姿器械腿外展
+  plan_weight_kg: 50.0
+  plan_rep: 10.0
+  plan_rir: 0.0
+  plan_rest: 1.0
+  历史最高e1rm_weight_kg: 50.0
+  历史最高e1rm_rep: 10.0
+  历史最高e1rm_rir: 0.0
+  历史最高e1rm_rest: 1.0
+  date: '2025-09-27'
+- '- id': 22
+  name: 坐姿器械腿外展
+  plan_weight_kg: 50.0
+  plan_rep: 10.0
+  plan_rir: 0.0
+  plan_rest: 1.0
+  历史最高e1rm_weight_kg: 50.0
+  历史最高e1rm_rep: 10.0
+  历史最高e1rm_rir: 0.0
+  历史最高e1rm_rest: 1.0
+  date: '2025-09-27'

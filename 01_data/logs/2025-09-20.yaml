@@ -1,0 +1,147 @@
+- '- id': 1
+  name: 跪姿器械转体卷腹
+  actual_weight_actual_kg: 30
+  rep: 10.0
+  actual_rir: 1.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 2
+  name: 跪姿器械转体卷腹
+  actual_weight_actual_kg: 30
+  rep: 9.0
+  actual_rir: 1.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 3
+  name: 跪姿器械转体卷腹
+  actual_weight_actual_kg: 30
+  rep: 7.0
+  actual_rir: 1.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 4
+  name: 下斜卷腹
+  actual_weight_actual_kg: 1
+  rep: 14.0
+  actual_rir: 1.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 5
+  name: 罗马椅卷腹
+  actual_weight_actual_kg: 1
+  rep: 10.0
+  actual_rir: 1.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 6
+  name: 罗马椅卷腹
+  actual_weight_actual_kg: 1
+  rep: 12.0
+  actual_rir: 1.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 7
+  name: 跪姿绳索卷腹
+  actual_weight_actual_kg: 70
+  rep: 10.0
+  actual_rir: 2.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 8
+  name: 跪姿绳索卷腹
+  actual_weight_actual_kg: 80
+  rep: 6.0
+  actual_rir: 1.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 9
+  name: 跪姿绳索卷腹
+  actual_weight_actual_kg: 70
+  rep: 7.0
+  actual_rir: 1.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 10
+  name: 坐姿器械腿内收
+  actual_weight_actual_kg: 40
+  rep: 10.0
+  actual_rir: 1.0
+  actual_rest: 0
+  date: '2025-09-20'
+- '- id': 11
+  name: 坐姿器械腿内收
+  actual_weight_actual_kg: 40
+  rep: 8.0
+  actual_rir: 1.0
+  actual_rest: 0
+  date: '2025-09-20'
+- '- id': 12
+  name: 坐姿器械腿内收
+  actual_weight_actual_kg: 40
+  rep: 11.0
+  actual_rir: 1.0
+  actual_rest: 0
+  date: '2025-09-20'
+- '- id': 13
+  name: 坐姿器械腿外展
+  actual_weight_actual_kg: 40
+  rep: 9.5
+  actual_rir: 1.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 14
+  name: 坐姿器械腿外展
+  actual_weight_actual_kg: 40
+  rep: 13.0
+  actual_rir: 3.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 15
+  name: 坐姿器械腿外展
+  actual_weight_actual_kg: 50
+  rep: 10.0
+  actual_rir: 0.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 16
+  name: 坐姿器械内旋腿弯举
+  actual_weight_actual_kg: 20
+  rep: 8.0
+  actual_rir: 1.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 17
+  name: 坐姿器械内旋腿弯举
+  actual_weight_actual_kg: 20
+  rep: 5.0
+  actual_rir: 1.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 18
+  name: 坐姿器械内旋腿弯举
+  actual_weight_actual_kg: 20
+  rep: 7.0
+  actual_rir: 1.0
+  actual_rest: 1
+  date: '2025-09-20'
+- '- id': 19
+  name: 杠铃硬拉
+  actual_weight_actual_kg: 100
+  rep: 9.0
+  actual_rir: 1.5
+  actual_rest: 2
+  date: '2025-09-20'
+- '- id': 20
+  name: 杠铃硬拉
+  actual_weight_actual_kg: 100
+  rep: 9.0
+  actual_rir: 1.0
+  actual_rest: 2
+  date: '2025-09-20'
+- '- id': 21
+  name: 站姿器械提踵
+  actual_weight_actual_kg: 80
+  rep: 13.0
+  actual_rir: 2.0
+  actual_rest: 1
+  date: '2025-09-20'

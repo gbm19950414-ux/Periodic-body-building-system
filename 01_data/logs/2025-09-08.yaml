@@ -1,0 +1,43 @@
+date: '2025-09-08'
+bodyweight_kg: null
+abdominal_skinfold_mm: null
+logs: 自重太重，无法起到恢复效果，第一周应该以自由重量为主
+training:
+- id: 1
+  name: 引体向上
+  plan_weight_kg: 1
+  plan_rep: 12
+  plan_rir: 3
+  plan_rest: 3
+  actual_weight_kg: 1
+  rep: 3
+  actual_rir: 3
+  actual_rest: 3
+- id: 2
+  name: 双杠臂屈伸
+  plan_weight_kg: 1
+  plan_rep: 12
+  plan_rir: 3
+  plan_rest: 3
+  actual_weight_kg: 1
+  rep: 3
+  actual_rir: 2
+  actual_rest: 3
+- id: 3
+  name: 双杠臂屈伸
+  plan_weight_kg: 1
+  plan_rep: 12
+  plan_rir: 3
+  plan_rest: 3
+  actual_weight_kg: 1
+  rep: 4
+  actual_rir: 2
+  actual_rest: 3
+- id: 4
+  name: 户外步行
+  plan_heart_rate: 100
+  plan_duration_min: 16   # 由 start_time/end_time 计算得 16 分钟
+start_time: '2025-09-08 13:00:09'
+end_time: '2025-09-08 14:22:39'
+objective_behavior: 3
+subjective_state: 2

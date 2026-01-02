@@ -1,0 +1,262 @@
+- '- id': 1.0
+  name: Dumbbell Walking Lunge
+  name_cn: 哑铃行走弓步
+  actual_weight_actual_kg: 20.0
+  rep: 17.0
+  actual_rir: 2.0
+  actual_rest: 2.0
+  plan_rep: 10.0
+  plan_rir: 3.0
+  plan_rest: 2.0
+  date: '2025-10-04'
+- '- id': 2.0
+  name: Dumbbell Walking Lunge
+  name_cn: 哑铃行走弓步
+  actual_weight_actual_kg: 20.0
+  rep: 17.0
+  actual_rir: 2.0
+  actual_rest: 2.0
+  plan_rep: 10.0
+  plan_rir: 3.0
+  plan_rest: 2.0
+  date: '2025-10-04'
+- '- id': 3.0
+  name: Dumbbell Walking Lunge
+  name_cn: 哑铃行走弓步
+  actual_weight_actual_kg: 20.0
+  rep: 12.0
+  actual_rir: 2.0
+  actual_rest: 2.0
+  plan_rep: 10.0
+  plan_rir: 3.0
+  plan_rest: 2.0
+  date: '2025-10-04'
+- '- id': 4.0
+  name: Dumbbell Walking Lunge
+  name_cn: 哑铃行走弓步
+  actual_weight_actual_kg: 20.0
+  rep: 14.0
+  actual_rir: 2.0
+  actual_rest: 2.0
+  plan_rep: 10.0
+  plan_rir: 3.0
+  plan_rest: 2.0
+  date: '2025-10-04'
+- '- id': 5.0
+  name: Prone Leg Curl (Machine)
+  name_cn: 俯卧腿弯举（机器）
+  actual_weight_actual_kg: 20.0
+  rep: 12.0
+  actual_rir: 1.0
+  actual_rest: 2.0
+  plan_rep: 12.0
+  plan_rir: 3.0
+  plan_rest: 1.5
+  date: '2025-10-04'
+- '- id': 6.0
+  name: Prone Leg Curl (Machine)
+  name_cn: 俯卧腿弯举（机器）
+  actual_weight_actual_kg: 20.0
+  rep: 8.0
+  actual_rir: 0.0
+  actual_rest: 2.0
+  plan_rep: 12.0
+  plan_rir: 3.0
+  plan_rest: 1.5
+  date: '2025-10-04'
+- '- id': 7.0
+  name: Prone Leg Curl (Machine)
+  name_cn: 俯卧腿弯举（机器）
+  actual_weight_actual_kg: 20.0
+  rep: 9.0
+  actual_rir: 0.0
+  actual_rest: 2.0
+  plan_rep: 12.0
+  plan_rir: 3.0
+  plan_rest: 1.5
+  date: '2025-10-04'
+- '- id': 8.0
+  name: Prone Leg Curl (Machine)
+  name_cn: 俯卧腿弯举（机器）
+  actual_weight_actual_kg: 20.0
+  rep: 7.0
+  actual_rir: 0.0
+  actual_rest: 2.0
+  plan_rep: 12.0
+  plan_rir: 3.0
+  plan_rest: 1.5
+  date: '2025-10-04'
+- '- id': 9.0
+  name: Seated Leg Extension (Machine)
+  name_cn: 坐姿腿部伸展（机器）
+  actual_weight_actual_kg: 70.0
+  rep: 7.0
+  actual_rir: 0.0
+  actual_rest: 1.0
+  关键决策: 可以接受减重多少？
+  plan_weight_kg: 70.0
+  plan_rep: 12.0
+  plan_rir: 3.0
+  plan_rest: 1.5
+  上次最佳_weight_kg: 70.0
+  上次最佳_rep: 10.0
+  上次最佳_rir: 1.0
+  上次最佳_rest: 1.5
+  历史最高e1rm_weight_kg: 70.0
+  历史最高e1rm_rep: 10.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 1.5
+  date: '2025-10-04'
+- '- id': 10.0
+  name: Seated Leg Extension (Machine)
+  name_cn: 坐姿腿部伸展（机器）
+  actual_weight_actual_kg: 60.0
+  rep: 9.0
+  actual_rir: 1.0
+  actual_rest: 1.0
+  关键决策: 要想好分配的原理
+  plan_weight_kg: 70.0
+  plan_rep: 12.0
+  plan_rir: 3.0
+  plan_rest: 1.5
+  上次最佳_weight_kg: 70.0
+  上次最佳_rep: 10.0
+  上次最佳_rir: 1.0
+  上次最佳_rest: 1.5
+  历史最高e1rm_weight_kg: 70.0
+  历史最高e1rm_rep: 10.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 1.5
+  date: '2025-10-04'
+- '- id': 11.0
+  name: Seated Leg Extension (Machine)
+  name_cn: 坐姿腿部伸展（机器）
+  actual_weight_actual_kg: 60.0
+  rep: 9.0
+  actual_rir: 2.0
+  actual_rest: 1.0
+  plan_weight_kg: 70.0
+  plan_rep: 12.0
+  plan_rir: 3.0
+  plan_rest: 1.5
+  上次最佳_weight_kg: 70.0
+  上次最佳_rep: 10.0
+  上次最佳_rir: 1.0
+  上次最佳_rest: 1.5
+  历史最高e1rm_weight_kg: 70.0
+  历史最高e1rm_rep: 10.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 1.5
+  date: '2025-10-04'
+- '- id': 12.0
+  name: Barbell Back Squat
+  name_cn: 杠铃硬拉
+  actual_weight_actual_kg: 120.0
+  rep: 9.0
+  actual_rir: 2.0
+  actual_rest: 3.0
+  plan_weight_kg: 65.0
+  plan_rep: 8.0
+  plan_rir: 3.0
+  plan_rest: 2.5
+  上次最佳_weight_kg: 65.0
+  上次最佳_rep: 11.0
+  上次最佳_rir: 1.0
+  上次最佳_rest: 3.5
+  历史最高e1rm_weight_kg: 65.0
+  历史最高e1rm_rep: 11.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 3.5
+  date: '2025-10-04'
+- '- id': 13.0
+  name: Barbell Back Squat
+  name_cn: 杠铃硬拉
+  actual_weight_actual_kg: 120.0
+  rep: 4.0
+  actual_rir: 2.0
+  actual_rest: 5.0
+  plan_weight_kg: 65.0
+  plan_rep: 8.0
+  plan_rir: 3.0
+  plan_rest: 2.5
+  上次最佳_weight_kg: 65.0
+  上次最佳_rep: 11.0
+  上次最佳_rir: 1.0
+  上次最佳_rest: 3.5
+  历史最高e1rm_weight_kg: 65.0
+  历史最高e1rm_rep: 11.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 3.5
+  date: '2025-10-04'
+- '- id': 14.0
+  name: Barbell Back Squat
+  name_cn: 杠铃硬拉
+  actual_weight_actual_kg: 120.0
+  rep: 6.0
+  actual_rir: 2.0
+  actual_rest: 2.0
+  关键决策: 应该减重，还是拉长休息？这次选择拉长休息，因为腿部的目的还是增长力量
+  plan_weight_kg: 65.0
+  plan_rep: 8.0
+  plan_rir: 3.0
+  plan_rest: 2.5
+  上次最佳_weight_kg: 65.0
+  上次最佳_rep: 11.0
+  上次最佳_rir: 1.0
+  上次最佳_rest: 3.5
+  历史最高e1rm_weight_kg: 65.0
+  历史最高e1rm_rep: 11.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 3.5
+  date: '2025-10-04'
+- '- id': 15.0
+  name: Standing Calf Raise (Machine)
+  name_cn: 站姿提踵（机器）
+  actual_weight_actual_kg: 80.0
+  rep: 11.0
+  actual_rir: 1.0
+  actual_rest: 1.0
+  plan_rep: 12.0
+  plan_rir: 3.0
+  plan_rest: 1.5
+  历史最高e1rm_weight_kg: 80.0
+  历史最高e1rm_rep: 20.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 2.0
+  date: '2025-10-04'
+- '- id': 16.0
+  name: Standing Calf Raise (Machine)
+  name_cn: 站姿提踵（机器）
+  actual_weight_actual_kg: 80.0
+  rep: 12.0
+  actual_rir: 1.0
+  actual_rest: 1.0
+  plan_rep: 12.0
+  plan_rir: 3.0
+  plan_rest: 1.5
+  历史最高e1rm_weight_kg: 80.0
+  历史最高e1rm_rep: 20.0
+  历史最高e1rm_rir: 1.0
+  历史最高e1rm_rest: 2.0
+  date: '2025-10-04'
+- '- id': 17.0
+  name: Kneeling Cable Crunch
+  name_cn: 站姿提踵（机器）
+  actual_weight_actual_kg: 80.0
+  rep: 9.0
+  actual_rir: 0.0
+  actual_rest: 1.0
+  关键决策: 是不是器械也不能上大重量？
+  plan_weight_kg: 80.0
+  plan_rep: 12.0
+  plan_rir: 3.0
+  plan_rest: 1.5
+  上次最佳_weight_kg: 80.0
+  上次最佳_rep: 10.0
+  上次最佳_rir: 0.0
+  上次最佳_rest: 1.5
+  历史最高e1rm_weight_kg: 80.0
+  历史最高e1rm_rep: 10.0
+  历史最高e1rm_rir: 0.0
+  历史最高e1rm_rest: 1.5
+  date: '2025-10-04'

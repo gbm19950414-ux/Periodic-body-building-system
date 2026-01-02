@@ -1,0 +1,57 @@
+version: "1.3.0"
+updated_at: "2025-11-11"
+
+# 说明：
+# - 本规则用于“本周 → 下周”的前瞻式分级（NORMAL / L1 / L2 / PEAK_DELOAD / PROGRESS）
+# - 输入依赖统计脚本输出的周级指标：S_week, V_week, num_red_days, S_week_ref, V_week_ref
+# - 判定顺序固定（priority），避免多条件冲突
+# - hysteresis（防抖）在分级之后对结果做惯性修饰
+
+week_decision:
+  priority: ["PEAK_DELOAD", "L2", "L1", "NORMAL"]
+
+  # 若需要直接参考 metrics 的 ref 列，可不在这里重复 lookback
+  references:
+    lookback_weeks: 4   # 仅在需要由规则层计算 ref 时使用；否则忽略
+
+  # —— 峰顶前瞻（可主动减载，优先于 L2/L1）——
+  peak_detect:
+    enable: true
+    lookback_weeks: 6          # 用于计算 P95 与动量/拐点
+    pri_min: 0.99              # PRI = S_week / P95(last K weeks) ≥ 0.99 视为高位
+    delta_s_abs_max: 0.003     # |ΔS_week| ≤ 0.003（≈0.3%），边际增益衰竭
+    ema_window: 3              # EMA3 动量非正 → 动量衰竭
+    curvature_neg: true        # 二阶差分 < 0 视为拐点
+    side_evidence:
+      v_rel_min: 1.2           # V_week / V_week_ref ≥ 1.2 或
+      reds_min: 1              # 红天 ≥ 1（二选一即可）
+    priority: 1                # 1=峰顶优先；0=与 L2/L1 并行取更严结果
+    decision: "PEAK_DELOAD"
+
+  # —— L2：明确疲劳周，强信号 ——（任一满足）
+  L2:
+    s_week_floor: 0.985        # S_week ≤ 0.985
+    floor_week_floor: 0.95     # 或 Floor_week ≤ 0.95（若统计有该列可启用）
+    v_week_mult: 1.4           # 或 V_week ≥ 1.4 × V_week_ref
+    reds_week_min: 3           # 或 红天 ≥ 3
+
+  # —— L1：轻中度疲劳/压力 ——（在未触发 L2 前提下，任一满足）
+  L1:
+    s_week_floor: 0.995        # S_week ≤ 0.995
+    v_week_mult: 1.2           # 或 V_week ≥ 1.2 × V_week_ref
+    reds_week_eq: 2            # 或 红天 = 2
+
+  NORMAL: {}                   # 其他情况
+
+# —— 防抖 / 惯性（对上述判定做修饰）——
+hysteresis:
+  two_greens_progress:
+    enable: true
+    window_weeks: 2            # 连续2周满足以下条件 → 允许“进位”（PROGRESS）
+    s_min: 1.01                # S_week ≥ 1.01
+    v_rel_max: 1.10            # V_week / V_week_ref ≤ 1.10
+    reds_max: 0                # 红天=0
+    effect: "PROGRESS"         # 输出层的目标等级（处方由 prescriptions.yaml 决定）
+
+  one_yellow_conservative: true  # 当周若为黄（可选：由 day->week 汇总判断），下周至少 L1
+  one_red_deload: true           # 当周若为红，直接至少 L2（若与峰顶并发，取更严）

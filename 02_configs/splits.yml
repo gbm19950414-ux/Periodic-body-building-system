@@ -1,0 +1,88 @@
+PPLx2:
+  days:
+    - name: Day1_ChestBack
+      muscles:
+        - chest_upper
+        - chest_middle
+        - chest_lower
+        - upper_back
+        - lower_back
+      priorities:
+        chest_upper: 2
+        chest_middle: 1 
+        chest_lower: 0
+        upper_back: 0
+        lower_back: 2
+    - name: Day2_ShouldersArms
+      muscles:
+        - delts_front
+        - delts_side
+        - delts_rear
+        - biceps
+        - triceps
+      priorities:
+        delts_front: 2
+        delts_side: 2
+        delts_rear: 1
+        biceps: 0
+        triceps: 0
+
+    - name: Day2_LegsAbsGlutes
+      muscles:
+        - quads
+        - hamstrings
+        - glutes
+        - calves
+        - abs
+      priorities:
+        quads: 2
+        hamstrings: 2
+        glutes: 0
+        calves: 0
+        abs: 1
+
+    - name: Day4_ChestBack
+      muscles:
+        - chest_upper
+        - chest_middle
+        - chest_lower
+        - upper_back
+        - lower_back
+      priorities:
+        chest_upper: 0
+        chest_middle: 1
+        chest_lower: 2
+        upper_back: 2
+        lower_back: 0
+
+    - name: Day5_ShouldersArms
+      muscles:
+        - delts_front
+        - delts_side
+        - delts_rear
+        - biceps
+        - triceps
+      priorities:
+        delts_front: 0
+        delts_side: 1
+        delts_rear: 0
+        biceps: 2
+        triceps: 2
+
+    - name: Day6_LegsAbsGlutes
+      muscles:
+        - glutes
+        - hamstrings
+        - quads
+        - calves
+        - abs
+      priorities:
+        glutes: 2
+        hamstrings: 2
+        quads: 0
+        calves: 0
+        abs: 1
+
+    - name: Day7_Rest
+      muscles: []
+      priorities: {}

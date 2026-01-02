@@ -1,0 +1,120 @@
+- '- id': 1
+  name: 牧师凳器械内旋弯举
+  plan_rep: 15
+  plan_rir: 3
+  plan_rest: 2
+  actual_weight_actual_kg: 20
+  rep: 18
+  actual_rir: 1
+  actual_rest: 2
+  date: '2025-09-12'
+- '- id': 2
+  name: 牧师凳器械内旋弯举
+  plan_rep: 15
+  plan_rir: 3
+  plan_rest: 2
+  actual_weight_actual_kg: 20
+  rep: 12
+  actual_rir: 2
+  actual_rest: 2
+  date: '2025-09-12'
+- '- id': 3
+  name: 哑铃锤式弯举
+  plan_rep: 15
+  plan_rir: 3
+  plan_rest: 2
+  actual_weight_actual_kg: 20
+  rep: 10
+  actual_rir: 4
+  actual_rest: 2
+  date: '2025-09-12'
+- '- id': 4
+  name: 哑铃锤式弯举
+  plan_rep: 15
+  plan_rir: 3
+  plan_rest: 2
+  actual_weight_actual_kg: 20
+  rep: 16
+  actual_rir: 0
+  actual_rest: 2
+  date: '2025-09-12'
+- '- id': 5
+  name: 仰卧杠铃臂屈伸
+  plan_rep: 15
+  plan_rir: 3
+  plan_rest: 2
+  actual_weight_actual_kg: 15
+  rep: 13
+  actual_rir: 2
+  actual_rest: 2
+  date: '2025-09-12'
+- '- id': 6
+  name: 仰卧杠铃臂屈伸
+  plan_rep: 15
+  plan_rir: 3
+  plan_rest: 2
+  actual_weight_actual_kg: 15
+  rep: 14
+  actual_rir: 4
+  actual_rest: 2
+  date: '2025-09-12'
+- '- id': 7
+  name: 站姿杠铃腕屈曲
+  plan_rep: 15
+  plan_rir: 3
+  plan_rest: 2
+  actual_weight_actual_kg: 15
+  rep: 12
+  actual_rir: 2
+  actual_rest: 1
+  date: '2025-09-12'
+- '- id': 8
+  name: 站姿杠铃腕弯举
+  plan_rep: 15
+  plan_rir: 3
+  plan_rest: 2
+  actual_weight_actual_kg: 30
+  rep: 15
+  actual_rir: 2
+  actual_rest: 1
+  date: '2025-09-12'
+- '- id': 9
+  name: 水平杠铃腕屈曲
+  plan_rep: 15
+  plan_rir: 3
+  plan_rest: 2
+  actual_weight_actual_kg: 15
+  rep: 13
+  actual_rir: 2
+  actual_rest: 1
+  date: '2025-09-12'
+- '- id': 10
+  name: 水平杠铃腕屈曲
+  plan_rep: 15
+  plan_rir: 3
+  plan_rest: 2
+  actual_weight_actual_kg: 15
+  rep: 15
+  actual_rir: 2
+  actual_rest: 1
+  date: '2025-09-12'
+- '- id': 11
+  name: 水平杠铃腕弯举
+  plan_rep: 15
+  plan_rir: 3
+  plan_rest: 2
+  actual_weight_actual_kg: 15
+  rep: 28
+  actual_rir: 3
+  actual_rest: 1
+  date: '2025-09-12'
+- '- id': 12
+  name: 水平杠铃腕弯举
+  plan_rep: 15
+  plan_rir: 3
+  plan_rest: 2
+  actual_weight_actual_kg: 30
+  rep: 12
+  actual_rir: 2
+  actual_rest: 1
+  date: '2025-09-12'

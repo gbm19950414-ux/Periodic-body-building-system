@@ -1,0 +1,82 @@
+# 字段限制器：用于在 uid_manager_app 中作为下拉框标准化修正 exercises.yml
+# 每个字段列出允许值（标准化）
+
+bodypart:
+  - chest_upper
+  - chest_middle
+  - chest_lower
+  - upper_back
+  - lower_back
+  - delts_front
+  - delts_side
+  - delts_rear
+  - biceps
+  - triceps
+  - forearms
+  - quads
+  - hamstrings
+  - glutes
+  - calves
+  - abs
+
+class:  # 动作类型
+  - compound
+  - isolation
+
+equipment:  # 器械类型
+  - barbell
+  - dumbbell
+  - machine
+  - cable
+  - smith
+  - bodyweight
+  - band
+
+movement_pattern:  # 动作模式
+  - press
+  - fly
+  - pullover
+  - dip
+  - pushup
+  - row
+  - pulldown
+  - hinge
+  - squat
+  - lunge
+  - extension
+  - curl
+  - raise
+  - upright_row
+  - rotation
+  - crunch
+  - plantarflexion
+
+load_category:  # 负荷标签
+  - heavy_compound
+  - moderate_compound
+  - low_fatigue_isolation
+
+fatigue_level:  # 疲劳程度
+  - high
+  - medium
+  - low
+
+rep_range:  # 推荐区间
+  - [4, 6]
+  - [6, 8]
+  - [8, 12]
+  - [12, 15]
+  - [15, 20]
+
+rest_sec:  # 休息区间
+  - 60
+  - 90
+  - 120
+  - 150
+  - 180
+
+category: 
+  - compound
+  - isolation
+  - bodyweight
+  - machine

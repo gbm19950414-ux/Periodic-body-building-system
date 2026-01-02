@@ -1,0 +1,2612 @@
+source: 01_data/merged_logs.yaml
+generated_at: '2025-10-21T15:30:51'
+daily:
+- date: '2025-09-08'
+  sets_total: 4
+  effective_sets_total: 3
+  volume_total: 10.0
+  density: 1.11
+  goals:
+  - movement: 双杠臂屈伸
+    today_best_e1rm: null
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: 5.0
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 7.0
+    effective_sets: 2
+    density: 1.17
+  - movement: 引体向上
+    today_best_e1rm: null
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: 4.5
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 3.0
+    effective_sets: 1
+    density: 1.0
+  - movement: 户外步行
+    today_best_e1rm: null
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 0.0
+    effective_sets: 0
+    density: null
+- date: '2025-09-09'
+  sets_total: 5
+  effective_sets_total: 4
+  volume_total: 1700.0
+  density: 242.86
+  goals:
+  - movement: 10度俯身杠铃划船
+    today_best_e1rm: 75.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1100.0
+    effective_sets: 2
+    density: 275.0
+  - movement: 站姿杠铃划船
+    today_best_e1rm: 44.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 600.0
+    effective_sets: 2
+    density: 200.0
+  - movement: 户外步行
+    today_best_e1rm: null
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 0.0
+    effective_sets: 0
+    density: null
+- date: '2025-09-11'
+  sets_total: 13
+  effective_sets_total: 12
+  volume_total: 4851.0
+  density: 346.5
+  goals:
+  - movement: 上斜杠铃推举
+    today_best_e1rm: 61.33
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1000.0
+    effective_sets: 1
+    density: 500.0
+  - movement: 90度俯身杠铃宽握划船
+    today_best_e1rm: 60.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 880.0
+    effective_sets: 2
+    density: 440.0
+  - movement: 仰卧史密斯推举
+    today_best_e1rm: 70.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 850.0
+    effective_sets: 2
+    density: 425.0
+- date: '2025-09-12'
+  sets_total: 12
+  effective_sets_total: 10
+  volume_total: 3355.0
+  density: 186.39
+  goals:
+  - movement: 水平杠铃腕弯举
+    today_best_e1rm: 44.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 780.0
+    effective_sets: 2
+    density: 390.0
+  - movement: 牧师凳器械内旋弯举
+    today_best_e1rm: 32.67
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 600.0
+    effective_sets: 2
+    density: 150.0
+  - movement: 哑铃锤式弯举
+    today_best_e1rm: 30.67
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 520.0
+    effective_sets: 1
+    density: 130.0
+- date: '2025-09-13'
+  sets_total: 10
+  effective_sets_total: 10
+  volume_total: 5900.0
+  density: 295.0
+  goals:
+  - movement: 坐姿器械内旋腿屈伸
+    today_best_e1rm: 88.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1860.0
+    effective_sets: 3
+    density: 310.0
+  - movement: 站姿器械提踵
+    today_best_e1rm: 136.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1600.0
+    effective_sets: 1
+    density: 800.0
+  - movement: 杠铃硬拉
+    today_best_e1rm: 94.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1440.0
+    effective_sets: 2
+    density: 360.0
+- date: '2025-09-15'
+  sets_total: 8
+  effective_sets_total: 8
+  volume_total: 2043.0
+  density: 240.35
+  goals:
+  - movement: 上斜杠铃推举
+    today_best_e1rm: 82.0
+    prev_best_e1rm: 61.33
+    e1rm_delta_pct: 33.7
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1680.0
+    effective_sets: 4
+    density: 280.0
+  - movement: 俯卧杠铃片挺身
+    today_best_e1rm: 21.5
+    prev_best_e1rm: 14.0
+    e1rm_delta_pct: 53.6
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 345.0
+    effective_sets: 2
+    density: 138.0
+  - movement: 引体向上
+    today_best_e1rm: null
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: 10.0
+    prev_best_bw_index: 9.0
+    bw_index_delta_pct: 11.1
+    today_volume: 18.0
+    effective_sets: 2
+    density: null
+- date: '2025-09-16'
+  sets_total: 6
+  effective_sets_total: 6
+  volume_total: 3710.0
+  density: 570.77
+  goals:
+  - movement: 10度俯身史密斯划船
+    today_best_e1rm: 106.67
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 3710.0
+    effective_sets: 6
+    density: 570.77
+- date: '2025-09-17'
+  sets_total: 7
+  effective_sets_total: 7
+  volume_total: 4170.0
+  density: 379.09
+  goals:
+  - movement: 坐姿器械内旋腿屈伸
+    today_best_e1rm: 84.0
+    prev_best_e1rm: 88.0
+    e1rm_delta_pct: -4.5
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2640.0
+    effective_sets: 4
+    density: 528.0
+  - movement: 杠铃深蹲
+    today_best_e1rm: 78.0
+    prev_best_e1rm: 73.33
+    e1rm_delta_pct: 6.4
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1530.0
+    effective_sets: 3
+    density: 255.0
+- date: '2025-09-18'
+  sets_total: 12
+  effective_sets_total: 11
+  volume_total: 4090.0
+  density: 163.6
+  goals:
+  - movement: 仰卧杠铃推举
+    today_best_e1rm: 93.33
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2120.0
+    effective_sets: 4
+    density: 192.73
+  - movement: 坐姿器械宽握划船
+    today_best_e1rm: 69.17
+    prev_best_e1rm: 57.33
+    e1rm_delta_pct: 20.6
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 980.0
+    effective_sets: 2
+    density: 245.0
+  - movement: 90度俯身杠铃宽握划船
+    today_best_e1rm: 56.0
+    prev_best_e1rm: 60.0
+    e1rm_delta_pct: -6.7
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 760.0
+    effective_sets: 2
+    density: 253.33
+- date: '2025-09-19'
+  sets_total: 19
+  effective_sets_total: 19
+  volume_total: 4322.5
+  density: 240.14
+  goals:
+  - movement: 站姿杠铃腕弯举
+    today_best_e1rm: 50.0
+    prev_best_e1rm: 47.0
+    e1rm_delta_pct: 6.4
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1020.0
+    effective_sets: 2
+    density: 510.0
+  - movement: 水平杠铃腕弯举
+    today_best_e1rm: 42.5
+    prev_best_e1rm: 44.0
+    e1rm_delta_pct: -3.4
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 825.0
+    effective_sets: 3
+    density: 235.71
+  - movement: 牧师凳器械内旋弯举
+    today_best_e1rm: 28.0
+    prev_best_e1rm: 32.67
+    e1rm_delta_pct: -14.3
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 540.0
+    effective_sets: 3
+    density: 135.0
+- date: '2025-09-20'
+  sets_total: 21
+  effective_sets_total: 21
+  volume_total: 8286.0
+  density: 414.3
+  goals:
+  - movement: 杠铃硬拉
+    today_best_e1rm: 135.0
+    prev_best_e1rm: 94.0
+    e1rm_delta_pct: 43.6
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1800.0
+    effective_sets: 2
+    density: 450.0
+  - movement: 坐姿器械腿外展
+    today_best_e1rm: 66.67
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1400.0
+    effective_sets: 3
+    density: 466.67
+  - movement: 坐姿器械腿内收
+    today_best_e1rm: 56.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1160.0
+    effective_sets: 3
+    density: null
+- date: '2025-09-22'
+  sets_total: 16
+  effective_sets_total: 16
+  volume_total: 3087.0
+  density: 121.06
+  goals:
+  - movement: 上斜杠铃推举
+    today_best_e1rm: 86.67
+    prev_best_e1rm: 82.0
+    e1rm_delta_pct: 5.7
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1390.0
+    effective_sets: 4
+    density: 173.75
+  - movement: 站姿绳索低位高拉飞鸟
+    today_best_e1rm: 39.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 870.0
+    effective_sets: 4
+    density: 174.0
+  - movement: 上斜哑铃飞鸟
+    today_best_e1rm: 32.5
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 795.0
+    effective_sets: 4
+    density: 159.0
+- date: '2025-09-23'
+  sets_total: 17
+  effective_sets_total: 17
+  volume_total: 6045.0
+  density: 241.8
+  goals:
+  - movement: 10度俯身杠铃划船
+    today_best_e1rm: 106.67
+    prev_best_e1rm: 75.0
+    e1rm_delta_pct: 42.2
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2720.0
+    effective_sets: 4
+    density: 453.33
+  - movement: 俯身哑铃后平举
+    today_best_e1rm: 64.17
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1190.0
+    effective_sets: 3
+    density: 264.44
+  - movement: 坐姿器械侧平举
+    today_best_e1rm: 43.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 660.0
+    effective_sets: 2
+    density: 220.0
+- date: '2025-09-24'
+  sets_total: 25
+  effective_sets_total: 22
+  volume_total: 9192.0
+  density: 334.25
+  goals:
+  - movement: 坐姿器械内旋腿屈伸
+    today_best_e1rm: 93.33
+    prev_best_e1rm: 84.0
+    e1rm_delta_pct: 11.1
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 3150.0
+    effective_sets: 5
+    density: 450.0
+  - movement: 杠铃深蹲
+    today_best_e1rm: 84.0
+    prev_best_e1rm: 78.0
+    e1rm_delta_pct: 7.7
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2680.0
+    effective_sets: 5
+    density: 297.78
+  - movement: 罗马椅卷腹
+    today_best_e1rm: null
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: 30.0
+    prev_best_bw_index: 12.5
+    bw_index_delta_pct: 140.0
+    today_volume: 60.0
+    effective_sets: 3
+    density: 24.0
+- date: '2025-09-25'
+  sets_total: 24
+  effective_sets_total: 24
+  volume_total: 11160.0
+  density: 289.87
+  goals:
+  - movement: 90度俯身杠铃宽握划船
+    today_best_e1rm: 78.0
+    prev_best_e1rm: 56.0
+    e1rm_delta_pct: 39.3
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2040.0
+    effective_sets: 4
+    density: 255.0
+  - movement: 仰卧杠铃推举
+    today_best_e1rm: 94.5
+    prev_best_e1rm: 93.33
+    e1rm_delta_pct: 1.3
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1890.0
+    effective_sets: 4
+    density: 236.25
+  - movement: 坐姿器械宽握划船
+    today_best_e1rm: 73.33
+    prev_best_e1rm: 69.17
+    e1rm_delta_pct: 6.0
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1830.0
+    effective_sets: 4
+    density: 457.5
+- date: '2025-09-26'
+  sets_total: 19
+  effective_sets_total: 19
+  volume_total: 3707.5
+  density: 172.44
+  goals:
+  - movement: 水平杠铃腕弯举
+    today_best_e1rm: 44.0
+    prev_best_e1rm: 42.5
+    e1rm_delta_pct: 3.5
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 990.0
+    effective_sets: 3
+    density: 330.0
+  - movement: 坐姿哑铃弯举
+    today_best_e1rm: 26.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 740.0
+    effective_sets: 5
+    density: 148.0
+  - movement: 牧师凳器械内旋弯举
+    today_best_e1rm: 33.33
+    prev_best_e1rm: 28.0
+    e1rm_delta_pct: 19.0
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 550.0
+    effective_sets: 3
+    density: 157.14
+- date: '2025-09-27'
+  sets_total: 22
+  effective_sets_total: 0
+  volume_total: 0.0
+  density: null
+  goals:
+  - movement: 俯卧器械外旋腿弯举
+    today_best_e1rm: null
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 坐姿史密斯提踵
+    today_best_e1rm: null
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 坐姿器械内旋腿弯举
+    today_best_e1rm: null
+    prev_best_e1rm: 26.0
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 0.0
+    effective_sets: 0
+    density: null
+- date: '2025-09-30'
+  sets_total: 20
+  effective_sets_total: 20
+  volume_total: 7310.0
+  density: 275.85
+  goals:
+  - movement: 坐姿器械后平举
+    today_best_e1rm: 73.33
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1975.0
+    effective_sets: 4
+    density: 438.89
+  - movement: 俯身哑铃后平举
+    today_best_e1rm: 68.33
+    prev_best_e1rm: 64.17
+    e1rm_delta_pct: 6.5
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1850.0
+    effective_sets: 4
+    density: 336.36
+  - movement: 坐姿器械侧平举
+    today_best_e1rm: 53.33
+    prev_best_e1rm: 43.0
+    e1rm_delta_pct: 24.0
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1460.0
+    effective_sets: 4
+    density: 365.0
+- date: '2025-10-01'
+  sets_total: 14
+  effective_sets_total: 14
+  volume_total: 7432.0
+  density: 291.45
+  goals:
+  - movement: 坐姿腿部伸展（机器）
+    today_best_e1rm: 95.67
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2695.0
+    effective_sets: 4
+    density: 449.17
+  - movement: 杠铃深蹲
+    today_best_e1rm: 91.0
+    prev_best_e1rm: 84.0
+    e1rm_delta_pct: 8.3
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2150.0
+    effective_sets: 4
+    density: 179.17
+  - movement: 跪姿绳索卷腹
+    today_best_e1rm: null
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: 10.0
+    prev_best_bw_index: 8.5
+    bw_index_delta_pct: 17.6
+    today_volume: 2560.0
+    effective_sets: 4
+    density: 465.45
+- date: '2025-10-02'
+  sets_total: 21
+  effective_sets_total: 20
+  volume_total: 8483.0
+  density: 249.5
+  goals:
+  - movement: 杠铃卧推
+    today_best_e1rm: 95.67
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2450.0
+    effective_sets: 5
+    density: 245.0
+  - movement: 杠铃俯身划船
+    today_best_e1rm: 93.33
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2240.0
+    effective_sets: 4
+    density: 373.33
+  - movement: 杠铃反握划船
+    today_best_e1rm: 83.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1800.0
+    effective_sets: 3
+    density: 327.27
+- date: '2025-10-03'
+  sets_total: 19
+  effective_sets_total: 19
+  volume_total: 4337.5
+  density: 173.5
+  goals:
+  - movement: 哑铃侧平举
+    today_best_e1rm: 33.33
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 885.0
+    effective_sets: 4
+    density: 160.91
+  - movement: 仰卧杠铃三头肌伸展
+    today_best_e1rm: 32.5
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 785.0
+    effective_sets: 4
+    density: 157.0
+  - movement: 上斜哑铃弯举
+    today_best_e1rm: 32.5
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 750.0
+    effective_sets: 4
+    density: 125.0
+- date: '2025-10-04'
+  sets_total: 17
+  effective_sets_total: 17
+  volume_total: 8330.0
+  density: 260.31
+  goals:
+  - movement: 站姿提踵（机器）
+    today_best_e1rm: 114.67
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2560.0
+    effective_sets: 3
+    density: 853.33
+  - movement: 杠铃硬拉
+    today_best_e1rm: 164.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2280.0
+    effective_sets: 3
+    density: 228.0
+  - movement: 坐姿腿部伸展（机器）
+    today_best_e1rm: 86.33
+    prev_best_e1rm: 95.67
+    e1rm_delta_pct: -9.8
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1570.0
+    effective_sets: 3
+    density: 523.33
+- date: '2025-10-06'
+  sets_total: 16
+  effective_sets_total: 15
+  volume_total: 5312.0
+  density: null
+  goals:
+  - movement: 坐姿器械划船
+    today_best_e1rm: 84.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2280.0
+    effective_sets: 4
+    density: null
+  - movement: 哑铃上斜卧推
+    today_best_e1rm: 66.67
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1920.0
+    effective_sets: 4
+    density: null
+  - movement: 坐姿器械夹胸
+    today_best_e1rm: 42.0
+    prev_best_e1rm: 78.0
+    e1rm_delta_pct: -46.2
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1080.0
+    effective_sets: 3
+    density: null
+- date: '2025-10-07'
+  sets_total: 16
+  effective_sets_total: 7
+  volume_total: 2230.0
+  density: 318.57
+  goals:
+  - movement: 坐姿器械侧平举
+    today_best_e1rm: 56.0
+    prev_best_e1rm: 53.33
+    e1rm_delta_pct: 5.0
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1560.0
+    effective_sets: 4
+    density: 390.0
+  - movement: 坐姿哑铃推举
+    today_best_e1rm: 46.67
+    prev_best_e1rm: 53.33
+    e1rm_delta_pct: -12.5
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 670.0
+    effective_sets: 3
+    density: 223.33
+  - movement: 哑铃侧平举
+    today_best_e1rm: null
+    prev_best_e1rm: 33.33
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 0.0
+    effective_sets: 0
+    density: null
+- date: '2025-10-08'
+  sets_total: 20
+  effective_sets_total: 0
+  volume_total: 0.0
+  density: null
+  goals:
+  - movement: 哑铃行走弓步
+    today_best_e1rm: null
+    prev_best_e1rm: 32.67
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 坐姿腿部伸展（机器）
+    today_best_e1rm: null
+    prev_best_e1rm: 86.33
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 杠铃深蹲
+    today_best_e1rm: null
+    prev_best_e1rm: 91.0
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 0.0
+    effective_sets: 0
+    density: null
+- date: '2025-10-09'
+  sets_total: 14
+  effective_sets_total: 14
+  volume_total: 5920.0
+  density: 281.9
+  goals:
+  - movement: 坐姿器械划船
+    today_best_e1rm: 88.0
+    prev_best_e1rm: 84.0
+    e1rm_delta_pct: 4.8
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2150.0
+    effective_sets: 4
+    density: 358.33
+  - movement: 杠铃卧推
+    today_best_e1rm: 95.67
+    prev_best_e1rm: 95.67
+    e1rm_delta_pct: 0.0
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1750.0
+    effective_sets: 4
+    density: 218.75
+  - movement: 杠铃俯身划船
+    today_best_e1rm: 79.33
+    prev_best_e1rm: 93.33
+    e1rm_delta_pct: -15.0
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 900.0
+    effective_sets: 3
+    density: 225.0
+- date: '2025-10-10'
+  sets_total: 20
+  effective_sets_total: 20
+  volume_total: 4435.0
+  density: 211.19
+  goals:
+  - movement: 站姿杠铃锤式弯举
+    today_best_e1rm: 33.33
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 985.0
+    effective_sets: 4
+    density: 246.25
+  - movement: 仰卧杠铃三头肌伸展
+    today_best_e1rm: 31.67
+    prev_best_e1rm: 32.5
+    e1rm_delta_pct: -2.6
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 625.0
+    effective_sets: 4
+    density: 156.25
+  - movement: 上斜哑铃弯举
+    today_best_e1rm: 30.83
+    prev_best_e1rm: 32.5
+    e1rm_delta_pct: -5.1
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 575.0
+    effective_sets: 4
+    density: 115.0
+- date: '2025-10-11'
+  sets_total: 12
+  effective_sets_total: 8
+  volume_total: 3680.0
+  density: 460.0
+  goals:
+  - movement: 站姿提踵（机器）
+    today_best_e1rm: 109.33
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1520.0
+    effective_sets: 2
+    density: 760.0
+  - movement: 坐姿腿部伸展（机器）
+    today_best_e1rm: 76.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 920.0
+    effective_sets: 2
+    density: 460.0
+  - movement: 坐姿器械腿弯举
+    today_best_e1rm: 20.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 240.0
+    effective_sets: 2
+    density: 120.0
+- date: '2025-10-13'
+  sets_total: 11
+  effective_sets_total: 11
+  volume_total: 5717.0
+  density: 519.73
+  goals:
+  - movement: 坐姿器械推举
+    today_best_e1rm: 109.33
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2920.0
+    effective_sets: 4
+    density: 730.0
+  - movement: 坐姿器械划船
+    today_best_e1rm: 100.33
+    prev_best_e1rm: 88.0
+    e1rm_delta_pct: 14.0
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2780.0
+    effective_sets: 4
+    density: 695.0
+  - movement: 引体向上（正握）
+    today_best_e1rm: null
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: 7.5
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 17.0
+    effective_sets: 3
+    density: 5.67
+- date: '2025-10-14'
+  sets_total: 19
+  effective_sets_total: 19
+  volume_total: 7010.0
+  density: 237.63
+  goals:
+  - movement: 10度俯身史密斯划船
+    today_best_e1rm: 78.0
+    prev_best_e1rm: 106.67
+    e1rm_delta_pct: -26.9
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 3130.0
+    effective_sets: 7
+    density: 298.1
+  - movement: 坐姿器械侧平举
+    today_best_e1rm: 58.67
+    prev_best_e1rm: 56.0
+    e1rm_delta_pct: 4.8
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1560.0
+    effective_sets: 4
+    density: 260.0
+  - movement: 坐姿史密斯推举
+    today_best_e1rm: 56.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1480.0
+    effective_sets: 4
+    density: 211.43
+- date: '2025-10-16'
+  sets_total: 16
+  effective_sets_total: 16
+  volume_total: 7017.0
+  density: 219.28
+  goals:
+  - movement: 坐姿器械推举
+    today_best_e1rm: 114.67
+    prev_best_e1rm: 109.33
+    e1rm_delta_pct: 4.9
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 3360.0
+    effective_sets: 4
+    density: 420.0
+  - movement: 坐姿器械划船
+    today_best_e1rm: 102.5
+    prev_best_e1rm: 100.33
+    e1rm_delta_pct: 2.2
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2465.0
+    effective_sets: 4
+    density: 308.12
+  - movement: 上斜哑铃推举
+    today_best_e1rm: 65.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 800.0
+    effective_sets: 2
+    density: 200.0
+- date: '2025-10-17'
+  sets_total: 20
+  effective_sets_total: 20
+  volume_total: 4530.0
+  density: 113.25
+  goals:
+  - movement: 站姿绳索弯举
+    today_best_e1rm: 40.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1050.0
+    effective_sets: 4
+    density: 131.25
+  - movement: 上斜哑铃弯举
+    today_best_e1rm: 32.5
+    prev_best_e1rm: 30.83
+    e1rm_delta_pct: 5.4
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 735.0
+    effective_sets: 4
+    density: 91.88
+  - movement: 牧师椅器械弯举
+    today_best_e1rm: 32.5
+    prev_best_e1rm: 29.17
+    e1rm_delta_pct: 11.4
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 670.0
+    effective_sets: 4
+    density: 83.75
+- date: '2025-10-18'
+  sets_total: 13
+  effective_sets_total: 13
+  volume_total: 4126.0
+  density: 125.03
+  goals:
+  - movement: 杠铃硬拉
+    today_best_e1rm: 164.0
+    prev_best_e1rm: 164.0
+    e1rm_delta_pct: 0.0
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2440.0
+    effective_sets: 3
+    density: 203.33
+  - movement: 哑铃弓步走
+    today_best_e1rm: 32.67
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1180.0
+    effective_sets: 4
+    density: 107.27
+  - movement: 俯卧器械腿弯举
+    today_best_e1rm: 30.83
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 470.0
+    effective_sets: 3
+    density: 67.14
+- date: '2025-10-20'
+  sets_total: 14
+  effective_sets_total: 14
+  volume_total: 6516.0
+  density: 232.71
+  goals:
+  - movement: 坐姿器械推胸
+    today_best_e1rm: 123.75
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 3280.0
+    effective_sets: 4
+    density: 410.0
+  - movement: 坐姿器械窄握高位下拉
+    today_best_e1rm: 66.67
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1300.0
+    effective_sets: 3
+    density: 216.67
+  - movement: 坐姿器械窄握高划船
+    today_best_e1rm: 82.0
+    prev_best_e1rm: null
+    e1rm_delta_pct: null
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1080.0
+    effective_sets: 2
+    density: 270.0
+- date: '2025-10-21'
+  sets_total: 21
+  effective_sets_total: 21
+  volume_total: 7420.0
+  density: 235.56
+  goals:
+  - movement: 坐姿器械侧平举
+    today_best_e1rm: 66.0
+    prev_best_e1rm: 58.67
+    e1rm_delta_pct: 12.5
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 2265.0
+    effective_sets: 5
+    density: 453.0
+  - movement: 俯身哑铃后平举
+    today_best_e1rm: 70.0
+    prev_best_e1rm: 68.33
+    e1rm_delta_pct: 2.4
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1950.0
+    effective_sets: 4
+    density: 243.75
+  - movement: 坐姿哑铃推举
+    today_best_e1rm: 54.67
+    prev_best_e1rm: 27.67
+    e1rm_delta_pct: 97.6
+    today_best_bw_index: null
+    prev_best_bw_index: null
+    bw_index_delta_pct: null
+    today_volume: 1280.0
+    effective_sets: 4
+    density: 182.86
+weekly:
+- week: 2025-W37
+  days_trained: 5
+  effective_sets_total: 39
+  volume_total: 15816.0
+  density: 232.59
+  movements:
+  - movement: 坐姿器械内旋腿屈伸
+    best_e1rm: 88.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1860.0
+    effective_sets: 3
+    density: 310.0
+  - movement: 站姿器械提踵
+    best_e1rm: 136.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1600.0
+    effective_sets: 1
+    density: 800.0
+  - movement: 杠铃硬拉
+    best_e1rm: 94.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1440.0
+    effective_sets: 2
+    density: 360.0
+  - movement: 挺身双杠臂屈伸
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 13.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1173.0
+    effective_sets: 2
+    density: 586.5
+  - movement: 10度俯身杠铃划船
+    best_e1rm: 75.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1100.0
+    effective_sets: 2
+    density: 275.0
+  - movement: 上斜杠铃推举
+    best_e1rm: 61.33
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1000.0
+    effective_sets: 1
+    density: 500.0
+  - movement: 90度俯身杠铃宽握划船
+    best_e1rm: 60.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 880.0
+    effective_sets: 2
+    density: 440.0
+  - movement: 仰卧史密斯推举
+    best_e1rm: 70.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 850.0
+    effective_sets: 2
+    density: 425.0
+  - movement: 水平杠铃腕弯举
+    best_e1rm: 44.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 780.0
+    effective_sets: 2
+    density: 390.0
+  - movement: 坐姿器械宽握划船
+    best_e1rm: 57.33
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 760.0
+    effective_sets: 2
+    density: 380.0
+  - movement: 牧师凳器械内旋弯举
+    best_e1rm: 32.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 600.0
+    effective_sets: 2
+    density: 150.0
+  - movement: 站姿杠铃划船
+    best_e1rm: 44.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 600.0
+    effective_sets: 2
+    density: 200.0
+  - movement: 杠铃深蹲
+    best_e1rm: 73.33
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 550.0
+    effective_sets: 1
+    density: 275.0
+  - movement: 哑铃锤式弯举
+    best_e1rm: 30.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 520.0
+    effective_sets: 1
+    density: 130.0
+  - movement: 站姿杠铃腕弯举
+    best_e1rm: 47.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 450.0
+    effective_sets: 1
+    density: 450.0
+  - movement: 水平杠铃腕屈曲
+    best_e1rm: 23.5
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 420.0
+    effective_sets: 2
+    density: 210.0
+  - movement: 仰卧杠铃臂屈伸
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 16.0
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 405.0
+    effective_sets: 1
+    density: 101.25
+  - movement: 跪姿器械转体
+    best_e1rm: 42.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 270.0
+    effective_sets: 1
+    density: 135.0
+  - movement: 站姿杠铃腕屈曲
+    best_e1rm: 22.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 180.0
+    effective_sets: 1
+    density: 180.0
+  - movement: 俯卧杠铃片挺身
+    best_e1rm: 14.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 180.0
+    effective_sets: 2
+    density: 90.0
+  - movement: 跪姿绳索卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 13.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 168.0
+    effective_sets: 1
+    density: 84.0
+  - movement: 仰卧V字卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 13.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 12.0
+    effective_sets: 1
+    density: 6.0
+  - movement: 引体向上
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 9.0
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 11.0
+    effective_sets: 2
+    density: 2.2
+  - movement: 双杠臂屈伸
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 5.0
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 7.0
+    effective_sets: 2
+    density: 1.17
+  - movement: 户外步行
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+- week: 2025-W38
+  days_trained: 6
+  effective_sets_total: 72
+  volume_total: 26621.5
+  density: 299.12
+  movements:
+  - movement: 10度俯身史密斯划船
+    best_e1rm: 106.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 3710.0
+    effective_sets: 6
+    density: 570.77
+  - movement: 坐姿器械内旋腿屈伸
+    best_e1rm: 84.0
+    delta_e1rm_vs_prev_week_pct: -4.5
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 2640.0
+    effective_sets: 4
+    density: 528.0
+  - movement: 仰卧杠铃推举
+    best_e1rm: 93.33
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 2120.0
+    effective_sets: 4
+    density: 192.73
+  - movement: 杠铃硬拉
+    best_e1rm: 135.0
+    delta_e1rm_vs_prev_week_pct: 43.6
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1800.0
+    effective_sets: 2
+    density: 450.0
+  - movement: 上斜杠铃推举
+    best_e1rm: 82.0
+    delta_e1rm_vs_prev_week_pct: 33.7
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1680.0
+    effective_sets: 4
+    density: 280.0
+  - movement: 跪姿绳索卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 11.0
+    delta_bw_index_vs_prev_week_pct: -18.5
+    week_volume: 1670.0
+    effective_sets: 3
+    density: 556.67
+  - movement: 杠铃深蹲
+    best_e1rm: 78.0
+    delta_e1rm_vs_prev_week_pct: 6.4
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1530.0
+    effective_sets: 3
+    density: 255.0
+  - movement: 坐姿器械腿外展
+    best_e1rm: 66.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1400.0
+    effective_sets: 3
+    density: 466.67
+  - movement: 坐姿器械腿内收
+    best_e1rm: 56.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1160.0
+    effective_sets: 3
+    density: null
+  - movement: 站姿器械提踵
+    best_e1rm: 120.0
+    delta_e1rm_vs_prev_week_pct: -11.8
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1040.0
+    effective_sets: 1
+    density: 1040.0
+  - movement: 站姿杠铃腕弯举
+    best_e1rm: 50.0
+    delta_e1rm_vs_prev_week_pct: 6.4
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1020.0
+    effective_sets: 2
+    density: 510.0
+  - movement: 坐姿器械宽握划船
+    best_e1rm: 69.17
+    delta_e1rm_vs_prev_week_pct: 20.6
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 980.0
+    effective_sets: 2
+    density: 245.0
+  - movement: 水平杠铃腕弯举
+    best_e1rm: 42.5
+    delta_e1rm_vs_prev_week_pct: -3.4
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 825.0
+    effective_sets: 3
+    density: 235.71
+  - movement: 仰卧杠铃臂屈伸
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 11.5
+    delta_bw_index_vs_prev_week_pct: -28.1
+    week_volume: 780.0
+    effective_sets: 4
+    density: 141.82
+  - movement: 跪姿器械转体卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 10.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 780.0
+    effective_sets: 3
+    density: 260.0
+  - movement: 90度俯身杠铃宽握划船
+    best_e1rm: 56.0
+    delta_e1rm_vs_prev_week_pct: -6.7
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 760.0
+    effective_sets: 2
+    density: 253.33
+  - movement: 牧师凳器械内旋弯举
+    best_e1rm: 28.0
+    delta_e1rm_vs_prev_week_pct: -14.3
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 540.0
+    effective_sets: 3
+    density: 135.0
+  - movement: 哑铃锤式弯举
+    best_e1rm: 31.25
+    delta_e1rm_vs_prev_week_pct: 1.9
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 467.5
+    effective_sets: 2
+    density: 155.83
+  - movement: 坐姿器械内旋腿弯举
+    best_e1rm: 26.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 400.0
+    effective_sets: 3
+    density: 133.33
+  - movement: 水平杠铃腕屈曲
+    best_e1rm: 20.5
+    delta_e1rm_vs_prev_week_pct: -12.8
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 360.0
+    effective_sets: 3
+    density: null
+  - movement: 俯卧杠铃片挺身
+    best_e1rm: 21.5
+    delta_e1rm_vs_prev_week_pct: 53.6
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 345.0
+    effective_sets: 2
+    density: 138.0
+  - movement: 站姿杠铃腕屈曲
+    best_e1rm: 21.5
+    delta_e1rm_vs_prev_week_pct: -2.3
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 330.0
+    effective_sets: 2
+    density: null
+  - movement: 挺身双杠臂屈伸
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 9.0
+    delta_bw_index_vs_prev_week_pct: -33.3
+    week_volume: 230.0
+    effective_sets: 3
+    density: 32.86
+  - movement: 罗马椅卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 12.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 22.0
+    effective_sets: 2
+    density: 11.0
+  - movement: 引体向上
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 10.0
+    delta_bw_index_vs_prev_week_pct: 11.1
+    week_volume: 18.0
+    effective_sets: 2
+    density: null
+  - movement: 下斜卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 14.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 14.0
+    effective_sets: 1
+    density: 14.0
+- week: 2025-W39
+  days_trained: 6
+  effective_sets_total: 98
+  volume_total: 33191.5
+  density: 240.52
+  movements:
+  - movement: 坐姿器械内旋腿屈伸
+    best_e1rm: 93.33
+    delta_e1rm_vs_prev_week_pct: 11.1
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 3150.0
+    effective_sets: 5
+    density: 450.0
+  - movement: 10度俯身杠铃划船
+    best_e1rm: 106.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 2720.0
+    effective_sets: 4
+    density: 453.33
+  - movement: 杠铃深蹲
+    best_e1rm: 84.0
+    delta_e1rm_vs_prev_week_pct: 7.7
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 2680.0
+    effective_sets: 5
+    density: 297.78
+  - movement: 挺身双杠臂屈伸
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 10.5
+    delta_bw_index_vs_prev_week_pct: 16.7
+    week_volume: 2640.0
+    effective_sets: 4
+    density: 330.0
+  - movement: 90度俯身杠铃宽握划船
+    best_e1rm: 78.0
+    delta_e1rm_vs_prev_week_pct: 39.3
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 2040.0
+    effective_sets: 4
+    density: 255.0
+  - movement: 仰卧杠铃推举
+    best_e1rm: 94.5
+    delta_e1rm_vs_prev_week_pct: 1.3
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1890.0
+    effective_sets: 4
+    density: 236.25
+  - movement: 坐姿器械宽握划船
+    best_e1rm: 73.33
+    delta_e1rm_vs_prev_week_pct: 6.0
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1830.0
+    effective_sets: 4
+    density: 457.5
+  - movement: 跪姿绳索卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 8.5
+    delta_bw_index_vs_prev_week_pct: -22.7
+    week_volume: 1760.0
+    effective_sets: 3
+    density: 586.67
+  - movement: 坐姿器械夹胸
+    best_e1rm: 78.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1500.0
+    effective_sets: 4
+    density: 250.0
+  - movement: 坐姿器械卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 10.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1450.0
+    effective_sets: 3
+    density: 483.33
+  - movement: 上斜杠铃推举
+    best_e1rm: 86.67
+    delta_e1rm_vs_prev_week_pct: 5.7
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1390.0
+    effective_sets: 4
+    density: 173.75
+  - movement: 站姿绳索下斜飞鸟
+    best_e1rm: 43.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1260.0
+    effective_sets: 4
+    density: 280.0
+  - movement: 俯身哑铃后平举
+    best_e1rm: 64.17
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1190.0
+    effective_sets: 3
+    density: 264.44
+  - movement: 水平杠铃腕弯举
+    best_e1rm: 44.0
+    delta_e1rm_vs_prev_week_pct: 3.5
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 990.0
+    effective_sets: 3
+    density: 330.0
+  - movement: 站姿绳索低位高拉飞鸟
+    best_e1rm: 39.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 870.0
+    effective_sets: 4
+    density: 174.0
+  - movement: 上斜哑铃飞鸟
+    best_e1rm: 32.5
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 795.0
+    effective_sets: 4
+    density: 159.0
+  - movement: 坐姿哑铃弯举
+    best_e1rm: 26.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 740.0
+    effective_sets: 5
+    density: 148.0
+  - movement: 坐姿器械侧平举
+    best_e1rm: 43.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 660.0
+    effective_sets: 2
+    density: 220.0
+  - movement: 站姿绳索后平举
+    best_e1rm: 28.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 620.0
+    effective_sets: 3
+    density: 137.78
+  - movement: 站姿杠铃划船
+    best_e1rm: 42.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 570.0
+    effective_sets: 2
+    density: 190.0
+  - movement: 仰卧杠铃臂屈伸
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 12.5
+    delta_bw_index_vs_prev_week_pct: 8.7
+    week_volume: 565.0
+    effective_sets: 3
+    density: 113.0
+  - movement: 牧师凳器械内旋弯举
+    best_e1rm: 33.33
+    delta_e1rm_vs_prev_week_pct: 19.0
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 550.0
+    effective_sets: 3
+    density: 157.14
+  - movement: 水平杠铃腕屈曲
+    best_e1rm: 20.5
+    delta_e1rm_vs_prev_week_pct: 0.0
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 450.0
+    effective_sets: 3
+    density: 150.0
+  - movement: 哑铃锤式弯举
+    best_e1rm: 33.33
+    delta_e1rm_vs_prev_week_pct: 6.7
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 412.5
+    effective_sets: 2
+    density: 206.25
+  - movement: 站姿绳索侧平举
+    best_e1rm: 13.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 285.0
+    effective_sets: 3
+    density: 71.25
+  - movement: V字哑铃卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 12.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 92.0
+    effective_sets: 3
+    density: 30.67
+  - movement: 罗马椅卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 30.0
+    delta_bw_index_vs_prev_week_pct: 140.0
+    week_volume: 60.0
+    effective_sets: 3
+    density: 24.0
+  - movement: 引体向上
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 11.5
+    delta_bw_index_vs_prev_week_pct: 15.0
+    week_volume: 32.0
+    effective_sets: 4
+    density: 4.27
+  - movement: 俯卧器械外旋腿弯举
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 坐姿器械腿内收
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 站姿器械提踵
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 坐姿器械腿外展
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 坐姿史密斯提踵
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 杠铃硬拉
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 坐姿器械内旋腿弯举
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 跪姿器械转体卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+- week: 2025-W40
+  days_trained: 5
+  effective_sets_total: 90
+  volume_total: 35892.5
+  density: 251.0
+  movements:
+  - movement: 坐姿腿部伸展（机器）
+    best_e1rm: 95.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 4265.0
+    effective_sets: 7
+    density: 473.89
+  - movement: 站姿提踵（机器）
+    best_e1rm: 114.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 2560.0
+    effective_sets: 3
+    density: 853.33
+  - movement: 跪姿绳索卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 10.0
+    delta_bw_index_vs_prev_week_pct: 17.6
+    week_volume: 2560.0
+    effective_sets: 4
+    density: 465.45
+  - movement: 杠铃卧推
+    best_e1rm: 95.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 2450.0
+    effective_sets: 5
+    density: 245.0
+  - movement: 杠铃硬拉
+    best_e1rm: 164.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 2280.0
+    effective_sets: 3
+    density: 228.0
+  - movement: 杠铃俯身划船
+    best_e1rm: 93.33
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 2240.0
+    effective_sets: 4
+    density: 373.33
+  - movement: 杠铃深蹲
+    best_e1rm: 91.0
+    delta_e1rm_vs_prev_week_pct: 8.3
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 2150.0
+    effective_sets: 4
+    density: 179.17
+  - movement: 坐姿器械后平举
+    best_e1rm: 73.33
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1975.0
+    effective_sets: 4
+    density: 438.89
+  - movement: 俯身哑铃后平举
+    best_e1rm: 68.33
+    delta_e1rm_vs_prev_week_pct: 6.5
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1850.0
+    effective_sets: 4
+    density: 336.36
+  - movement: 杠铃反握划船
+    best_e1rm: 83.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1800.0
+    effective_sets: 3
+    density: 327.27
+  - movement: 绳索对握臂屈伸
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 13.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1480.0
+    effective_sets: 4
+    density: 370.0
+  - movement: 坐姿器械侧平举
+    best_e1rm: 53.33
+    delta_e1rm_vs_prev_week_pct: 24.0
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1460.0
+    effective_sets: 4
+    density: 365.0
+  - movement: 哑铃行走弓步
+    best_e1rm: 32.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1200.0
+    effective_sets: 4
+    density: 150.0
+  - movement: 坐姿哑铃推举
+    best_e1rm: 53.33
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1160.0
+    effective_sets: 4
+    density: 145.0
+  - movement: 哑铃侧平举
+    best_e1rm: 33.33
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 885.0
+    effective_sets: 4
+    density: 160.91
+  - movement: 站姿哑铃侧平举
+    best_e1rm: 33.33
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 865.0
+    effective_sets: 4
+    density: 192.22
+  - movement: 仰卧杠铃三头肌伸展
+    best_e1rm: 32.5
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 785.0
+    effective_sets: 4
+    density: 157.0
+  - movement: 上斜哑铃弯举
+    best_e1rm: 32.5
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 750.0
+    effective_sets: 4
+    density: 125.0
+  - movement: 俯卧腿弯举（机器）
+    best_e1rm: 28.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 720.0
+    effective_sets: 4
+    density: 90.0
+  - movement: 机器飞鸟
+    best_e1rm: 53.33
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 720.0
+    effective_sets: 2
+    density: 360.0
+  - movement: 器械划船
+    best_e1rm: 67.5
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 540.0
+    effective_sets: 1
+    density: 540.0
+  - movement: 双杠臂屈伸（胸部倾斜）
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 8.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 433.0
+    effective_sets: 4
+    density: 50.94
+  - movement: 站姿绳索飞鸟
+    best_e1rm: 32.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 300.0
+    effective_sets: 1
+    density: 300.0
+  - movement: 牧师凳器械弯举
+    best_e1rm: 32.5
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 225.0
+    effective_sets: 1
+    density: 150.0
+  - movement: 坐姿杠铃推举
+    best_e1rm: 28.75
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 212.5
+    effective_sets: 2
+    density: 70.83
+  - movement: 罗马椅卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 17.0
+    delta_bw_index_vs_prev_week_pct: -43.3
+    week_volume: 27.0
+    effective_sets: 2
+    density: 13.5
+- week: 2025-W41
+  days_trained: 6
+  effective_sets_total: 64
+  volume_total: 21577.0
+  density: 378.54
+  movements:
+  - movement: 坐姿器械划船
+    best_e1rm: 88.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 4430.0
+    effective_sets: 8
+    density: 738.33
+  - movement: 哑铃上斜卧推
+    best_e1rm: 66.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1920.0
+    effective_sets: 4
+    density: null
+  - movement: 站姿直杆臂屈伸
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 14.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1760.0
+    effective_sets: 4
+    density: 440.0
+  - movement: 杠铃卧推
+    best_e1rm: 95.67
+    delta_e1rm_vs_prev_week_pct: 0.0
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1750.0
+    effective_sets: 4
+    density: 218.75
+  - movement: 坐姿器械侧平举
+    best_e1rm: 56.0
+    delta_e1rm_vs_prev_week_pct: 5.0
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1560.0
+    effective_sets: 4
+    density: 390.0
+  - movement: 站姿提踵（机器）
+    best_e1rm: 109.33
+    delta_e1rm_vs_prev_week_pct: -4.7
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1520.0
+    effective_sets: 2
+    density: 760.0
+  - movement: 坐姿器械臂屈伸
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 6.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1120.0
+    effective_sets: 3
+    density: 373.33
+  - movement: 坐姿器械夹胸
+    best_e1rm: 42.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1080.0
+    effective_sets: 3
+    density: null
+  - movement: 坐姿器械卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 10.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1000.0
+    effective_sets: 2
+    density: 500.0
+  - movement: 站姿杠铃锤式弯举
+    best_e1rm: 33.33
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 985.0
+    effective_sets: 4
+    density: 246.25
+  - movement: 坐姿腿部伸展（机器）
+    best_e1rm: 76.0
+    delta_e1rm_vs_prev_week_pct: -20.6
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 920.0
+    effective_sets: 2
+    density: 460.0
+  - movement: 杠铃俯身划船
+    best_e1rm: 79.33
+    delta_e1rm_vs_prev_week_pct: -15.0
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 900.0
+    effective_sets: 3
+    density: 225.0
+  - movement: 坐姿哑铃推举
+    best_e1rm: 46.67
+    delta_e1rm_vs_prev_week_pct: -12.5
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 670.0
+    effective_sets: 3
+    density: 223.33
+  - movement: 仰卧杠铃三头肌伸展
+    best_e1rm: 31.67
+    delta_e1rm_vs_prev_week_pct: -2.6
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 625.0
+    effective_sets: 4
+    density: 156.25
+  - movement: 上斜哑铃弯举
+    best_e1rm: 30.83
+    delta_e1rm_vs_prev_week_pct: -5.1
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 575.0
+    effective_sets: 4
+    density: 115.0
+  - movement: 牧师椅器械弯举
+    best_e1rm: 29.17
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 490.0
+    effective_sets: 4
+    density: 122.5
+  - movement: 坐姿器械腿弯举
+    best_e1rm: 20.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 240.0
+    effective_sets: 2
+    density: 120.0
+  - movement: 引体向上
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 9.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 32.0
+    effective_sets: 4
+    density: null
+  - movement: 哑铃行走弓步
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 杠铃深蹲
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 哑铃侧平举
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 杠铃硬拉（传统式）
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 坐姿器械后平举
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+  - movement: 跪姿绳索卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 0.0
+    effective_sets: 0
+    density: null
+- week: 2025-W42
+  days_trained: 5
+  effective_sets_total: 79
+  volume_total: 28400.0
+  density: 195.19
+  movements:
+  - movement: 坐姿器械推举
+    best_e1rm: 114.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 6280.0
+    effective_sets: 8
+    density: 523.33
+  - movement: 坐姿器械划船
+    best_e1rm: 102.5
+    delta_e1rm_vs_prev_week_pct: 16.5
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 5245.0
+    effective_sets: 8
+    density: 437.08
+  - movement: 10度俯身史密斯划船
+    best_e1rm: 78.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 3130.0
+    effective_sets: 7
+    density: 298.1
+  - movement: 杠铃硬拉
+    best_e1rm: 164.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 2440.0
+    effective_sets: 3
+    density: 203.33
+  - movement: 坐姿器械侧平举
+    best_e1rm: 58.67
+    delta_e1rm_vs_prev_week_pct: 4.8
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1560.0
+    effective_sets: 4
+    density: 260.0
+  - movement: 坐姿史密斯推举
+    best_e1rm: 56.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1480.0
+    effective_sets: 4
+    density: 211.43
+  - movement: 站姿绳索臂屈伸
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 11.25
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1280.0
+    effective_sets: 4
+    density: 160.0
+  - movement: 哑铃弓步走
+    best_e1rm: 32.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1180.0
+    effective_sets: 4
+    density: 107.27
+  - movement: 站姿绳索弯举
+    best_e1rm: 40.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1050.0
+    effective_sets: 4
+    density: 131.25
+  - movement: 上斜哑铃推举
+    best_e1rm: 65.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 800.0
+    effective_sets: 2
+    density: 200.0
+  - movement: 仰卧杠铃臂屈伸
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 11.0
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 795.0
+    effective_sets: 4
+    density: 99.38
+  - movement: 上斜哑铃弯举
+    best_e1rm: 32.5
+    delta_e1rm_vs_prev_week_pct: 5.4
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 735.0
+    effective_sets: 4
+    density: 91.88
+  - movement: 牧师椅器械弯举
+    best_e1rm: 32.5
+    delta_e1rm_vs_prev_week_pct: 11.4
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 670.0
+    effective_sets: 4
+    density: 83.75
+  - movement: 坐姿哑铃推举
+    best_e1rm: 27.67
+    delta_e1rm_vs_prev_week_pct: -40.7
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 600.0
+    effective_sets: 3
+    density: 133.33
+  - movement: 俯卧器械腿弯举
+    best_e1rm: 30.83
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 470.0
+    effective_sets: 3
+    density: 67.14
+  - movement: 哑铃上斜卧推
+    best_e1rm: 58.5
+    delta_e1rm_vs_prev_week_pct: -12.2
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 360.0
+    effective_sets: 1
+    density: 180.0
+  - movement: 站姿哑铃侧平举
+    best_e1rm: 28.33
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 240.0
+    effective_sets: 1
+    density: 160.0
+  - movement: V字卷腹
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 15.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 36.0
+    effective_sets: 3
+    density: 12.0
+  - movement: 引体向上
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 8.5
+    delta_bw_index_vs_prev_week_pct: -10.5
+    week_volume: 32.0
+    effective_sets: 5
+    density: 3.2
+  - movement: 引体向上（正握）
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 7.5
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 17.0
+    effective_sets: 3
+    density: 5.67
+- week: 2025-W43
+  days_trained: 2
+  effective_sets_total: 35
+  volume_total: 13936.0
+  density: 234.22
+  movements:
+  - movement: 坐姿器械推胸
+    best_e1rm: 123.75
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 3280.0
+    effective_sets: 4
+    density: 410.0
+  - movement: 坐姿器械侧平举
+    best_e1rm: 66.0
+    delta_e1rm_vs_prev_week_pct: 12.5
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 2265.0
+    effective_sets: 5
+    density: 453.0
+  - movement: 俯身哑铃后平举
+    best_e1rm: 70.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1950.0
+    effective_sets: 4
+    density: 243.75
+  - movement: 坐姿器械窄握高位下拉
+    best_e1rm: 66.67
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1300.0
+    effective_sets: 3
+    density: 216.67
+  - movement: 坐姿哑铃推举
+    best_e1rm: 54.67
+    delta_e1rm_vs_prev_week_pct: 97.6
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1280.0
+    effective_sets: 4
+    density: 182.86
+  - movement: 坐姿器械窄握高划船
+    best_e1rm: 82.0
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1080.0
+    effective_sets: 2
+    density: 270.0
+  - movement: 站姿哑铃侧平举
+    best_e1rm: 34.58
+    delta_e1rm_vs_prev_week_pct: 22.1
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 1015.0
+    effective_sets: 4
+    density: 135.33
+  - movement: 站姿史密斯划船
+    best_e1rm: 32.5
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 910.0
+    effective_sets: 4
+    density: 227.5
+  - movement: 坐姿器械划船
+    best_e1rm: 105.0
+    delta_e1rm_vs_prev_week_pct: 2.4
+    best_bw_index: null
+    delta_bw_index_vs_prev_week_pct: null
+    week_volume: 825.0
+    effective_sets: 1
+    density: 412.5
+  - movement: 引体向上
+    best_e1rm: null
+    delta_e1rm_vs_prev_week_pct: null
+    best_bw_index: 10.0
+    delta_bw_index_vs_prev_week_pct: 17.6
+    week_volume: 31.0
+    effective_sets: 4
+    density: 3.88
