@@ -19,12 +19,11 @@ from pathlib import Path
 import pandas as pd
 
 from training_monitoring.io import load_yaml, resolve_paths, build_exercise_lookup, read_logs_xlsx, validate_sets_schema, validate_daily_schema, Rules
-from training_monitoring.features import PerfTrendConfig, compute_standardized_performance
 from training_monitoring.constraints import assess_constraints
 from training_monitoring.adjust import propose_adjustments
 from training_monitoring.report import write_outputs
 from training_monitoring.io import normalize_exercise_names
-from training_monitoring.features import compute_diagnostics, DiagnosticsConfig
+from training_monitoring.features import FeatureContext, run_features
 
 def main():
     # run.py 位于 04_scripts/训练监测/
@@ -56,25 +55,20 @@ def main():
     if miss_daily:
         raise ValueError(f"Daily sheet missing required columns: {miss_daily}")
 
-    # compute performance
-    perf_cfg = PerfTrendConfig(
-        rir_range=tuple(map(float, rules.performance["filters"]["rir_range"])),
-        rep_range=tuple(map(float, rules.performance["filters"]["rep_range"])),
-        baseline_window_days=int(rules.performance["baseline_window_days"]),
-    )
-    perf_all = compute_standardized_performance(sets_df=sets_df, exercise_lookup=ex_lookup, cfg=perf_cfg, alpha=0.4)
-    diags = compute_diagnostics(
+    # compute features (performance + diagnostics)
+    ctx = FeatureContext(
         sets_df=sets_df,
-        perf_df=perf_all,
+        daily_df=daily_df,
         exercise_lookup=ex_lookup,
-        cfg=perf_cfg,
-        alpha=0.4,
-        dcfg=DiagnosticsConfig(
-            quality_drop_ratio=0.85,
-            position_lookback_days=112,
-            recovery_lookback_days=112,
-        ),
+        rules=rules,
     )
+
+    # MVP: only run the core feedback stats needed for constraints + report
+    run_features(ctx, enabled=["performance", "diagnostics"])
+
+    perf_all = ctx.artifacts["perf_all"]
+    diags = ctx.artifacts.get("diagnostics")
+
     # Add week_start so constraints can still reason at weekly granularity,
     # while retaining 'date' for the "multiple days" system-fatigue rule.
     perf_all = perf_all.copy()
