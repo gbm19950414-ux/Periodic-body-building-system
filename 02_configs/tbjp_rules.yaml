@@ -1,0 +1,234 @@
+tbjp_rules.yamlmeta:
+  system: TBJP_1_split
+  version: 1.0
+  schedule:
+    cadence: "EOD"            # every other day: 练一休一
+    template_cycle: ["A", "B", "C", "D"]
+    notes: "A/C: 上低rep下高rep; B/D: 上高rep下低rep; A与C、B与D用于动作轮换"
+
+rep_range_rules:
+  "6-10":
+    curve_bias: "lengthened_to_mid"     # 拉伸位 -> 中位
+    intent: ["mechanical_tension", "loadable", "stable_path"]
+    preferred_implements: ["barbell", "smith", "machine"]
+  "8-12":
+    curve_bias: "lengthened_to_mid"
+    intent: ["hypertrophy_mid", "control"]
+    preferred_implements: ["cable", "dumbbell", "machine"]
+  "15-25":
+    curve_bias: "mid_to_shortened"      # 中位 -> 收缩位
+    intent: ["metabolic_stress", "constant_tension", "joint_friendly"]
+    preferred_implements: ["cable", "machine"]
+
+template_rotation_rules:
+  same_rep_range_principle:
+    description_cn: "当不同模版使用相同的 rep 范围（因此阻力曲线偏置相同）时，动作轮换的首要原则是实现目标肌群的刺激全覆盖，而不是重复同一种刺激。"
+    priority_order:
+      - muscle_length_state_coverage
+      - joint_angle_and_moment_arm_coverage
+      - implementation_stability_variation
+    definitions:
+      muscle_length_state_coverage:
+        description_cn: "在相同阻力曲线段下，通过不同角度/设置覆盖目标肌群在不同平均肌长状态下承受张力（最优先）。"
+        examples:
+          - "胸推 6-10：平/器械（中等肌长） ↔ 上斜哑铃（更长肌长）"
+          - "二头 8-12：上斜哑铃（长头拉伸） ↔ 牧师椅（中段稳定）"
+      joint_angle_and_moment_arm_coverage:
+        description_cn: "在相同阻力曲线段下，通过不同关节角度/握距/路径，让力矩峰值落在不同区间（次优先）。"
+        examples:
+          - "上背 6-10：常规划船 ↔ 宽握划船"
+      implementation_stability_variation:
+        description_cn: "在不改变刺激本质的前提下，轮换自由重量/器械、单侧/双侧以改变实现成本与疲劳来源（最低优先）。"
+    non_goals:
+      - "不在同 rep 范围内通过改变阻力曲线类型制造差异"
+      - "不为新鲜感频繁更换动作而牺牲可追踪进步"
+
+curve_bias_definitions:
+  lengthened_to_mid:
+    label_cn: "拉伸位→中位"
+    selection_heuristics:
+      - "优先选择：底部/长肌长阶段仍有明显阻力或张力密度高的动作"
+      - "允许：中段峰值（mid-range peak）动作归入此类"
+  mid_to_shortened:
+    label_cn: "中位→收缩位"
+    selection_heuristics:
+      - "优先选择：顶端持续张力/恒张力（cable/machine）动作"
+      - "强调：顶端停顿/连续张力、减少底部卸载"
+
+# 每个 slot 是“动作模式 + 目标肌群区域 + 默认曲线偏置建议”
+# 脚本可以根据：今天 slot 的 rep_range -> 读 rep_range_rules -> 得到 curve_bias
+# 如果 slot 有 override（例如强制长头拉伸位），也可覆盖默认。
+slots:
+  chest_press:
+    label_cn: "胸推（水平/上斜）"
+    body_region: "upper"
+    movement_pattern: "push_horizontal_or_incline"
+    target_muscle_regions:
+      primary: ["pectoralis_major_sternal"]      # 中胸厚度为主
+      secondary: ["pectoralis_major_clavicular"] # 上斜时强调
+    allowed_curve_bias: ["lengthened_to_mid", "mid_to_shortened"]
+    notes: "6-10更偏可重载中段；15-25更偏恒张力顶端"
+
+  shoulder_press:
+    label_cn: "肩推"
+    body_region: "upper"
+    movement_pattern: "push_vertical"
+    target_muscle_regions:
+      primary: ["deltoid_anterior"]
+      secondary: ["deltoid_lateral"]
+    allowed_curve_bias: ["lengthened_to_mid", "mid_to_shortened"]
+
+  triceps_push_compound:
+    label_cn: "三头推（复合/下胸协同）"
+    body_region: "upper"
+    movement_pattern: "push_elbow_extension_compound"
+    target_muscle_regions:
+      primary: ["triceps_long_head"]
+      secondary: ["pectoralis_lower"]
+    allowed_curve_bias: ["lengthened_to_mid", "mid_to_shortened"]
+    notes: "三头代谢交给三头孤立，这里偏复合高张力"
+
+  upper_back_thickness_row:
+    label_cn: "上背厚度（水平拉）"
+    body_region: "upper"
+    movement_pattern: "pull_horizontal_row"
+    target_muscle_regions:
+      primary: ["rhomboids", "trapezius_middle"]
+      secondary: ["latissimus_mid"]
+    allowed_curve_bias: ["lengthened_to_mid", "mid_to_shortened"]
+    notes: "6-10偏中段重载；15-25偏顶端停顿与控制"
+
+  lat_width_vertical_pull:
+    label_cn: "背阔宽度（垂直拉：引体/下拉）"
+    body_region: "upper"
+    movement_pattern: "pull_vertical"
+    target_muscle_regions:
+      primary: ["latissimus_dorsi_lower"]
+      secondary: ["teres_major"]
+    allowed_curve_bias: ["lengthened_to_mid", "mid_to_shortened"]
+    notes: "6-10偏拉伸位到中段；15-25偏恒张力+下压控制"
+
+  lateral_deltoid:
+    label_cn: "三角肌中束"
+    body_region: "upper"
+    movement_pattern: "shoulder_abduction_isolation"
+    target_muscle_regions:
+      primary: ["deltoid_lateral"]
+    allowed_curve_bias: ["lengthened_to_mid", "mid_to_shortened"]
+
+  biceps_isolation:
+    label_cn: "二头孤立"
+    body_region: "upper"
+    movement_pattern: "elbow_flexion_isolation"
+    target_muscle_regions:
+      primary: ["biceps_long_head"]   # 低/中rep默认更偏长头
+      secondary: ["biceps_short_head"]
+    allowed_curve_bias: ["lengthened_to_mid", "mid_to_shortened"]
+
+  triceps_isolation:
+    label_cn: "三头孤立"
+    body_region: "upper"
+    movement_pattern: "elbow_extension_isolation"
+    target_muscle_regions:
+      primary: ["triceps_long_head"]       # 过顶类
+      secondary: ["triceps_lateral_head", "triceps_medial_head"] # 仰卧臂屈伸/下压
+    allowed_curve_bias: ["lengthened_to_mid", "mid_to_shortened"]
+    notes: "你偏好杠铃：坐姿过顶=长头拉伸位；仰卧臂屈伸=中段厚度"
+
+  hamstrings:
+    label_cn: "股二（腘绳肌）"
+    body_region: "lower"
+    movement_pattern: "knee_flexion_or_hip_hinge"
+    target_muscle_regions:
+      primary: ["hamstrings_long_head"]     # 6-10髋伸更偏长头
+      secondary: ["hamstrings_short_head"]  # 15-25膝屈更偏短头
+    allowed_curve_bias: ["lengthened_to_mid", "mid_to_shortened"]
+
+  quads_compound:
+    label_cn: "股四复合"
+    body_region: "lower"
+    movement_pattern: "knee_dominant_compound"
+    target_muscle_regions:
+      primary: ["vastus_lateralis", "vastus_medialis"]
+      secondary: ["rectus_femoris"]
+    allowed_curve_bias: ["lengthened_to_mid", "mid_to_shortened"]
+
+  quads_isolation:
+    label_cn: "股四孤立"
+    body_region: "lower"
+    movement_pattern: "knee_extension_isolation"
+    target_muscle_regions:
+      primary: ["rectus_femoris"]
+      secondary: ["vastus_medialis"]
+    allowed_curve_bias: ["lengthened_to_mid", "mid_to_shortened"]
+    notes: "15-25顶端持续；6-10可用小ROM中段重载（归入lengthened_to_mid）"
+
+  abs:
+    label_cn: "腹肌"
+    body_region: "lower"
+    movement_pattern: "trunk_flexion_or_anti_extension"
+    target_muscle_regions:
+      primary: ["rectus_abdominis"]
+    allowed_curve_bias: ["lengthened_to_mid", "mid_to_shortened"]
+
+  calves:
+    label_cn: "小腿"
+    body_region: "lower"
+    movement_pattern: "ankle_plantar_flexion"
+    target_muscle_regions:
+      primary: ["soleus"]            # 15-25优先
+      secondary: ["gastrocnemius"]   # 6-10优先
+    allowed_curve_bias: ["lengthened_to_mid", "mid_to_shortened"]
+
+# 模板只负责：顺序 + rep分配（上/下半身）
+templates:
+  A:
+    upper_rep: "6-10"
+    lower_rep: "15-25"
+    sequence:
+      - {slot: chest_press, reps: "6-10"}
+      - {slot: shoulder_press, reps: "6-10"}
+      - {slot: triceps_push_compound, reps: "6-10"}
+      - {slot: upper_back_thickness_row, reps: "6-10"}
+      - {slot: lat_width_vertical_pull, reps: "6-10"}
+      - {slot: lateral_deltoid, reps: "8-12"}
+      - {slot: biceps_isolation, reps: "8-12"}
+      - {slot: triceps_isolation, reps: "8-12"}
+      - {slot: hamstrings, reps: "15-25"}
+      - {slot: quads_compound, reps: "15-25"}
+      - {slot: quads_isolation, reps: "15-25"}
+      - {slot: abs, reps: "15-25"}
+      - {slot: calves, reps: "15-25"}
+
+  B:
+    upper_rep: "15-25"
+    lower_rep: "6-10"
+    sequence:
+      - {slot: chest_press, reps: "15-25"}
+      - {slot: shoulder_press, reps: "15-25"}
+      - {slot: triceps_push_compound, reps: "15-25"}
+      - {slot: upper_back_thickness_row, reps: "15-25"}
+      - {slot: lat_width_vertical_pull, reps: "15-25"}
+      - {slot: lateral_deltoid, reps: "15-25"}
+      - {slot: biceps_isolation, reps: "15-25"}
+      - {slot: triceps_isolation, reps: "15-25"}
+      - {slot: hamstrings, reps: "6-10"}
+      - {slot: quads_compound, reps: "6-10"}
+      - {slot: quads_isolation, reps: "6-10"}
+      - {slot: abs, reps: "6-10"}
+      - {slot: calves, reps: "6-10"}
+
+  C:
+    inherits: "A"
+    notes: "用于动作轮换版本2（同rep结构，换动作池）"
+
+  D:
+    inherits: "B"
+    notes: "用于动作轮换版本2（同rep结构，换动作池）"
+
+# 可选：当你要“破例”时，用 override 机制覆盖 rep->curve 的默认映射
+overrides:
+  # 示例：如果某个中周期你想加强背阔下缘的长肌长刺激，即使是15-25也强制拉伸->中位
+  # lat_width_vertical_pull:
+  #   force_curve_bias: "lengthened_to_mid"
+  #   reason: "背阔下缘落后，增加长肌长暴露频率（中周期修正）"

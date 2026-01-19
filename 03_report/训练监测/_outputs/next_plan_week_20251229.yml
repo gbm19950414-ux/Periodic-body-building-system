@@ -1,0 +1,11 @@
+constraint: ok
+state: advance
+state_reason: global_up
+week_start: '2025-12-29'
+session:
+  rir_delta: -1
+week:
+  volume_multiplier: 1.1
+notes:
+- RIR bounds are [0, 4] (apply during plan generation).
+- 'Adjustment branch: by_state:advance.'

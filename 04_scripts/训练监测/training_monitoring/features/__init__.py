@@ -25,9 +25,11 @@ from .registry import run_features, available_features  # noqa: F401
 from .registry import register  # internal
 
 # 3) 注册内置插件（最小集：performance/diagnostics/bodyweight_drop）
-from .plugins.performance import PerformanceFeature
-from .plugins.diagnostics import DiagnosticsFeature
-from .plugins.bodyweight import BodyweightDropFeature
+from .performance import PerformanceFeature
+from .diagnostics import DiagnosticsFeature
+from .bodyweight import BodyweightDropFeature
+from .effective_exposure_frequency import EffectiveExposureFrequencyFeature
+register(EffectiveExposureFrequencyFeature())
 
 register(PerformanceFeature())
 register(DiagnosticsFeature())

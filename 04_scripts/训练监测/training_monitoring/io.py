@@ -59,6 +59,19 @@ class Rules:
     def muscle_targets(self) -> dict:
         return self.raw.get("muscle_targets", {})
 
+def build_muscle_label_map(muscles_yml: dict) -> Dict[str, str]:
+    """
+    Build {muscle_id -> Chinese label} from muscles.yml.
+    Falls back to id itself if label missing.
+    """
+    m = {}
+    nodes = (muscles_yml or {}).get("muscles", {}) or {}
+    for muscle_id, node in nodes.items():
+        if isinstance(node, dict):
+            label = node.get("label")
+            if label:
+                m[str(muscle_id)] = str(label)
+    return m
 
 def load_yaml(path: Path) -> dict:
     with path.open("r", encoding="utf-8") as f:
@@ -138,6 +151,20 @@ def normalize_exercise_names(
             )
 
     return df
+
+def normalize_date_column(df: pd.DataFrame, col: str = "date") -> pd.DataFrame:
+    """Normalize a date column from either Excel serial numbers or parseable date strings."""
+    if df is None or df.empty or col not in df.columns:
+        return df
+
+    s = df[col]
+    # Excel serial date numbers (e.g., 45946) should be interpreted as days since 1899-12-30.
+    if pd.api.types.is_numeric_dtype(s):
+        df[col] = pd.to_datetime(s, unit="D", origin="1899-12-30").dt.normalize()
+    else:
+        df[col] = pd.to_datetime(s, errors="coerce").dt.normalize()
+    return df
+
 def read_logs_xlsx(path: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
     """
     Convention (MVP):
@@ -146,11 +173,28 @@ def read_logs_xlsx(path: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
     """
     xls = pd.ExcelFile(path)
     sets_df = pd.read_excel(path, sheet_name=xls.sheet_names[0])
+
+    # Normalize date column early (supports Excel serial dates)
+    sets_df = normalize_date_column(sets_df, "date")
+
+    # Column name compatibility: some logs use 'rep' while downstream expects 'reps'
+    if "rep" in sets_df.columns and "reps" not in sets_df.columns:
+        sets_df["reps"] = sets_df["rep"]
+
+    # Coerce rep/reps to numeric if present
+    if "rep" in sets_df.columns:
+        sets_df["rep"] = pd.to_numeric(sets_df["rep"], errors="coerce")
+    if "reps" in sets_df.columns:
+        sets_df["reps"] = pd.to_numeric(sets_df["reps"], errors="coerce")
+
     # Coerce optional numeric columns if present (keeps NaN for blanks/non-numeric)
     for c in OPTIONAL_SET_NUMERIC_COLS:
         if c in sets_df.columns:
             sets_df[c] = pd.to_numeric(sets_df[c], errors="coerce")
+
     daily_df = pd.read_excel(path, sheet_name="daily") if "daily" in xls.sheet_names else pd.DataFrame()
+    daily_df = normalize_date_column(daily_df, "date")
+
     return sets_df, daily_df
 
 

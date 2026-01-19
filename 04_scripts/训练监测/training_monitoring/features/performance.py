@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 from __future__ import annotations
 
-from ..base import Feature, FeatureContext
-from .. import legacy
+from .base import Feature, FeatureContext
+from . import legacy
 
 
 class PerformanceFeature(Feature):
@@ -17,8 +17,6 @@ class PerformanceFeature(Feature):
             rir_range=tuple(map(float, rules.performance["filters"]["rir_range"])),
             rep_range=tuple(map(float, rules.performance["filters"]["rep_range"])),
             baseline_window_days=int(rules.performance.get("baseline_window_days", 28)),
-            aggregation=rules.performance.get("aggregation", {}),
-            trend=rules.performance.get("trend", {}),
         )
 
         perf_all = legacy.compute_standardized_performance(

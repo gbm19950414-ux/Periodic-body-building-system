@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 from __future__ import annotations
 
-from ..base import Feature, FeatureContext
-from .. import legacy
+from .base import Feature, FeatureContext
+from . import legacy
 
 
 class BodyweightDropFeature(Feature):

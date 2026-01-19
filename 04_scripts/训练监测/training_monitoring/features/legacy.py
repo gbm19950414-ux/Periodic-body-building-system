@@ -8,9 +8,25 @@ import numpy as np
 import pandas as pd
 
 
+import pandas as pd
+
 def excel_serial_to_datetime(s: pd.Series) -> pd.Series:
-    """Convert Excel serial date numbers to pandas datetime (Excel origin 1899-12-30)."""
-    return pd.to_datetime(s, unit="D", origin="1899-12-30")
+    """
+    Accepts:
+    - Excel serial numbers (numeric): 45946 -> 2025-10-16
+    - Already datetime64: pass-through
+    - Strings: parse
+    """
+    # Already datetime-like
+    if pd.api.types.is_datetime64_any_dtype(s):
+        return pd.to_datetime(s)
+
+    # Numeric -> Excel serial
+    if pd.api.types.is_numeric_dtype(s):
+        return pd.to_datetime(s, unit="D", origin="1899-12-30")
+
+    # Otherwise treat as string/object
+    return pd.to_datetime(s, errors="coerce")
 
 
 def safe_float(x):

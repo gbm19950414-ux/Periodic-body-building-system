@@ -79,6 +79,52 @@ performance:
     # 至少连续2个"周"窗口同方向才确认趋势（防止噪声）
     confirm_weeks: 2
 
+exposure_frequency:
+  # ===== Stage 1: 有效刺激暴露的定义（只描述结构，不判断量是否足够） =====
+  definition:
+    # 计入“有效暴露”的 set 质量门槛
+    rir_range: [0, 4]
+    rep_range: [5, 30]
+
+    # 是否排除热身组（若 logs 中存在 is_warmup 列）
+    exclude_warmup: true
+
+    # 单次 session 内，达到多少“质量 set”才算该肌肉在该日发生一次暴露
+    min_sets_per_session:
+      primary: 1
+      secondary: 1
+
+    # secondary 暴露是否计入 any_exposure（结构分析用，非量）
+    count_secondary_for_any: true
+
+  # ===== Stage 2: 频率结构评估所需的统计阈值 =====
+  thresholds:
+    # 4 周窗口内，周暴露次数的稳定性判定
+    weekly_exposure:
+      min_per_week: 1           # 低于此值视为过稀疏（仅结构判断）
+      max_per_week: 3           # 高于此值可能视为过集中（不等同于过量）
+
+    # 暴露间隔（gap days）的结构稳定性
+    gap_days:
+      max_std_days: 2.0         # 间隔标准差过大 → 高波动结构
+      max_single_gap_days: 6    # 单次间隔过长 → 过稀疏信号
+
+    # 主/副肌暴露比例（用于识别是否“依赖副肌”）
+    primary_ratio:
+      min_primary_fraction: 0.5 # primary 暴露 < 50% → 可能依赖副肌
+
+  # ===== Stage 3: 结构性评估输出标签（不直接触发调整） =====
+  assessment:
+    labels:
+      - stable               # 结构稳定
+      - over_concentrated    # 暴露过度集中
+      - over_sparse          # 暴露过稀疏
+      - high_variance        # 暴露时间分布波动大
+      - secondary_dominant   # 过度依赖副肌刺激
+
+    # 是否在 system_fatigue 为 true 时跳过频率评估（推荐开启）
+    skip_if_system_fatigue: true
+
 fatigue_signals:
   # 你目前只用“表现下滑模式 + 体重快速下降”
   bodyweight_drop:
@@ -298,3 +344,17 @@ adjust:
         rir_delta: -1
       week:
         volume_multiplier: 1.10
+
+meso_4w:
+  muscle_progress:
+    window_days: 28
+    min_points_per_exercise: 3
+    primary_only: true
+    # 这里把你 performance.py 里“真实存在的趋势列名”放最前面
+    metric_candidates:
+      - pct_change
+      - e1rm
+      - baseline_e1rm
+    thresholds:
+      improve: 0.15
+      regress: -0.15

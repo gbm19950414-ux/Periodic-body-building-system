@@ -347,9 +347,12 @@
   secondary_muscles:
     - gluteus_maximus
   equipment: barbell
-  notes: '底端时，杠铃需要有均匀、稳定压在两只脚、6个支撑点上的感觉
+  notes: >
+    所有技术调整都为了达到完美深蹲要求：
+      顺畅蹲到最底端
+      在最底端，杠铃需要有均匀、稳定压在两只脚、6个支撑点上，不前倾，不后仰
+      在最底端是，核心结构稳定不塌陷
 
-    '
   aliases_cn:
     - 深蹲
   difficulty: ''
