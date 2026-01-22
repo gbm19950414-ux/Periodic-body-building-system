@@ -1,10 +1,10 @@
 - uid: UID0032
   name_cn: 站姿绳索低位高拉飞鸟
   body part:
-    - pectoralis_major_clavicular_head
+  - pectoralis_major_clavicular_head
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: cable
   notes: null
   aliases_cn: []
@@ -15,14 +15,14 @@
 - uid: UID0031
   name_cn: 绳索对握臂屈伸
   primary_muscles:
-    - triceps_brachii_long_head
-    - triceps_brachii_lateral_head
-    - triceps_brachii_medial_head
+  - triceps_brachii_long_head
+  - triceps_brachii_lateral_head
+  - triceps_brachii_medial_head
   secondary_muscles: []
   equipment: cable
   notes: null
   aliases_cn:
-    - 站姿绳索内旋臂屈伸
+  - 站姿绳索内旋臂屈伸
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -30,10 +30,10 @@
 - uid: UID0030
   name_cn: 站姿绳索飞鸟
   primary_muscles:
-    - pectoralis_major_abdominal_part
+  - pectoralis_major_abdominal_part
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: cable
   notes: ''
   aliases_cn: []
@@ -44,14 +44,14 @@
 - uid: UID0001
   name_cn: 杠铃卧推
   primary_muscles:
-    - pectoralis_major_sternocostal_head
+  - pectoralis_major_sternocostal_head
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: barbell
   notes: Keep scapula retracted; touch mid chest; avoid elbow flare.
   aliases_cn:
-    - 仰卧杠铃推举
+  - 仰卧杠铃推举
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -59,14 +59,14 @@
 - uid: UID0002
   name_cn: 杠铃上斜卧推
   primary_muscles:
-    - pectoralis_major_clavicular_head
+  - pectoralis_major_clavicular_head
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: barbell
   notes: 15–30° bench angle; bar path to upper chest.
   aliases_cn:
-    - 上斜杠铃推举
+  - 上斜杠铃推举
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -74,15 +74,15 @@
 - uid: UID0003
   name_cn: 双杠臂屈伸（胸部倾斜）
   primary_muscles:
-    - pectoralis_major_sternocostal_head
+  - pectoralis_major_sternocostal_head
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: bodyweight
   notes: Slight forward lean; elbows track at ~45°.
   aliases_cn:
-    - 挺身双杠臂屈伸
-    - 双杠臂屈伸
+  - 挺身双杠臂屈伸
+  - 双杠臂屈伸
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -90,14 +90,14 @@
 - uid: UID0004
   name_cn: 机器飞鸟
   primary_muscles:
-    - pectoralis_major_abdominal_part
+  - pectoralis_major_abdominal_part
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: machine
   notes: Soft elbows; squeeze at peak; control eccentric.
   aliases_cn:
-    - 坐姿器械夹胸
+  - 坐姿器械夹胸
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -105,10 +105,10 @@
 - uid: UID0005
   name_cn: 哑铃拉背
   primary_muscles:
-    - pectoralis_major_sternocostal_head
+  - pectoralis_major_sternocostal_head
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: dumbbell
   notes: Hips down; long arc; avoid shoulder discomfort.
   aliases_cn: []
@@ -119,18 +119,18 @@
 - uid: UID0006
   name_cn: 杠铃俯身划船
   primary_muscles:
-    - trapezius_middle
-    - trapezius_lower
-    - rhomboid_major
-    - rhomboid_minor
+  - trapezius_middle
+  - trapezius_lower
+  - rhomboid_major
+  - rhomboid_minor
   secondary_muscles:
-    - teres_major
-    - latissimus_dorsi
+  - teres_major
+  - latissimus_dorsi
   equipment: barbell
   notes: Neutral spine; pull to lower ribs; pause briefly.
   aliases_cn:
-    - 90度俯身杠铃宽握划船
-    - 俯身杠铃划船
+  - 90度俯身杠铃宽握划船
+  - 俯身杠铃划船
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -138,11 +138,11 @@
 - uid: UID0007
   name_cn: 杠铃反握划船
   primary_muscles:
-    - latissimus_dorsi
+  - latissimus_dorsi
   secondary_muscles:
-    - teres_major
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - teres_major
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   equipment: barbell
   notes: Supinated grip shoulder-width; keep elbows close.
   aliases_cn: []
@@ -153,19 +153,19 @@
 - uid: UID0008
   name_cn: 坐姿机器划船
   primary_muscles:
-    - trapezius_middle
-    - trapezius_lower
-    - rhomboid_major
-    - rhomboid_minor
+  - trapezius_middle
+  - trapezius_lower
+  - rhomboid_major
+  - rhomboid_minor
   secondary_muscles:
-    - teres_major
-    - latissimus_dorsi
+  - teres_major
+  - latissimus_dorsi
   equipment: machine
   notes: Chest planted; squeeze scapular retraction.
   aliases_cn:
-    - 器械划船
-    - 坐姿器械划船
-    - 坐姿器械宽握划船
+  - 器械划船
+  - 坐姿器械划船
+  - 坐姿器械宽握划船
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -173,15 +173,15 @@
 - uid: UID0009
   name_cn: 引体向上（正握）
   primary_muscles:
-    - latissimus_dorsi
+  - latissimus_dorsi
   secondary_muscles:
-    - teres_major
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - teres_major
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   equipment: bodyweight
   notes: Full hang to chin-over-bar; avoid swinging.
   aliases_cn:
-    - 引体向上
+  - 引体向上
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -189,13 +189,13 @@
 - uid: UID0010
   name_cn: 宽握下拉
   primary_muscles:
-    - trapezius_middle
-    - trapezius_lower
-    - rhomboid_major
-    - rhomboid_minor
+  - trapezius_middle
+  - trapezius_lower
+  - rhomboid_major
+  - rhomboid_minor
   secondary_muscles:
-    - teres_major
-    - latissimus_dorsi
+  - teres_major
+  - latissimus_dorsi
   equipment: machine
   notes: Pull to upper chest; slight torso lean; control eccentric.
   aliases_cn: []
@@ -206,13 +206,13 @@
 - uid: UID0011
   name_cn: 哑铃侧平举
   primary_muscles:
-    - deltoid_middle
+  - deltoid_middle
   secondary_muscles:
-    - supraspinatus
+  - supraspinatus
   equipment: dumbbell
   notes: Lead with elbows; stop at ~shoulder height; slow eccentric.
   aliases_cn:
-    - 站姿哑铃侧平举
+  - 站姿哑铃侧平举
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -220,10 +220,10 @@
 - uid: UID0012
   name_cn: 坐姿杠铃推举
   primary_muscles:
-    - deltoid_anterior
+  - deltoid_anterior
   secondary_muscles:
-    - supraspinatus
-    - subscapularis
+  - supraspinatus
+  - subscapularis
   equipment: barbell
   notes: Bar path slightly forward; ribs down; don’t overextend lumbar.
   aliases_cn: []
@@ -234,14 +234,15 @@
 - uid: UID0013
   name_cn: 坐姿哑铃推举
   primary_muscles:
-    - deltoid_anterior
+  - deltoid_anterior
   secondary_muscles:
-    - supraspinatus
-    - subscapularis
+  - supraspinatus
+  - subscapularis
   equipment: dumbbell
   notes: Neutral or slight pronation; smooth path; avoid bounce.
   aliases_cn:
-    - 坐姿哑铃推肩
+  - 坐姿哑铃推肩
+  - 上斜哑铃推肩
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -249,13 +250,13 @@
 - uid: UID0014
   name_cn: 杠铃直立划船
   primary_muscles:
-    - deltoid_middle
+  - deltoid_middle
   secondary_muscles:
-    - supraspinatus
+  - supraspinatus
   equipment: barbell
   notes: Grip just outside shoulders; pull to mid-chest; keep wrists neutral.
   aliases_cn:
-    - 站姿杠铃划船
+  - 站姿杠铃划船
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -263,16 +264,16 @@
 - uid: UID0015
   name_cn: 上斜哑铃弯举
   primary_muscles:
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   secondary_muscles:
-    - forearm_flexors
+  - forearm_flexors
   equipment: dumbbell
   notes: '在身体正面做这个动作，它就会全面地发展肱二头肌 向身体的外侧弯举哑铃有助于发展肱二头肌内侧，这是弱点训练的一个重要部分 在上举哑铃的同时转动手腕，让手掌转向上面，再转向外面，在动作的最高处让小拇指高于大拇指，那就能获得最好的锻炼效果
 
     '
   aliases_cn:
-    - 坐姿哑铃弯举
+  - 坐姿哑铃弯举
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -280,10 +281,10 @@
 - uid: UID0016
   name_cn: 跪姿绳索弯举
   primary_muscles:
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   secondary_muscles:
-    - forearm_flexors
+  - forearm_flexors
   equipment: cable
   notes: Shoulders down; elbows fixed; squeeze peak.
   aliases_cn: []
@@ -294,17 +295,17 @@
 - uid: UID0017
   name_cn: 坐姿牧师弯举（机器）
   primary_muscles:
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   secondary_muscles:
-    - forearm_flexors
+  - forearm_flexors
   equipment: machine
   notes: Full elbow extension with control; do not lift pad.
   aliases_cn:
-    - 牧师凳器械内旋弯举
-    - 牧师凳器械弯举
-    - 牧师椅器械弯举
-    - 坐姿器械牧师椅弯举
+  - 牧师凳器械内旋弯举
+  - 牧师凳器械弯举
+  - 牧师椅器械弯举
+  - 坐姿器械牧师椅弯举
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -312,9 +313,9 @@
 - uid: UID0018
   name_cn: 仰卧杠铃三头肌伸展
   primary_muscles:
-    - triceps_brachii_long_head
-    - triceps_brachii_lateral_head
-    - triceps_brachii_medial_head
+  - triceps_brachii_long_head
+  - triceps_brachii_lateral_head
+  - triceps_brachii_medial_head
   secondary_muscles: []
   equipment: barbell
   notes: Upper arm ~45° to torso; lower to forehead/behind head.
@@ -326,9 +327,9 @@
 - uid: UID0019
   name_cn: 绳索下压（高滑轮）
   primary_muscles:
-    - triceps_brachii_long_head
-    - triceps_brachii_lateral_head
-    - triceps_brachii_medial_head
+  - triceps_brachii_long_head
+  - triceps_brachii_lateral_head
+  - triceps_brachii_medial_head
   secondary_muscles: []
   equipment: cable
   notes: Split rope at bottom; full lockout with control.
@@ -340,21 +341,17 @@
 - uid: UID0020
   name_cn: 杠铃深蹲
   primary_muscles:
-    - rectus_femoris
-    - vastus_lateralis
-    - vastus_medialis
-    - vastus_intermedius
+  - rectus_femoris
+  - vastus_lateralis
+  - vastus_medialis
+  - vastus_intermedius
   secondary_muscles:
-    - gluteus_maximus
+  - gluteus_maximus
   equipment: barbell
-  notes: >
-    所有技术调整都为了达到完美深蹲要求：
-      顺畅蹲到最底端
-      在最底端，杠铃需要有均匀、稳定压在两只脚、6个支撑点上，不前倾，不后仰
-      在最底端是，核心结构稳定不塌陷
-
+  notes: "所有技术调整都为了达到完美深蹲要求：\n  顺畅蹲到最底端\n  在最底端，杠铃需要有均匀、稳定压在两只脚、6个支撑点上，不前倾，不后仰\n \
+    \ 在最底端是，核心结构稳定不塌陷\n"
   aliases_cn:
-    - 深蹲
+  - 深蹲
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -362,15 +359,15 @@
 - uid: UID0022
   name_cn: 杠铃硬拉（传统式）
   primary_muscles:
-    - gluteus_maximus
+  - gluteus_maximus
   secondary_muscles:
-    - gluteus_medius
-    - gluteus_minimus
+  - gluteus_medius
+  - gluteus_minimus
   equipment: barbell
   notes: Neutral spine; push the floor; lockout with glutes.
   aliases_cn:
-    - 杠铃硬拉
-    - 硬拉
+  - 杠铃硬拉
+  - 硬拉
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -378,18 +375,19 @@
 - uid: UID0023
   name_cn: 俯卧腿弯举（机器）
   primary_muscles:
-    - biceps_femoris
-    - semitendinosus
-    - semimembranosus
+  - biceps_femoris
+  - semitendinosus
+  - semimembranosus
   secondary_muscles:
-    - gluteus_maximus
+  - gluteus_maximus
   equipment: machine
   notes: Hips pinned; full curl; slow eccentric.
   aliases_cn:
-    - 俯卧器械外旋腿弯举
-    - 坐姿器械内旋腿弯举
-    - 坐姿器械腿弯举
-    - 俯卧器械腿弯举
+  - 俯卧器械外旋腿弯举
+  - 坐姿器械内旋腿弯举
+  - 坐姿器械腿弯举
+  - 俯卧器械腿弯举
+  - 俯卧腿弯举
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -397,13 +395,13 @@
 - uid: UID0024
   name_cn: 站姿提踵（机器）
   primary_muscles:
-    - gastrocnemius
-    - soleus
+  - gastrocnemius
+  - soleus
   secondary_muscles: []
   equipment: machine
   notes: Full stretch at bottom; pause at top.
   aliases_cn:
-    - 站姿器械提踵
+  - 站姿器械提踵
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -411,13 +409,13 @@
 - uid: UID0025
   name_cn: 坐姿提踵（史密斯机）
   primary_muscles:
-    - gastrocnemius
-    - soleus
+  - gastrocnemius
+  - soleus
   secondary_muscles: []
   equipment: smith
   notes: Knees bent ~90°; emphasize long ROM.
   aliases_cn:
-    - 坐姿史密斯提踵
+  - 坐姿史密斯提踵
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -425,14 +423,14 @@
 - uid: UID0026
   name_cn: 哑铃行走弓步
   primary_muscles:
-    - gluteus_maximus
+  - gluteus_maximus
   secondary_muscles:
-    - gluteus_medius
-    - gluteus_minimus
+  - gluteus_medius
+  - gluteus_minimus
   equipment: dumbbell
   notes: Long stride; torso tall; load front heel.
   aliases_cn:
-    - 哑铃弓步走
+  - 哑铃弓步走
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -440,11 +438,11 @@
 - uid: UID0027
   name_cn: 跪姿绳索卷腹
   primary_muscles:
-    - rectus_abdominis
+  - rectus_abdominis
   secondary_muscles:
-    - external_oblique
-    - internal_oblique
-    - transversus_abdominis
+  - external_oblique
+  - internal_oblique
+  - transversus_abdominis
   equipment: cable
   notes: Curl spine (not hips); ribs to pelvis; exhale at peak.
   aliases_cn: []
@@ -455,14 +453,15 @@
 - uid: UID0028
   name_cn: 罗马椅卷腹
   primary_muscles:
-    - rectus_abdominis
+  - rectus_abdominis
   secondary_muscles:
-    - external_oblique
-    - internal_oblique
-    - transversus_abdominis
+  - external_oblique
+  - internal_oblique
+  - transversus_abdominis
   equipment: bodyweight
   notes: Control descent; avoid hip flexor dominance.
-  aliases_cn: []
+  aliases_cn:
+  - 牧师椅卷腹
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -470,15 +469,15 @@
 - uid: UID0029
   name_cn: 悬垂抬腿（卷腹）
   primary_muscles:
-    - rectus_abdominis
+  - rectus_abdominis
   secondary_muscles:
-    - external_oblique
-    - internal_oblique
-    - transversus_abdominis
+  - external_oblique
+  - internal_oblique
+  - transversus_abdominis
   equipment: bodyweight
   notes: 可以延长的更多，更好刺激下腹部
   aliases_cn:
-    - 悬垂卷腹
+  - 悬垂卷腹
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -487,12 +486,12 @@
   name_cn: 俯身哑铃后平举
   equipment: dumbbell
   primary_muscles:
-    - deltoid_posterior
+  - deltoid_posterior
   secondary_muscles:
-    - infraspinatus
-    - teres_minor
-    - rhomboid_major
-    - rhomboid_minor
+  - infraspinatus
+  - teres_minor
+  - rhomboid_major
+  - rhomboid_minor
   notes: 不用转手腕，俯身多一点大臂外旋，感觉更好
   aliases_cn: []
   difficulty: ''
@@ -503,12 +502,12 @@
   name_cn: 10度俯身杠铃划船
   aliases_cn: []
   primary_muscles:
-    - deltoid_posterior
+  - deltoid_posterior
   secondary_muscles:
-    - infraspinatus
-    - teres_minor
-    - rhomboid_major
-    - rhomboid_minor
+  - infraspinatus
+  - teres_minor
+  - rhomboid_major
+  - rhomboid_minor
   equipment: barbell
   difficulty: ''
   movement_type: ''
@@ -517,11 +516,11 @@
   notes: ''
 - uid: UID0063
   name_cn: 站姿绳索侧平举
-  aliases_cn: []
+  aliases_cn: [绳索侧平举]
   primary_muscles:
-    - deltoid_middle
+  - deltoid_middle
   secondary_muscles:
-    - supraspinatus
+  - supraspinatus
   equipment: cable
   difficulty: ''
   movement_type: ''
@@ -532,12 +531,12 @@
   name_cn: 10度俯身史密斯划船
   aliases_cn: []
   primary_muscles:
-    - deltoid_posterior
+  - deltoid_posterior
   secondary_muscles:
-    - infraspinatus
-    - teres_minor
-    - rhomboid_major
-    - rhomboid_minor
+  - infraspinatus
+  - teres_minor
+  - rhomboid_major
+  - rhomboid_minor
   equipment: smith
   difficulty: ''
   movement_type: ''
@@ -548,11 +547,11 @@
   name_cn: V字哑铃卷腹
   aliases_cn: []
   primary_muscles:
-    - rectus_abdominis
+  - rectus_abdominis
   secondary_muscles:
-    - external_oblique
-    - internal_oblique
-    - transversus_abdominis
+  - external_oblique
+  - internal_oblique
+  - transversus_abdominis
   equipment: dumbbell
   difficulty: ''
   movement_type: ''
@@ -563,10 +562,10 @@
   name_cn: 上斜哑铃飞鸟
   aliases_cn: []
   primary_muscles:
-    - pectoralis_major_clavicular_head
+  - pectoralis_major_clavicular_head
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: dumbbell
   difficulty: ''
   movement_type: ''
@@ -577,11 +576,11 @@
   name_cn: 下斜卷腹
   aliases_cn: []
   primary_muscles:
-    - rectus_abdominis
+  - rectus_abdominis
   secondary_muscles:
-    - external_oblique
-    - internal_oblique
-    - transversus_abdominis
+  - external_oblique
+  - internal_oblique
+  - transversus_abdominis
   equipment: bodyweight
   difficulty: ''
   movement_type: ''
@@ -591,13 +590,13 @@
 - uid: UID0072
   name_cn: 仰卧V字卷腹
   aliases_cn:
-    - V字卷腹
+  - V字卷腹
   primary_muscles:
-    - rectus_abdominis
+  - rectus_abdominis
   secondary_muscles:
-    - external_oblique
-    - internal_oblique
-    - transversus_abdominis
+  - external_oblique
+  - internal_oblique
+  - transversus_abdominis
   equipment: bodyweight
   difficulty: ''
   movement_type: ''
@@ -608,10 +607,10 @@
   name_cn: 仰卧史密斯推举
   aliases_cn: []
   primary_muscles:
-    - pectoralis_major_sternocostal_head
+  - pectoralis_major_sternocostal_head
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: smith
   difficulty: ''
   movement_type: ''
@@ -622,9 +621,9 @@
   name_cn: 仰卧杠铃臂屈伸
   aliases_cn: []
   primary_muscles:
-    - triceps_brachii_long_head
-    - triceps_brachii_lateral_head
-    - triceps_brachii_medial_head
+  - triceps_brachii_long_head
+  - triceps_brachii_lateral_head
+  - triceps_brachii_medial_head
   secondary_muscles: []
   equipment: barbell
   difficulty: ''
@@ -636,11 +635,11 @@
   name_cn: 俯卧杠铃片挺身
   aliases_cn: []
   primary_muscles:
-    - latissimus_dorsi
+  - latissimus_dorsi
   secondary_muscles:
-    - teres_major
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - teres_major
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   equipment: dumbbell
   difficulty: ''
   movement_type: ''
@@ -650,12 +649,13 @@
 - uid: UID0077
   name_cn: 哑铃上斜卧推
   aliases_cn:
-    - 上斜哑铃推举
+  - 上斜哑铃推举
+  - 上斜哑铃卧推
   primary_muscles:
-    - pectoralis_major_clavicular_head
+  - pectoralis_major_clavicular_head
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: dumbbell
   difficulty: ''
   movement_type: ''
@@ -666,10 +666,10 @@
   name_cn: 哑铃锤式弯举
   aliases_cn: []
   primary_muscles:
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   secondary_muscles:
-    - forearm_flexors
+  - forearm_flexors
   equipment: dumbbell
   difficulty: ''
   movement_type: ''
@@ -680,10 +680,10 @@
   name_cn: 坐姿史密斯推举
   aliases_cn: []
   primary_muscles:
-    - deltoid_anterior
+  - deltoid_anterior
   secondary_muscles:
-    - supraspinatus
-    - subscapularis
+  - supraspinatus
+  - subscapularis
   equipment: smith
   difficulty: ''
   movement_type: ''
@@ -692,11 +692,11 @@
   notes: ''
 - uid: UID0080
   name_cn: 坐姿器械侧平举
-  aliases_cn: []
+  aliases_cn: [器械侧平举]
   primary_muscles:
-    - deltoid_middle
+  - deltoid_middle
   secondary_muscles:
-    - supraspinatus
+  - supraspinatus
   equipment: machine
   difficulty: ''
   movement_type: ''
@@ -706,15 +706,16 @@
 - uid: UID0081
   name_cn: 坐姿器械腿屈伸
   aliases_cn:
-    - 坐姿器械内旋腿屈伸
-    - 坐姿腿部伸展（机器）
+  - 坐姿器械内旋腿屈伸
+  - 坐姿腿部伸展（机器）
+  - 髋伸器械腿屈伸
   primary_muscles:
-    - rectus_femoris
-    - vastus_lateralis
-    - vastus_medialis
-    - vastus_intermedius
+  - rectus_femoris
+  - vastus_lateralis
+  - vastus_medialis
+  - vastus_intermedius
   secondary_muscles:
-    - gluteus_maximus
+  - gluteus_maximus
   equipment: machine
   difficulty: ''
   movement_type: ''
@@ -725,11 +726,11 @@
   name_cn: 坐姿器械卷腹
   aliases_cn: []
   primary_muscles:
-    - rectus_abdominis
+  - rectus_abdominis
   secondary_muscles:
-    - external_oblique
-    - internal_oblique
-    - transversus_abdominis
+  - external_oblique
+  - internal_oblique
+  - transversus_abdominis
   equipment: machine
   difficulty: ''
   movement_type: ''
@@ -740,12 +741,12 @@
   name_cn: 坐姿器械后平举
   aliases_cn: []
   primary_muscles:
-    - deltoid_posterior
+  - deltoid_posterior
   secondary_muscles:
-    - infraspinatus
-    - teres_minor
-    - rhomboid_major
-    - rhomboid_minor
+  - infraspinatus
+  - teres_minor
+  - rhomboid_major
+  - rhomboid_minor
   equipment: machine
   difficulty: ''
   movement_type: ''
@@ -755,12 +756,12 @@
 - uid: UID0084
   name_cn: 坐姿器械推举
   aliases_cn:
-    - 坐姿器械推胸
+  - 坐姿器械推胸
   primary_muscles:
-    - pectoralis_major_sternocostal_head
+  - pectoralis_major_sternocostal_head
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: machine
   difficulty: ''
   movement_type: ''
@@ -770,14 +771,14 @@
 - uid: UID0085
   name_cn: 坐姿器械腿内收
   aliases_cn:
-    - 坐姿器械髋内收
+  - 坐姿器械髋内收
   primary_muscles:
-    - rectus_femoris
-    - vastus_lateralis
-    - vastus_medialis
-    - vastus_intermedius
+  - rectus_femoris
+  - vastus_lateralis
+  - vastus_medialis
+  - vastus_intermedius
   secondary_muscles:
-    - gluteus_maximus
+  - gluteus_maximus
   equipment: machine
   difficulty: ''
   movement_type: ''
@@ -787,14 +788,14 @@
 - uid: UID0086
   name_cn: 坐姿器械腿外展
   aliases_cn:
-    - 坐姿器械髋外展
+  - 坐姿器械髋外展
   primary_muscles:
-    - rectus_femoris
-    - vastus_lateralis
-    - vastus_medialis
-    - vastus_intermedius
+  - rectus_femoris
+  - vastus_lateralis
+  - vastus_medialis
+  - vastus_intermedius
   secondary_muscles:
-    - gluteus_maximus
+  - gluteus_maximus
   equipment: machine
   difficulty: ''
   movement_type: ''
@@ -805,9 +806,9 @@
   name_cn: 坐姿器械臂屈伸
   aliases_cn: []
   primary_muscles:
-    - triceps_brachii_long_head
-    - triceps_brachii_lateral_head
-    - triceps_brachii_medial_head
+  - triceps_brachii_long_head
+  - triceps_brachii_lateral_head
+  - triceps_brachii_medial_head
   secondary_muscles: []
   equipment: machine
   difficulty: ''
@@ -819,9 +820,9 @@
   name_cn: 水平杠铃腕屈曲
   aliases_cn: []
   primary_muscles:
-    - forearm_flexors
+  - forearm_flexors
   secondary_muscles:
-    - forearm_extensors
+  - forearm_extensors
   equipment: barbell
   difficulty: ''
   movement_type: ''
@@ -832,9 +833,9 @@
   name_cn: 水平杠铃腕弯举
   aliases_cn: []
   primary_muscles:
-    - forearm_flexors
+  - forearm_flexors
   secondary_muscles:
-    - forearm_extensors
+  - forearm_extensors
   equipment: barbell
   difficulty: ''
   movement_type: ''
@@ -844,11 +845,11 @@
 - uid: UID0090
   name_cn: 站姿史密斯划船
   aliases_cn:
-    - 史密斯直立划船
+  - 史密斯直立划船
   primary_muscles:
-    - deltoid_middle
+  - deltoid_middle
   secondary_muscles:
-    - supraspinatus
+  - supraspinatus
   equipment: smith
   difficulty: ''
   movement_type: ''
@@ -859,9 +860,9 @@
   name_cn: 站姿杠铃腕屈曲
   aliases_cn: []
   primary_muscles:
-    - forearm_flexors
+  - forearm_flexors
   secondary_muscles:
-    - forearm_extensors
+  - forearm_extensors
   equipment: barbell
   difficulty: ''
   movement_type: ''
@@ -872,9 +873,9 @@
   name_cn: 站姿杠铃腕弯举
   aliases_cn: []
   primary_muscles:
-    - forearm_flexors
+  - forearm_flexors
   secondary_muscles:
-    - forearm_extensors
+  - forearm_extensors
   equipment: barbell
   difficulty: ''
   movement_type: ''
@@ -885,10 +886,10 @@
   name_cn: 站姿杠铃锤式弯举
   aliases_cn: []
   primary_muscles:
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   secondary_muscles:
-    - forearm_flexors
+  - forearm_flexors
   equipment: barbell
   difficulty: ''
   movement_type: ''
@@ -899,9 +900,9 @@
   name_cn: 站姿直杆臂屈伸
   aliases_cn: []
   primary_muscles:
-    - triceps_brachii_long_head
-    - triceps_brachii_lateral_head
-    - triceps_brachii_medial_head
+  - triceps_brachii_long_head
+  - triceps_brachii_lateral_head
+  - triceps_brachii_medial_head
   secondary_muscles: []
   equipment: cable
   difficulty: ''
@@ -913,10 +914,10 @@
   name_cn: 站姿绳索下斜飞鸟
   aliases_cn: []
   primary_muscles:
-    - pectoralis_major_abdominal_part
+  - pectoralis_major_abdominal_part
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: cable
   difficulty: ''
   movement_type: ''
@@ -927,12 +928,12 @@
   name_cn: 站姿绳索后平举
   aliases_cn: []
   primary_muscles:
-    - deltoid_posterior
+  - deltoid_posterior
   secondary_muscles:
-    - infraspinatus
-    - teres_minor
-    - rhomboid_major
-    - rhomboid_minor
+  - infraspinatus
+  - teres_minor
+  - rhomboid_major
+  - rhomboid_minor
   equipment: cable
   difficulty: ''
   movement_type: ''
@@ -941,13 +942,13 @@
   notes: ''
 - uid: UID0098
   name_cn: 跪姿器械转体
-  aliases_cn: []
+  aliases_cn: [坐姿器械转体]
   primary_muscles:
-    - rectus_abdominis
+  - rectus_abdominis
   secondary_muscles:
-    - external_oblique
-    - internal_oblique
-    - transversus_abdominis
+  - external_oblique
+  - internal_oblique
+  - transversus_abdominis
   equipment: machine
   difficulty: ''
   movement_type: ''
@@ -958,11 +959,11 @@
   name_cn: 跪姿器械转体卷腹
   aliases_cn: []
   primary_muscles:
-    - rectus_abdominis
+  - rectus_abdominis
   secondary_muscles:
-    - external_oblique
-    - internal_oblique
-    - transversus_abdominis
+  - external_oblique
+  - internal_oblique
+  - transversus_abdominis
   equipment: machine
   difficulty: ''
   movement_type: ''
@@ -972,13 +973,13 @@
 - uid: UID0100
   name_cn: 坐姿器械窄握划船
   aliases_cn:
-    - 坐姿器械窄握高划船
+  - 坐姿器械窄握高划船
   primary_muscles:
-    - latissimus_dorsi
+  - latissimus_dorsi
   secondary_muscles:
-    - teres_major
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - teres_major
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   difficulty: ''
   equipment: machine
   movement_type: ''
@@ -987,13 +988,14 @@
   synergist_muscles: ''
 - uid: UID0101
   name_cn: 坐姿器械窄握高位下拉
-  aliases_cn: []
+  aliases_cn:
+  - 坐姿器械窄握正握高位下拉
   primary_muscles:
-    - latissimus_dorsi
+  - latissimus_dorsi
   secondary_muscles:
-    - teres_major
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - teres_major
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   difficulty: ''
   equipment: machine
   movement_type: ''
@@ -1002,12 +1004,13 @@
   synergist_muscles: ''
 - uid: UID0102
   name_cn: 站姿绳索弯举
-  aliases_cn: []
+  aliases_cn:
+  - 站姿绳索锤式弯举
   primary_muscles:
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   secondary_muscles:
-    - forearm_flexors
+  - forearm_flexors
   difficulty: ''
   equipment: cable
   movement_type: ''
@@ -1016,11 +1019,11 @@
   synergist_muscles: ''
 - uid: UID0103
   name_cn: 站姿绳索臂屈伸
-  aliases_cn: []
+  aliases_cn: [绳索臂屈伸]
   primary_muscles:
-    - triceps_brachii_long_head
-    - triceps_brachii_lateral_head
-    - triceps_brachii_medial_head
+  - triceps_brachii_long_head
+  - triceps_brachii_lateral_head
+  - triceps_brachii_medial_head
   secondary_muscles: []
   difficulty: ''
   equipment: cable
@@ -1031,90 +1034,90 @@
 - uid: UID0104
   name_cn: 站姿绳索中位低拉划船
   primary_muscles:
-    - latissimus_dorsi
+  - latissimus_dorsi
   secondary_muscles:
-    - teres_major
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - teres_major
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   equipment: cable
 - uid: UID0105
   name_cn: 站姿绳索低位高拉划船
   primary_muscles:
-    - latissimus_dorsi
+  - latissimus_dorsi
   secondary_muscles:
-    - teres_major
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - teres_major
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   equipment: cable
 - uid: UID0106
   name_cn: 站姿绳索低位高拉臂屈伸
   primary_muscles:
-    - triceps_brachii_long_head
-    - triceps_brachii_lateral_head
-    - triceps_brachii_medial_head
+  - triceps_brachii_long_head
+  - triceps_brachii_lateral_head
+  - triceps_brachii_medial_head
   secondary_muscles: []
   equipment: cable
 - uid: UID0107
   name_cn: 坐姿器械颈后高位下拉
   primary_muscles:
-    - trapezius_middle
-    - trapezius_lower
-    - rhomboid_major
-    - rhomboid_minor
+  - trapezius_middle
+  - trapezius_lower
+  - rhomboid_major
+  - rhomboid_minor
   secondary_muscles:
-    - teres_major
-    - latissimus_dorsi
+  - teres_major
+  - latissimus_dorsi
   equipment: machine
 - uid: UID0108
   name_cn: 坐姿器械高位下拉
   primary_muscles:
-    - latissimus_dorsi
+  - latissimus_dorsi
   secondary_muscles:
-    - teres_major
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - teres_major
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   equipment: machine
 - uid: UID0109
   name_cn: 坐姿器械飞鸟
   primary_muscles:
-    - pectoralis_major_sternocostal_head
+  - pectoralis_major_sternocostal_head
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: machine
 - uid: UID0110
   name_cn: 站姿绳索外旋侧平举
   primary_muscles:
-    - deltoid_anterior
+  - deltoid_anterior
   secondary_muscles:
-    - supraspinatus
-    - subscapularis
+  - supraspinatus
+  - subscapularis
   equipment: cable
 - uid: UID0111
   name_cn: 坐姿器械肘驱飞鸟
   primary_muscles:
-    - pectoralis_major_abdominal_part
+  - pectoralis_major_abdominal_part
   secondary_muscles:
-    - deltoid_anterior
-    - triceps_brachii_long_head
+  - deltoid_anterior
+  - triceps_brachii_long_head
   equipment: machine
 - uid: UID0112
   name_cn: 支撑卷腹
   primary_muscles:
-    - rectus_abdominis
+  - rectus_abdominis
   secondary_muscles:
-    - external_oblique
-    - internal_oblique
-    - transversus_abdominis
+  - external_oblique
+  - internal_oblique
+  - transversus_abdominis
   equipment: bodyweight
 - uid: UID0113
   name_cn: 站姿引体向上
   primary_muscles:
-    - latissimus_dorsi
+  - latissimus_dorsi
   secondary_muscles:
-    - teres_major
-    - biceps_brachii_long_head
-    - biceps_brachii_short_head
+  - teres_major
+  - biceps_brachii_long_head
+  - biceps_brachii_short_head
   equipment: machine
 - uid: UID0114
   name_cn: 坐姿哑铃腕弯举
@@ -1124,7 +1127,53 @@
   name_cn: 站姿杠铃反向弯举
   primary_muscles: []
   secondary_muscles: []
-  notes: '练习目的：发展肱二头肌前臂伸肌和肱桡肌，  动作要领： （1）手掌朝下握住杠铃，双手间距与肩同宽， 让杠铃以一臂远的距离悬于你的身体前方。 （2）保持你的肘部在你身体两侧固定，以腕部的弯曲动作为开始，将杠铃向上举起。 （3）
-    将杠铃举到下颌下面，在动作最高点尽可能完全地收缩肱二头肌， 然后再慢慢地将重量放回到起始位置。
+  notes: '练习目的：发展肱二头肌前臂伸肌和肱桡肌，  动作要领： （1）手掌朝下握住杠铃，双手间距与肩同宽， 让杠铃以一臂远的距离悬于你的身体前方。 （2）保持你的肘部在你身体两侧固定，以腕部的弯曲动作为开始，将杠铃向上举起。
+    （3） 将杠铃举到下颌下面，在动作最高点尽可能完全地收缩肱二头肌， 然后再慢慢地将重量放回到起始位置。
 
     '
+- uid: UID0116
+  name_cn: 单臂哑铃划船
+- uid: UID0117
+  name_cn: 单臂绳索反握臂屈伸
+- uid: UID0118
+  name_cn: 单臂绳索臂屈伸
+- uid: UID0119
+  name_cn: 单臂绳索高位下拉
+- uid: UID0120
+  name_cn: 单臂过顶臂屈伸
+- uid: UID0121
+  name_cn: 史密斯深蹲
+- uid: UID0122
+  name_cn: 坐姿哑铃腕屈伸
+- uid: UID0123
+  name_cn: 坐姿器械推肩
+- uid: UID0124
+  name_cn: 坐姿器械等长腿屈伸
+- uid: UID0125
+  name_cn: 坐姿器械腿举
+  aliases_cn:
+  - 器械腿举（慢速离心腿举）
+- uid: UID0126
+  name_cn: 坐姿绳索宽握划船
+- uid: UID0127
+  name_cn: 坐姿肩屈绳索弯举
+- uid: UID0128
+  name_cn: 斜板支撑哑铃侧平举
+- uid: UID0129
+  name_cn: 直臂下拉
+- uid: UID0130
+  name_cn: 站姿史密斯前移深蹲
+  aliases_cn:
+  - 史密斯前移深蹲
+- uid: UID0131
+  name_cn: 站姿史密斯提踵
+- uid: UID0132
+  name_cn: 站姿绳索单臂臂屈伸
+- uid: UID0133
+  name_cn: 臀桥
+- uid: UID0134
+  name_cn: 过头绳索臂屈伸
+  aliases_cn:
+  - 过顶绳索臂屈伸
+- uid: UID0135
+  name_cn: 单腿坐姿器械腿屈伸
