@@ -416,6 +416,7 @@
   notes: Knees bent ~90°; emphasize long ROM.
   aliases_cn:
   - 坐姿史密斯提踵
+  - 坐姿提踵
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -516,7 +517,8 @@
   notes: ''
 - uid: UID0063
   name_cn: 站姿绳索侧平举
-  aliases_cn: [绳索侧平举]
+  aliases_cn:
+  - 绳索侧平举
   primary_muscles:
   - deltoid_middle
   secondary_muscles:
@@ -651,6 +653,7 @@
   aliases_cn:
   - 上斜哑铃推举
   - 上斜哑铃卧推
+  - 上斜哑铃卧推（中立握）
   primary_muscles:
   - pectoralis_major_clavicular_head
   secondary_muscles:
@@ -692,7 +695,8 @@
   notes: ''
 - uid: UID0080
   name_cn: 坐姿器械侧平举
-  aliases_cn: [器械侧平举]
+  aliases_cn:
+  - 器械侧平举
   primary_muscles:
   - deltoid_middle
   secondary_muscles:
@@ -942,7 +946,8 @@
   notes: ''
 - uid: UID0098
   name_cn: 跪姿器械转体
-  aliases_cn: [坐姿器械转体]
+  aliases_cn:
+  - 坐姿器械转体
   primary_muscles:
   - rectus_abdominis
   secondary_muscles:
@@ -1019,7 +1024,8 @@
   synergist_muscles: ''
 - uid: UID0103
   name_cn: 站姿绳索臂屈伸
-  aliases_cn: [绳索臂屈伸]
+  aliases_cn:
+  - 绳索臂屈伸
   primary_muscles:
   - triceps_brachii_long_head
   - triceps_brachii_lateral_head
@@ -1177,3 +1183,7 @@
   - 过顶绳索臂屈伸
 - uid: UID0135
   name_cn: 单腿坐姿器械腿屈伸
+- uid: UID0136
+  name_cn: 坐姿器械对握推肩
+- uid: UID0137
+  name_cn: 站姿绳索直杆弯举

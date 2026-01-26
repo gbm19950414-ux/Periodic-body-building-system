@@ -409,12 +409,14 @@ def generate_history(
             w = _to_float_or_none(r.get("weight"))
             reps = _to_float_or_none(r.get("rep"))
             rir = _to_float_or_none(r.get("rir"))
+            rest = _to_float_or_none(r.get("rest"))  # NOTE: used only to avoid showing rest in labels
             e = e1rm_epley(w, reps, rir, source_label=source_label)
             d = _safe_date_to_str(r.get("date"))
             if e is None:
                 continue
             if (d not in best_by_day) or (e > best_by_day[d]):
                 best_by_day[d] = e
+                # Keep label fields minimal: show weight / reps / RIR; do NOT include rest
                 info_by_day[d] = (w, reps, rir)
 
         if not best_by_day:
@@ -438,11 +440,15 @@ def generate_history(
         plt.plot(xs, ys, marker="o")
         for d, x, y in zip(days_sorted, xs, ys):
             w, reps, rir = info_by_day[d]
-            label = f"{(w if w is not None else 'NA')}, {(reps if reps is not None else 'NA')}, {(rir if rir is not None else 'NA')}"
+            # Point label: exclude rest; emphasize weight and RIR by using a slightly larger font size
+            w_txt = "NA" if w is None else (f"{w:.0f}" if float(w).is_integer() else f"{w:.1f}")
+            reps_txt = "NA" if reps is None else (f"{reps:.0f}" if float(reps).is_integer() else f"{reps:.1f}")
+            rir_txt = "NA" if rir is None else (f"{rir:.0f}" if float(rir).is_integer() else f"{rir:.1f}")
+            label = f"W {w_txt} | R {reps_txt} | RIR {rir_txt}"
             # x 可能是 NaT，跳过注释避免报错
             if pd.isna(x):
                 continue
-            plt.annotate(label, (x, y), textcoords="offset points", xytext=(0, 8), ha="center", fontsize=8)
+            plt.annotate(label, (x, y), textcoords="offset points", xytext=(0, 8), ha="center", fontsize=9)
 
         plt.title(f"{cn} - e1RM（按天最佳）")
         plt.xlabel("date")
