@@ -5,8 +5,8 @@ from pathlib import Path
 SCRIPTS = [
     "001_append_from_excel.py",
     "001.5_e1rm_export.py",
-    "002_daily_report.py",
-    "003_daily_eval_timeseries.py",
+    "002.1_exercise_history.py",
+    "002.2_plan.py",
 ]
 
 def run_script(script_path: Path):

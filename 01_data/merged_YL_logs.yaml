@@ -1970,21 +1970,113 @@
   source: YL
 - date: '2026-01-23'
   id: 11
-  name: 坐姿器械腿屈伸
-  rir: 0.0
-  rest: 2.0
-  source: YL
-- date: '2026-01-23'
-  id: 12
   name: V字卷腹
   weight: 1.0
   rep: 15.0
   rir: 0.0
   rest: 2.0
   source: YL
-- date: '2026-01-23'
+- date: '2026-01-27'
+  id: 1
+  name: 坐姿器械推胸
+  weight: 30.0
+  rep: 11.0
+  rir: 0.0
+  rest: 2.0
+  source: YL
+- date: '2026-01-27'
+  id: 2
+  name: 坐姿器械推肩
+  weight: 20.0
+  rep: 5.0
+  rir: 0.0
+  rest: 2.0
+  source: YL
+- date: '2026-01-27'
+  id: 3
+  name: 双杠臂屈伸
+  weight: -35.0
+  rep: 11.0
+  rir: 0.0
+  rest: 2.0
+  source: YL
+- date: '2026-01-27'
+  id: 4
+  name: 坐姿器械划船
+  weight: 35.0
+  rep: 9.0
+  rir: 0.0
+  rest: 2.0
+  source: YL
+- date: '2026-01-27'
+  id: 5
+  name: 坐姿器械高位下拉
+  weight: 35.0
+  rep: 4.0
+  rir: 0.0
+  rest: 2.0
+  source: YL
+- date: '2026-01-27'
+  id: 6
+  name: 斜板支撑哑铃侧平举
+  weight: 2.5
+  rep: 6.0
+  rir: 0.0
+  rest: 2.0
+  source: YL
+- date: '2026-01-27'
+  id: 7
+  name: 上斜哑铃弯举
+  weight: 5.0
+  rep: 5.0
+  rir: 0.0
+  rest: 2.0
+  source: YL
+- date: '2026-01-27'
+  id: 8
+  name: 绳索臂屈伸
+  weight: 15.0
+  rep: 10.0
+  rir: 0.0
+  rest: 2.0
+  source: YL
+- date: '2026-01-27'
+  id: 9
+  name: 弓步走
+  weight: 1.0
+  rep: 15.0
+  rir: 0.0
+  rest: 2.0
+  source: YL
+- date: '2026-01-27'
+  id: 10
+  name: 史密斯前移深蹲
+  weight: 20.0
+  rep: 30.0
+  rir: 0.0
+  rest: 2.0
+  source: YL
+- date: '2026-01-27'
+  id: 11
+  name: 单腿坐姿器械腿屈伸
+  weight: 5.0
+  rep: 30.0
+  rir: 0.0
+  rest: 2.0
+  source: YL
+- date: '2026-01-27'
+  id: 12
+  name: 跪姿器械转体
+  weight: 5.0
+  rep: 12.0
+  rir: 0.0
+  rest: 2.0
+  source: YL
+- date: '2026-01-27'
   id: 13
-  name: 坐姿提踵
+  name: 坐姿史密斯提踵
+  weight: 20.0
+  rep: 26.0
   rir: 0.0
   rest: 2.0
   source: YL
