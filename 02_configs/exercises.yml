@@ -7,7 +7,8 @@
   - triceps_brachii_long_head
   equipment: cable
   notes: null
-  aliases_cn: []
+  aliases_cn:
+  - 站姿绳索低位高拉夹胸
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: ''
@@ -145,7 +146,8 @@
   - biceps_brachii_short_head
   equipment: barbell
   notes: Supinated grip shoulder-width; keep elbows close.
-  aliases_cn: []
+  aliases_cn:
+  - 俯身反握杠铃划船
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -257,6 +259,7 @@
   notes: Grip just outside shoulders; pull to mid-chest; keep wrists neutral.
   aliases_cn:
   - 站姿杠铃划船
+  - 直立划船
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -432,6 +435,7 @@
   notes: Long stride; torso tall; load front heel.
   aliases_cn:
   - 哑铃弓步走
+  - 弓步走
   difficulty: ''
   movement_type: ''
   stabilizer_muscles: null
@@ -547,7 +551,8 @@
   notes: ''
 - uid: UID0069
   name_cn: V字哑铃卷腹
-  aliases_cn: []
+  aliases_cn:
+  - 哑铃V字卷腹
   primary_muscles:
   - rectus_abdominis
   secondary_muscles:
@@ -713,6 +718,7 @@
   - 坐姿器械内旋腿屈伸
   - 坐姿腿部伸展（机器）
   - 髋伸器械腿屈伸
+  - 坐姿器械髋屈腿屈伸
   primary_muscles:
   - rectus_femoris
   - vastus_lateralis
@@ -916,7 +922,8 @@
   notes: ''
 - uid: UID0095
   name_cn: 站姿绳索下斜飞鸟
-  aliases_cn: []
+  aliases_cn:
+  - 站姿绳索高位低拉飞鸟
   primary_muscles:
   - pectoralis_major_abdominal_part
   secondary_muscles:
@@ -1074,6 +1081,8 @@
   - teres_major
   - latissimus_dorsi
   equipment: machine
+  aliases_cn:
+  - 颈后高位下拉
 - uid: UID0108
   name_cn: 坐姿器械高位下拉
   primary_muscles:
@@ -1145,6 +1154,8 @@
   name_cn: 单臂绳索臂屈伸
 - uid: UID0119
   name_cn: 单臂绳索高位下拉
+  aliases_cn:
+  - 单臂绳索反握高位下拉
 - uid: UID0120
   name_cn: 单臂过顶臂屈伸
 - uid: UID0121
@@ -1159,6 +1170,7 @@
   name_cn: 坐姿器械腿举
   aliases_cn:
   - 器械腿举（慢速离心腿举）
+  - 腿举
 - uid: UID0126
   name_cn: 坐姿绳索宽握划船
 - uid: UID0127
@@ -1171,6 +1183,7 @@
   name_cn: 站姿史密斯前移深蹲
   aliases_cn:
   - 史密斯前移深蹲
+  - 史密斯直立深蹲
 - uid: UID0131
   name_cn: 站姿史密斯提踵
 - uid: UID0132
@@ -1183,7 +1196,33 @@
   - 过顶绳索臂屈伸
 - uid: UID0135
   name_cn: 单腿坐姿器械腿屈伸
+  aliases_cn:
+  - 单腿器械腿屈伸
+  - 单腿器械髋屈腿屈伸
 - uid: UID0136
   name_cn: 坐姿器械对握推肩
 - uid: UID0137
   name_cn: 站姿绳索直杆弯举
+- uid: UID0138
+  name_cn: 俯身绳索过顶臂屈伸
+- uid: UID0139
+  name_cn: 倾斜绳索侧平举
+- uid: UID0140
+  name_cn: 单腿腿举
+- uid: UID0141
+  name_cn: 坐姿史密斯颈后推肩
+- uid: UID0142
+  name_cn: 坐姿哑铃外展推肩
+- uid: UID0143
+  name_cn: 坐姿器械反向飞鸟
+- uid: UID0144
+  name_cn: 窄距卧推
+- uid: UID0145
+  name_cn: 站姿器械后蹬腿
+- uid: UID0146
+  name_cn: 站姿系带侧平举
+- uid: UID0147
+  name_cn: 颈后引体向上
+  notes: >
+    下方到受控拉伸位，肩胛上提 + 轻度外旋
+    先做肩胛下压（depression），再开始屈肘。你要有“先把肩膀从耳朵旁拉下来”的感觉

@@ -10,6 +10,7 @@
       - 绘制折线图（按天最佳 e1RM）
       - 导出 CSV（date, best_e1rm）
       - 生成每个动作的 report.md（可选 report.pdf）
+      - 生成每个动作的 `<slug>_e1rm.png`（位图，Markdown 预览），以及 `<slug>_e1rm.svg` / `<slug>_e1rm.pdf`（矢量，PDF 嵌入/打印）
   * 同时生成一个总览 index.md（列出所有动作与最近一次最佳 e1RM）
 
 - 同时支持 GBM 与 YL 两个数据源：
@@ -432,7 +433,13 @@ def generate_history(
         ex_dir = history_dir / slug
         ex_dir.mkdir(parents=True, exist_ok=True)
 
+        # Emit both vector (SVG/PDF) and raster (PNG) outputs.
+        # - SVG is preferred for embedding as vector graphics into report PDFs (via svglib).
+        # - PDF is kept as an additional vector artifact.
+        # - PNG is for Markdown preview / tooling that can't embed SVG.
         img_name = f"{slug}_e1rm.png"
+        img_name_svg = f"{slug}_e1rm.svg"
+        img_name_pdf = f"{slug}_e1rm.pdf"
         csv_name = f"{slug}_e1rm_by_day.csv"
 
         # plot
@@ -440,15 +447,14 @@ def generate_history(
         plt.plot(xs, ys, marker="o")
         for d, x, y in zip(days_sorted, xs, ys):
             w, reps, rir = info_by_day[d]
-            # Point label: exclude rest; emphasize weight and RIR by using a slightly larger font size
+            # Point label: exclude rest; show weight and reps
             w_txt = "NA" if w is None else (f"{w:.0f}" if float(w).is_integer() else f"{w:.1f}")
             reps_txt = "NA" if reps is None else (f"{reps:.0f}" if float(reps).is_integer() else f"{reps:.1f}")
-            rir_txt = "NA" if rir is None else (f"{rir:.0f}" if float(rir).is_integer() else f"{rir:.1f}")
-            label = f"W {w_txt} | R {reps_txt} | RIR {rir_txt}"
+            label = f"W {w_txt} | R {reps_txt}"
             # x 可能是 NaT，跳过注释避免报错
             if pd.isna(x):
                 continue
-            plt.annotate(label, (x, y), textcoords="offset points", xytext=(0, 8), ha="center", fontsize=9)
+            plt.annotate(label, (x, y), textcoords="offset points", xytext=(0, 8), ha="center", fontsize=10)
 
         plt.title(f"{cn} - e1RM（按天最佳）")
         plt.xlabel("date")
@@ -456,7 +462,12 @@ def generate_history(
         plt.grid(True, linestyle="--", alpha=0.3)
         plt.xticks(rotation=45, ha="right")
         plt.tight_layout()
-        plt.savefig(ex_dir / img_name, dpi=150)
+        # Vector outputs for crisp text/lines when embedded into PDFs
+        # SVG is preferred for svglib-based embedding in 002.2_plan.py
+        plt.savefig(ex_dir / img_name_svg)  # vector SVG
+        plt.savefig(ex_dir / img_name_pdf)  # vector PDF
+        # Raster fallback for Markdown preview / tooling that can't embed SVG
+        plt.savefig(ex_dir / img_name, dpi=300)
         plt.close()
 
         # csv

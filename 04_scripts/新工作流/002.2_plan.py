@@ -8,7 +8,7 @@
 
 每份 PDF 内容：
 1) 一张“可填写”的计划表格（weight/rep/rir/rest 为空）
-2) 每个动作对应的历史趋势图 PNG（来自 002.1_exercise_history.py 的输出目录）
+2) 每个动作对应的历史趋势图（优先嵌入 SVG 矢量图，若无则回退 PNG，均来自 002.1_exercise_history.py 的输出目录）
 
 表格列：
 训练模版 | 顺序 | 目标半身 | 目标动作模式 | rep范围 | 目标阻力曲线 | 目标肌肉区域 | name | weight | rep | rir | rest
@@ -16,8 +16,9 @@
 其中：
 - “动作名称”会按 02_configs/exercises.yml 的 name_cn / aliases_cn 映射为标准 name（填入 name 列）。
 - weight/rep/rir/rest 留空用于训练时手写或电子填写。
-- PNG 查找规则（默认）：
-  {reports_base}/{source}/history/{slug}/{slug}_e1rm.png
+- 历史趋势图查找规则（优先 SVG 矢量，若无则 PNG）：
+  {reports_base}/{source}/history/{slug}/{slug}_e1rm.svg  （优先，打印/缩放清晰）
+  {reports_base}/{source}/history/{slug}/{slug}_e1rm.png  （回退，若无 SVG）
   其中 slug 与 002.1_exercise_history.py 的 _safe_slug(name_cn) 一致。
 
 用法示例：
@@ -51,6 +52,7 @@ import pandas as pd
 import yaml
 
 # reportlab
+
 from reportlab.lib.pagesizes import A4, landscape
 from reportlab.lib.units import mm
 from reportlab.lib import colors
@@ -62,6 +64,43 @@ from reportlab.platypus import (
 from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
+
+# Optional: embed SVG as true vector in PDF (crisp when printing)
+from reportlab.platypus import Flowable
+
+try:
+    from svglib.svglib import svg2rlg  # type: ignore
+    from reportlab.graphics import renderPDF  # type: ignore
+    _HAS_SVGLIB = True
+except Exception:
+    svg2rlg = None  # type: ignore
+    renderPDF = None  # type: ignore
+    _HAS_SVGLIB = False
+
+
+class SvgFlowable(Flowable):
+    """Embed an SVG as vector graphics into a platypus story."""
+
+    def __init__(self, svg_path: str, width: float, height: float):
+        super().__init__()
+        self.svg_path = svg_path
+        self.width = width
+        self.height = height
+
+    def wrap(self, availWidth, availHeight):
+        return self.width, self.height
+
+    def draw(self):
+        if not _HAS_SVGLIB:
+            return
+        drawing = svg2rlg(self.svg_path)
+        if drawing is None:
+            return
+        dw = getattr(drawing, 'width', None) or 1
+        dh = getattr(drawing, 'height', None) or 1
+        scale = min(self.width / dw, self.height / dh)
+        drawing.scale(scale, scale)
+        renderPDF.draw(drawing, self.canv, 0, 0)
 
 
 # --------------------------
@@ -255,14 +294,26 @@ def build_plan_rows(df: pd.DataFrame, alias_map: Dict[str, str]) -> List[PlanRow
     rows.sort(key=lambda x: (x.template, x.order))
     return rows
 
-def find_history_png(reports_base: Path, source: str, canonical_name: str) -> Optional[Path]:
-    """
-    默认查找：{reports_base}/{source}/history/{slug}/{slug}_e1rm.png
-    source 期望为 'GBM' 或 'YL'
+
+def find_history_artifact(reports_base: Path, source: str, canonical_name: str) -> Dict[str, Optional[Path]]:
+    """Return available history artifacts for an exercise.
+
+    Preference order for embedding into PDFs:
+      1) SVG (vector, crisp for printing)
+      2) PNG (raster fallback)
+
+    Expected paths under reports_base:
+      {reports_base}/{source}/history/{slug}/{slug}_e1rm.svg
+      {reports_base}/{source}/history/{slug}/{slug}_e1rm.png
     """
     slug = safe_slug(canonical_name)
-    p = reports_base / source / "history" / slug / f"{slug}_e1rm.png"
-    return p if p.exists() else None
+    base = reports_base / source / "history" / slug
+    svg = base / f"{slug}_e1rm.svg"
+    png = base / f"{slug}_e1rm.png"
+    return {
+        "svg": svg if svg.exists() else None,
+        "png": png if png.exists() else None,
+    }
 
 
 # --------------------------
@@ -412,10 +463,13 @@ def build_plan_pdf(
 
     cells = []
     for pr in plan_rows[:max_items]:
-        png = find_history_png(reports_base, source, pr.canonical_name)
-        if png is None:
-            cells.append("")
-        else:
+        art = find_history_artifact(reports_base, source, pr.canonical_name)
+        svg = art.get("svg")
+        png = art.get("png")
+
+        if svg is not None and _HAS_SVGLIB:
+            cells.append(KeepInFrame(cell_w, cell_h, [SvgFlowable(str(svg), cell_w, cell_h)], mode='shrink'))
+        elif png is not None:
             img = Image(str(png))
             iw, ih = img.imageWidth, img.imageHeight
             if iw and ih:
@@ -423,6 +477,8 @@ def build_plan_pdf(
                 img.drawWidth = iw * scale
                 img.drawHeight = ih * scale
             cells.append(KeepInFrame(cell_w, cell_h, [img], mode='shrink'))
+        else:
+            cells.append("")
 
     while len(cells) < cols * rows:
         cells.append("")
@@ -445,6 +501,8 @@ def build_plan_pdf(
 def main(argv=None):
     ap = argparse.ArgumentParser(description="从 log.xlsx 的训练计划 sheet 生成 A/B/C/D 计划 PDF（GBM/YL）。")
     ap.add_argument("--log-xlsx", type=Path, default=Path("01_data/logs/logs.xlsx"), help="包含训练计划 sheet 的 Excel（相对路径按项目根目录解析）")
+    ap.add_argument("--yl-log-xlsx", type=Path, default=Path("01_data/logs/YL_logs.xlsx"),
+                    help="YL source 使用的训练计划 Excel（相对路径按项目根目录解析）")
     ap.add_argument("--plan-sheet", type=str, default="训练计划", help="训练计划 sheet 名称")
     ap.add_argument("--exercises-yml", type=Path, default=Path("02_configs/exercises.yml"), help="动作标准库（name_cn/aliases_cn）（相对路径按项目根目录解析）")
     ap.add_argument("--reports-base", type=Path, default=Path("03_reports"), help="002.1 输出的 reports 根目录（相对路径按项目根目录解析）")
@@ -456,6 +514,7 @@ def main(argv=None):
     # Resolve user-provided (or default) relative paths against project root
     root = project_root()
     args.log_xlsx = resolve_path(args.log_xlsx, root)
+    args.yl_log_xlsx = resolve_path(args.yl_log_xlsx, root)
     args.exercises_yml = resolve_path(args.exercises_yml, root)
     args.reports_base = resolve_path(args.reports_base, root)
     args.outdir = resolve_path(args.outdir, root)
@@ -476,13 +535,23 @@ def main(argv=None):
         )
 
     alias_map = build_alias_map(args.exercises_yml)
-    df = read_plan_sheet(args.log_xlsx, args.plan_sheet)
-    plan_rows_all = build_plan_rows(df, alias_map)
 
-    if not plan_rows_all:
-        raise SystemExit("[ERROR] 训练计划 sheet 里未找到 A/B/C/D 记录。")
+    # 读取 GBM 训练计划
+    df_gbm = read_plan_sheet(args.log_xlsx, args.plan_sheet)
+    plan_rows_gbm = build_plan_rows(df_gbm, alias_map)
+
+    # 读取 YL 训练计划（可与 GBM 不同文件）
+    if args.yl_log_xlsx.exists():
+        df_yl = read_plan_sheet(args.yl_log_xlsx, args.plan_sheet)
+        plan_rows_yl = build_plan_rows(df_yl, alias_map)
+    else:
+        raise SystemExit(
+            f"[ERROR] 找不到 YL log-xlsx 文件：{args.yl_log_xlsx}"
+        )
 
     font_name = register_cjk_font(verbose=True)
+    if not _HAS_SVGLIB:
+        print("[WARN] 未检测到 svglib，无法嵌入 SVG 矢量图，将回退使用 PNG。可 pip install svglib 以获得打印级清晰度。")
 
     sources = [s.strip().upper() for s in args.sources.split(",") if s.strip()]
     for source in sources:
@@ -490,7 +559,10 @@ def main(argv=None):
             print(f"[WARN] 未知 source={source}，仍会尝试输出。")
 
         for tpl in TEMPLATES:
-            rows = [r for r in plan_rows_all if r.template == tpl]
+            if source == "YL":
+                rows = [r for r in plan_rows_yl if r.template == tpl]
+            else:
+                rows = [r for r in plan_rows_gbm if r.template == tpl]
             if not rows:
                 print(f"[INFO] {source} 模版 {tpl}：无动作，跳过。")
                 continue

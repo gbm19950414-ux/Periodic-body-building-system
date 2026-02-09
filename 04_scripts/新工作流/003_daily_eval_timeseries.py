@@ -727,7 +727,7 @@ def save_metric_week_plot(
 # ========================= CLI =========================
 
 def parse_args():
-    base_dir = Path("/Users/gongbaoming/Library/CloudStorage/OneDrive-个人/body_building")
+    base_dir = Path("/Volumes/Samsung_SSD_990_PRO_2TB_Media/body_building")
     parser = argparse.ArgumentParser(
         description="生成每日 e1RM 输出质量的时间序列，并做 Cycle/Week 聚合（仅质量），基于 daily_exercise_e1rm.csv"
     )
